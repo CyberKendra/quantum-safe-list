@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T17:15:00Z",
+ "fetched_at": "2026-12-04T17:11:51Z",
  "posts": [
   {
    "title": "Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings",
@@ -10,7 +10,7 @@
     "Internet",
     "Chrome"
    ],
-   "pq": true
+   "pq": false
   },
   {
    "title": "Email Signature Security: Safer Contact Details for Business Teams",
@@ -112,18 +112,6 @@
     "Security",
     "Joomla",
     "vulnerability"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Cacti 4HTTP2ROOT Zero-Day Enables RCE via Guest Access",
-   "url": "https://www.cyberkendra.com/2026/11/cacti-4http2root-zero-day-rce.html",
-   "date": "2026-11-28",
-   "categories": [
-    "Security",
-    "Vulnerability",
-    "ZeroDay Bug",
-    "4HTTP2ROOT"
    ],
    "pq": false
   }
