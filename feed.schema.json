@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyberkendra.com/schemas/ck-quantum-safe-feed-1.json",
+  "title": "CK Quantum-Safe feed, schema version 1",
+  "type": "object",
+  "required": ["format", "schema_version", "dataset_version", "apps"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": "ck-quantum-safe-feed" },
+    "schema_version": { "const": 1 },
+    "dataset_version": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "generated_at": { "type": "string" },
+    "source": { "type": "string" },
+    "apps": { "type": "array", "maxItems": 1000, "items": { "$ref": "#/$defs/app" } },
+    "removed": { "type": "array", "maxItems": 200, "items": { "$ref": "#/$defs/slug" } }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "not": { "enum": ["guide", "category", "page", "feed", "embed", "attachment"] }
+    },
+    "partialDate": { "type": "string", "pattern": "^(\\d{4}(-\\d{2}(-\\d{2})?)?)?$" },
+    "status": { "enum": ["on", "optin", "partial", "announced", "reported", "none", "unknown"] },
+    "part": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "$ref": "#/$defs/status" },
+        "algorithm": { "type": "string", "maxLength": 300 },
+        "since": { "$ref": "#/$defs/partialDate" },
+        "announced": { "$ref": "#/$defs/partialDate" },
+        "target": { "type": "string", "maxLength": 300 },
+        "scope": { "type": "string", "maxLength": 4000 },
+        "notes": { "type": "string", "maxLength": 4000 }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "title": { "type": "string", "maxLength": 250 },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "publisher": { "type": "string", "maxLength": 120 },
+        "date": { "$ref": "#/$defs/partialDate" },
+        "first_party": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "app": {
+      "type": "object",
+      "required": ["slug", "name", "category", "summary", "transport", "auth", "verified"],
+      "properties": {
+        "slug": { "$ref": "#/$defs/slug" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "vendor": { "type": "string", "maxLength": 300 },
+        "category": { "$ref": "#/$defs/slug" },
+        "website": { "type": "string" },
+        "summary": { "type": "string", "maxLength": 4000 },
+        "steps": { "type": "string", "maxLength": 4000 },
+        "action_needed": { "type": "boolean" },
+        "min_version": { "type": "string", "maxLength": 300 },
+        "confidence": { "enum": ["high", "medium", "low", ""] },
+        "lead": { "enum": ["transport", "auth", "certs", ""] },
+        "verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "logo_url": { "type": "string" },
+        "internal_notes": { "type": "string", "maxLength": 4000 },
+        "transport": { "$ref": "#/$defs/part" },
+        "auth": { "$ref": "#/$defs/part" },
+        "certs": { "$ref": "#/$defs/part" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "change_note": { "type": "string", "maxLength": 300 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,673 @@
+{
+ "hash": "94c07954142e5a948518fc12a14300413d2f154675de69da373b4e852afce258",
+ "built_at": "2026-12-04T12:25:50Z",
+ "dataset_version": "2026-12-04.10",
+ "data_changed_at": "2026-12-04T10:38:25Z",
+ "apps": {
+  "dotnet": {
+   "name": ".NET",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "1password": {
+   "name": "1Password",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "akamai": {
+   "name": "Akamai",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "aws": {
+   "name": "Amazon Web Services (AWS)",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "icloud": {
+   "name": "Apple iCloud",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "safari": {
+   "name": "Apple Safari",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "atlassian": {
+   "name": "Atlassian Cloud (Jira, Confluence, Bitbucket)",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "auth0": {
+   "name": "Auth0",
+   "transport": "unknown",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "aws-lc": {
+   "name": "AWS-LC",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "bitwarden": {
+   "name": "Bitwarden",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "bnb-chain": {
+   "name": "BNB Chain",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "boringssl": {
+   "name": "BoringSSL",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "bouncy-castle": {
+   "name": "Bouncy Castle",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "box": {
+   "name": "Box",
+   "transport": "none",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "brave": {
+   "name": "Brave",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "check-point": {
+   "name": "Check Point Quantum (Gaia R82)",
+   "transport": "optin",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "cisco": {
+   "name": "Cisco",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "webex": {
+   "name": "Cisco Webex",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "netscaler": {
+   "name": "Citrix NetScaler ADC",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "cloudflare": {
+   "name": "Cloudflare",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "announced",
+   "verified": "2026-12-04"
+  },
+  "cloudflare-zero-trust": {
+   "name": "Cloudflare One (WARP client / Zero Trust)",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "digicert": {
+   "name": "DigiCert",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "partial",
+   "verified": "2026-12-04"
+  },
+  "digitalocean": {
+   "name": "DigitalOcean",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "discord": {
+   "name": "Discord",
+   "transport": "unknown",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "dropbox": {
+   "name": "Dropbox",
+   "transport": "none",
+   "auth": "unknown",
+   "certs": "none",
+   "verified": "2026-12-04"
+  },
+  "entrust": {
+   "name": "Entrust",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "partial",
+   "verified": "2026-12-04"
+  },
+  "ethereum": {
+   "name": "Ethereum",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "expressvpn": {
+   "name": "ExpressVPN",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "f5": {
+   "name": "F5 BIG-IP",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "facebook-messenger": {
+   "name": "Facebook Messenger",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "fastly": {
+   "name": "Fastly",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "fortinet": {
+   "name": "Fortinet FortiGate (FortiOS)",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "github": {
+   "name": "GitHub",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "gitlab": {
+   "name": "GitLab.com",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "globalsign": {
+   "name": "GlobalSign",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "partial",
+   "verified": "2026-12-04"
+  },
+  "gmail": {
+   "name": "Gmail",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "gnutls": {
+   "name": "GnuTLS",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "go": {
+   "name": "Go standard library (crypto/tls)",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "google-account": {
+   "name": "Google Account and passkeys",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "chrome": {
+   "name": "Google Chrome",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "google-cloud-load-balancing": {
+   "name": "Google Cloud Load Balancing",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "google-messages": {
+   "name": "Google Messages (RCS)",
+   "transport": "none",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "google-workspace": {
+   "name": "Google Workspace (Gmail, Drive, Meet)",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "announced",
+   "verified": "2026-12-04"
+  },
+  "hyperliquid": {
+   "name": "Hyperliquid",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "imessage": {
+   "name": "iMessage",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "apple-os": {
+   "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "ipvanish": {
+   "name": "IPVanish",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "java": {
+   "name": "Java / OpenJDK",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "juniper": {
+   "name": "Juniper Networks (Junos / SRX)",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "keeper": {
+   "name": "Keeper",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "keyfactor": {
+   "name": "Keyfactor (EJBCA, SignServer)",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "lets-encrypt": {
+   "name": "Let's Encrypt",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "announced",
+   "verified": "2026-12-04"
+  },
+  "macos-ssh": {
+   "name": "macOS built-in SSH",
+   "transport": "optin",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "microsoft-365": {
+   "name": "Microsoft 365",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "edge": {
+   "name": "Microsoft Edge",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "microsoft-entra": {
+   "name": "Microsoft Entra ID",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "microsoft-teams": {
+   "name": "Microsoft Teams",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "firefox": {
+   "name": "Mozilla Firefox",
+   "transport": "on",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "mullvad-vpn": {
+   "name": "Mullvad VPN",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "netlify": {
+   "name": "Netlify",
+   "transport": "on",
+   "auth": "none",
+   "certs": "none",
+   "verified": "2026-12-04"
+  },
+  "netskope": {
+   "name": "Netskope One (Next Gen SWG)",
+   "transport": "optin",
+   "auth": "none",
+   "certs": "none",
+   "verified": "2026-12-04"
+  },
+  "nodejs": {
+   "name": "Node.js",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "nordvpn": {
+   "name": "NordVPN",
+   "transport": "optin",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "notion": {
+   "name": "Notion",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "okta": {
+   "name": "Okta",
+   "transport": "announced",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "liboqs": {
+   "name": "Open Quantum Safe liboqs",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "openssh": {
+   "name": "OpenSSH",
+   "transport": "on",
+   "auth": "none",
+   "certs": "none",
+   "verified": "2026-12-04"
+  },
+  "openssl": {
+   "name": "OpenSSL",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "outlook": {
+   "name": "Outlook.com / Microsoft 365 Outlook",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "palo-alto-networks": {
+   "name": "Palo Alto Networks (PAN-OS NGFW)",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "proton-mail": {
+   "name": "Proton Mail",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "proton-vpn": {
+   "name": "Proton VPN",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "rustls": {
+   "name": "rustls",
+   "transport": "on",
+   "auth": "on",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "salesforce": {
+   "name": "Salesforce",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "sectigo": {
+   "name": "Sectigo",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "partial",
+   "verified": "2026-12-04"
+  },
+  "signal": {
+   "name": "Signal",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "slack": {
+   "name": "Slack",
+   "transport": "none",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "solana": {
+   "name": "Solana",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "starknet": {
+   "name": "Starknet",
+   "transport": "unknown",
+   "auth": "reported",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "sui": {
+   "name": "Sui",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "surfshark": {
+   "name": "Surfshark",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "tailscale": {
+   "name": "Tailscale",
+   "transport": "on",
+   "auth": "none",
+   "certs": "none",
+   "verified": "2026-12-04"
+  },
+  "telegram": {
+   "name": "Telegram",
+   "transport": "none",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "thales": {
+   "name": "Thales Luna HSMs",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "threema": {
+   "name": "Threema",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "tuta": {
+   "name": "Tuta Mail",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "vercel": {
+   "name": "Vercel",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "whatsapp": {
+   "name": "WhatsApp",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "windows": {
+   "name": "Windows 11 and Windows Server",
+   "transport": "optin",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "wolfssl": {
+   "name": "wolfSSL",
+   "transport": "optin",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2026-12-04"
+  },
+  "xrp-ledger": {
+   "name": "XRP Ledger",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "yubico": {
+   "name": "Yubico / YubiKey",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "zcash": {
+   "name": "Zcash",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "zoom": {
+   "name": "Zoom",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "zscaler": {
+   "name": "Zscaler (ZIA / Zero Trust Exchange)",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  }
+ }
+}

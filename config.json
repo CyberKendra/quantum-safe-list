@@ -1,0 +1,62 @@
+{
+  "site_title": "Is it quantum-safe? The A–Z post-quantum status list",
+  "short_title": "Quantum-Safe List",
+  "description": "Which apps, services and vendors already use post-quantum encryption? An A–Z list with first-party sources and last-checked dates, maintained by Cyber Kendra.",
+  "publisher": "Cyber Kendra",
+  "publisher_url": "https://www.cyberkendra.com/",
+  "ck_base": "https://www.cyberkendra.com/quantum-safe",
+  "ck_hub": "https://www.cyberkendra.com/quantum-safe/",
+  "ck_app_url": "https://www.cyberkendra.com/quantum-safe/{slug}",
+  "ck_category_url": "https://www.cyberkendra.com/quantum-safe/category/{slug}",
+  "utm": "utm_source=github&utm_medium=quantum-safe-list",
+  "rss_feeds": [
+    "https://www.cyberkendra.com/feed/"
+  ],
+  "rss_keywords": [
+    "quantum",
+    "post-quantum",
+    "pqc",
+    "ml-kem",
+    "ml-dsa",
+    "kyber",
+    "cryptograph",
+    "encryption",
+    "rsa",
+    "tls",
+    "ssh"
+  ],
+  "categories": {
+    "browsers": "Web browsers",
+    "messaging": "Messaging & chat",
+    "email": "Email",
+    "vpn": "VPNs",
+    "password-managers": "Password managers",
+    "video-calls": "Video calls",
+    "web-infrastructure": "Cloud, hosting & CDN",
+    "developer": "Developer tools",
+    "crypto": "Crypto & blockchains",
+    "operating-systems": "Operating systems",
+    "libraries": "Crypto libraries & languages",
+    "identity": "Certificates, identity & keys",
+    "network-security": "Firewalls & network security",
+    "cloud-apps": "Cloud & productivity apps"
+  },
+  "further_reading": [
+    {
+      "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
+      "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html"
+    },
+    {
+      "title": "Anthropic Lattice Papers: Quantum Attack on ML-KEM Math",
+      "url": "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
+    },
+    {
+      "title": "Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof",
+      "url": "https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html"
+    },
+    {
+      "title": "7 vendors that manage enterprise PQC transition programs",
+      "url": "https://www.cyberkendra.com/2026/11/7-vendors-that-manage-enterprise-pqc-transition-programs.html"
+    }
+  ]
+}

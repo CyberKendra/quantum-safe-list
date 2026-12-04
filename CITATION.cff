@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it and link to Cyber Kendra."
+title: "Is it quantum-safe? The A–Z post-quantum status list"
+type: dataset
+authors:
+  - name: "Cyber Kendra"
+    website: "https://www.cyberkendra.com/"
+url: "https://www.cyberkendra.com/quantum-safe/"
+license: CC-BY-4.0
+keywords:
+  - post-quantum cryptography
+  - quantum-safe
+  - ML-KEM
+  - ML-DSA
+  - PQC

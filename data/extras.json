@@ -1,0 +1,106 @@
+{
+ "_about": "Extra data for the directory that the plugin feed format has no field for. Keys are app slugs. 'related' = Cyber Kendra articles shown on that entry. 'aliases' = extra search words.",
+ "cloudflare": {
+  "related": [
+   {
+    "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
+    "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html"
+   }
+  ],
+  "aliases": [
+   "cdn",
+   "workers"
+  ]
+ },
+ "lets-encrypt": {
+  "related": [
+   {
+    "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
+    "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html"
+   }
+  ],
+  "aliases": [
+   "letsencrypt",
+   "acme",
+   "certbot"
+  ]
+ },
+ "aws": {
+  "related": [
+   {
+    "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
+    "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html"
+   }
+  ],
+  "aliases": [
+   "amazon web services",
+   "s3",
+   "kms"
+  ]
+ },
+ "chrome": {
+  "aliases": [
+   "google chrome",
+   "chromium"
+  ]
+ },
+ "imessage": {
+  "aliases": [
+   "apple messages",
+   "pq3"
+  ]
+ },
+ "signal": {
+  "aliases": [
+   "pqxdh",
+   "spqr"
+  ]
+ },
+ "openssh": {
+  "aliases": [
+   "ssh",
+   "sshd"
+  ]
+ },
+ "microsoft-365": {
+  "aliases": [
+   "office 365",
+   "outlook",
+   "sharepoint",
+   "onedrive"
+  ]
+ },
+ "google-workspace": {
+  "aliases": [
+   "gmail",
+   "google drive",
+   "google meet",
+   "gsuite"
+  ]
+ },
+ "java": {
+  "aliases": [
+   "jdk",
+   "openjdk",
+   "oracle java"
+  ]
+ },
+ "dotnet": {
+  "aliases": [
+   ".net",
+   "c#",
+   "csharp"
+  ]
+ },
+ "nodejs": {
+  "aliases": [
+   "node",
+   "javascript"
+  ]
+ },
+ "go": {
+  "aliases": [
+   "golang"
+  ]
+ }
+}

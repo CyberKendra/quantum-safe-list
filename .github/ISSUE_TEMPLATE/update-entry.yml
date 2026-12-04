@@ -1,0 +1,31 @@
+name: Status changed for a listed product
+description: A company switched on, announced or changed post-quantum support
+title: "[Update] "
+labels: [update]
+body:
+  - type: input
+    id: product
+    attributes: { label: Product or company, placeholder: "e.g. WhatsApp" }
+    validations: { required: true }
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part changed?
+      options: ["Connections (key exchange)", "Signatures / logins", "Certificates", "Not sure"]
+    validations: { required: true }
+  - type: dropdown
+    id: status
+    attributes:
+      label: New status
+      options: ["On by default", "Available, opt-in", "Partly protected", "Planned (announced)", "Reported, not confirmed", "Not yet", "Not sure"]
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Link to the company's own announcement, docs or changelog, placeholder: "https://" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version or date it applies from (if known) }
+  - type: textarea
+    id: notes
+    attributes: { label: Anything else }

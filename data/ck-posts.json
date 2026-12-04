@@ -1,0 +1,73 @@
+{
+ "fetched_at": "2026-12-04T11:00:00Z",
+ "posts": [
+  {
+   "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html",
+   "date": "2026-12-04",
+   "categories": [
+    "Security",
+    "Vulnerability"
+   ],
+   "pq": false
+  },
+  {
+   "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
+   "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html",
+   "date": "2026-12-03",
+   "categories": [
+    "Encryption",
+    "AI",
+    "Technology",
+    "Cryptography",
+    "RSA-2048"
+   ],
+   "pq": true
+  },
+  {
+   "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+   "url": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html",
+   "date": "2026-12-03",
+   "categories": [
+    "Uncategorized"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Perplexity Blocks Autonomous AI Attack Hunting Bedrock Keys",
+   "url": "https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html",
+   "date": "2026-12-03",
+   "categories": [
+    "AI",
+    "Data Breached",
+    "Security"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Anthropic Lattice Papers: Quantum Attack on ML-KEM Math",
+   "url": "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html",
+   "date": "2026-12-01",
+   "categories": [
+    "Encryption",
+    "Anthropic",
+    "Tech",
+    "RSA-2048"
+   ],
+   "pq": true
+  },
+  {
+   "title": "Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof",
+   "url": "https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html",
+   "date": "2026-11-30",
+   "categories": [
+    "AI",
+    "Anthropic",
+    "Encryption",
+    "Cryptography",
+    "RSA-2048"
+   ],
+   "pq": true
+  }
+ ]
+}
