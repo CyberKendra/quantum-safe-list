@@ -13,7 +13,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - **[NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?](https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 3, 2026
 - **[Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 1, 2026
 - **[Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Nov 30, 2026
-- **[CVE-2026-136858: TeamCity Auth Bypass Now Under Attack](https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 4, 2026
+- **[Email Signature Security: Safer Contact Details for Business Teams](https://www.cyberkendra.com/2026/12/email-signature-security-safer-contact-details-for-business-teams.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 4, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
@@ -190,7 +190,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **Palo Alto Networks (PAN-OS NGFW)** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/palo-alto-networks?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/support-for-quantum-features) |
 | **Proton Mail** | 🟡 Off by default | Connections | Email | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/proton-mail?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://proton.me/blog/introducing-post-quantum-encryption) |
-| **Proton VPN** | 🔵 Planned | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://protonvpn.com/blog/2026-spring-summer-roadmap) |
+| **Proton VPN** | 🔵 Planned | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.techradar.com/vpn/vpn-privacy-security/pqe-on-by-default-is-the-new-normal-nordvpn-and-rivals-react-to-big-techs-post-quantum-encryption-push) |
 
 ### R
 
@@ -259,6 +259,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | When | Who | What |
 |---|---|---|
+| December 2026 (rollout starts, some platforms first) | [Proton VPN](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | Testnet tools around January 2027; no mainnet date | [BNB Chain](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Early February 2027 (aim, no firm timeline) | [Let's Encrypt](https://www.cyberkendra.com/quantum-safe/lets-encrypt?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
 | Q1 2027 (first free MTCs) | [Cloudflare](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
@@ -266,6 +267,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | March 31, 2027 (reported) | [Solana](https://www.cyberkendra.com/quantum-safe/solana?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Mainnet accounts Q1 2027 (pending audits) | [Sui](https://www.cyberkendra.com/quantum-safe/sui?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Q2 2027 | [Cloudflare](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
+| 2027 | [Proton VPN](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | 2028 | [Google Workspace (Gmail, Drive, Meet)](https://www.cyberkendra.com/quantum-safe/google-workspace?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
 | No later than 2028 | [XRP Ledger](https://www.cyberkendra.com/quantum-safe/xrp-ledger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | About 2029 for core infrastructure (planning target) | [Ethereum](https://www.cyberkendra.com/quantum-safe/ethereum?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
@@ -278,6 +280,12 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | No date (Phase 1) | [BNB Chain](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | No date given | [Threema](https://www.cyberkendra.com/quantum-safe/threema?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | Within weeks (Zakura); no network activation date | [Zcash](https://www.cyberkendra.com/quantum-safe/zcash?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
+
+## 🔄 Recently changed
+
+- Dec 4, 2026: Proton VPN: Signatures ⚪ Unknown → 🔵 Planned
+
+Full history: [CHANGELOG.md](CHANGELOG.md)
 
 ## 📚 Explainers
 
@@ -295,7 +303,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-04.10). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-04.1511). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

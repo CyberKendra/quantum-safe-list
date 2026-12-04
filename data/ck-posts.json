@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-04T12:39:27Z",
+ "fetched_at": "2026-12-04T15:15:00Z",
  "posts": [
+  {
+   "title": "Email Signature Security: Safer Contact Details for Business Teams",
+   "url": "https://www.cyberkendra.com/2026/12/email-signature-security-safer-contact-details-for-business-teams.html",
+   "date": "2026-12-04",
+   "categories": [
+    "Cybersecurity",
+    "Tips",
+    "email security"
+   ],
+   "pq": false
+  },
   {
    "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
    "url": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html",

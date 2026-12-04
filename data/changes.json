@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-04T15:11:29Z",
+  "type": "status",
+  "slug": "proton-vpn",
+  "name": "Proton VPN",
+  "part": "auth",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-04T10:38:25Z",
   "type": "launch",
   "count": 95

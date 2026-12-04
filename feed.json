@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-04.10",
- "generated_at": "2026-12-04T11:00:00Z",
+ "dataset_version": "2026-12-04.1511",
+ "generated_at": "2026-12-04T15:11:29Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4978,29 +4978,36 @@
    "vendor": "Proton AG",
    "category": "vpn",
    "website": "https://protonvpn.com",
-   "summary": "Not yet: Proton VPN has not shipped post-quantum encryption in its VPN apps; it says its new 'Proton Protocols' engine lays the groundwork for it, with no release date.",
+   "summary": "Not yet, but soon: Proton VPN says post-quantum key exchange starts rolling out in December 2026, platform by platform, with post-quantum authentication planned for 2027. Proton has said this to TechRadar but hasn't posted it on its own site yet.",
    "transport": {
     "status": "announced",
     "algorithm": "",
     "since": "",
     "scope": "Planned on the new Rust-based client WireGuard engine ('Proton Protocols' / ProTun), which is in opt-in beta on Windows, iOS, iPadOS, Android and Linux GUI as of Aug 2026; the beta itself is not described as post-quantum.",
-    "notes": "Proton's 2026 spring/summer roadmap (2026-04-27) and Proton Protocols technical post (2026-08-14) describe post-quantum cryptography only as future work. TechRadar review (updated 2026-05-22) says PQE not yet implemented. Proton Mail (not VPN) got hybrid post-quantum encryption in May 2026.",
-    "announced": "",
-    "target": ""
+    "notes": "Dec 4, 2026: Proton VPN General Manager David Peterson told TechRadar that key exchange 'is coming now', with rollout starting in December and some platforms getting it first, built on the redesigned Proton Protocols architecture. Not yet in a Proton blog post or changelog. Earlier: the 2026 spring/summer roadmap (Apr 27) and Proton Protocols post (Aug 14) described post-quantum cryptography only as future work.",
+    "announced": "2026-12-04",
+    "target": "December 2026 (rollout starts, some platforms first)"
    },
    "auth": {
-    "status": "unknown",
+    "status": "announced",
     "algorithm": "",
     "since": "",
     "scope": "",
-    "notes": "No information found on post-quantum authentication for Proton VPN.",
-    "announced": "",
-    "target": ""
+    "notes": "Dec 4, 2026: Proton VPN's General Manager told TechRadar that post-quantum authentication is planned for 2027.",
+    "announced": "2026-12-04",
+    "target": "2027"
    },
    "action_needed": false,
-   "steps": "Nothing to switch on yet; keep the app updated and watch for a post-quantum option once Proton ships it.",
+   "steps": "Nothing to switch on yet. Keep the Proton VPN app updated; post-quantum key exchange is due to start reaching apps in December 2026.",
    "min_version": "",
    "sources": [
+    {
+     "title": "'PQE on by default is the new normal': NordVPN and rivals react to Big Tech's post-quantum encryption push",
+     "url": "https://www.techradar.com/vpn/vpn-privacy-security/pqe-on-by-default-is-the-new-normal-nordvpn-and-rivals-react-to-big-techs-post-quantum-encryption-push",
+     "publisher": "TechRadar",
+     "date": "2026-12-04",
+     "first_party": false
+    },
     {
      "title": "Proton VPN 2026 spring/summer roadmap",
      "url": "https://protonvpn.com/blog/2026-spring-summer-roadmap",
@@ -5057,7 +5064,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Proton VPN told TechRadar on Dec 4, 2026 that post-quantum key exchange rolls out from December and authentication follows in 2027."
   },
   {
    "slug": "rustls",
