@@ -1,8 +1,8 @@
 {
- "hash": "11b88fafa2247ad10872700166ae5e7c70a7be64dbd320765728790709dce7fd",
- "built_at": "2026-12-04T17:11:38Z",
- "dataset_version": "2026-12-04.1711",
- "data_changed_at": "2026-12-04T17:11:38Z",
+ "hash": "df2c795f05a1773fad491ea267e17ff76d551d1f16295024b0f07fbbdcfcfb85",
+ "built_at": "2026-12-04T18:18:40Z",
+ "dataset_version": "2026-12-04.1818",
+ "data_changed_at": "2026-12-04T18:18:40Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -106,6 +106,13 @@
    "name": "Brave",
    "transport": "on",
    "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-04"
+  },
+  "cardano": {
+   "name": "Cardano",
+   "transport": "unknown",
+   "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-04"
   },

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-04.1711",
- "generated_at": "2026-12-04T17:11:38Z",
+ "dataset_version": "2026-12-04.1818",
+ "generated_at": "2026-12-04T18:18:40Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1016,6 +1016,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "cardano",
+   "name": "Cardano",
+   "vendor": "Input Output (IOG) and the Cardano community",
+   "category": "crypto",
+   "website": "https://cardano.org/",
+   "summary": "Not yet: Cardano's wallet and block-production signatures are still classical. Founder Charles Hoskinson set out a draft 'verify old, sign new' migration plan on Dec 3, 2026, with no date, and users need do nothing now.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Hybrid classical + post-quantum signatures (plan); ML-DSA-44 proposed for block production (draft CIP)",
+    "since": "",
+    "scope": "Transaction signatures (wallets) and stake-pool block production (KES keys).",
+    "notes": "Dec 3, 2026: Hoskinson's draft roadmap (reported as a 50-page internal document) proposes 'verify old, sign new': nodes keep validating old transactions under current rules, while after a cutoff new transactions need post-quantum signatures, paired with classical ones during the transition. No cutoff date is set; hard forks and larger block headers are expected. Separately, draft proposal CIP PR #1341 (opened Nov 28, 2026 by a community team, still in triage) would replace the Ed25519 leaf of Cardano's KES block-production keys with ML-DSA-44 via a hard fork. Neither is adopted yet.",
+    "announced": "2026-12-03",
+    "target": "No date given"
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Your wallet will tell you when post-quantum signatures are supported; never follow 'migration' links sent to you by message or email.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Cardano proposes post-quantum migration plan, no date set",
+     "url": "https://cryptobriefing.com/cardano-post-quantum-migration-plan-roadmap/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-04",
+     "first_party": false
+    },
+    {
+     "title": "CIP: ML-DSA-44 KES Leaf for Post Quantum Consensus (pull request #1341)",
+     "url": "https://github.com/cardano-foundation/CIPs/pull/1341",
+     "publisher": "Cardano Improvement Proposals (GitHub)",
+     "date": "2026-11-28",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Hoskinson's Dec 3 X post not fetched (X can't be read); plan details from Crypto Briefing Dec 4. CIP #1341 by quantova-inc, State: Triage, reviewers say it only partly answers CPS-0030. Upgrade to first-party source when IOG/Cardano Foundation publishes the roadmap.",
+   "verified": "2026-12-04",
+   "logo_url": "",
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "lead": "auth",
+   "change_note": "Added Dec 4, 2026: Hoskinson's draft 'verify old, sign new' post-quantum plan (Dec 3) and draft CIP for ML-DSA-44 block production."
   },
   {
    "slug": "check-point",
