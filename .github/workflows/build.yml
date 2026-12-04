@@ -30,8 +30,8 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: python3 scripts/build.py --check
 
@@ -42,8 +42,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Always build from the newest main, so a re-run of an older run never conflicts with later commits.
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Validate and build
         run: python3 scripts/build.py --fetch-rss --out _site
@@ -51,16 +53,23 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md CHANGELOG.md feed.json data/
-          if git diff --cached --quiet; then
-            echo "Nothing to commit"
-          else
-            git commit -m "Rebuild list ($(date -u +%Y-%m-%dT%H:%MZ))"
-            git pull --rebase --autostash origin main
-            git push origin HEAD:main
-          fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          for attempt in 1 2 3; do
+            git add README.md CHANGELOG.md feed.json data/
+            if git diff --cached --quiet; then
+              echo "Nothing to commit"
+              break
+            fi
+            git commit -q -m "Rebuild list ($(date -u +%Y-%m-%dT%H:%MZ))"
+            if git push origin HEAD:main; then
+              break
+            fi
+            echo "Main moved while building; starting again from the newest main (attempt $attempt)"
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/build.py --fetch-rss --out _site
+          done
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with: { path: _site }
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
