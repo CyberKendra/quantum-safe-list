@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T15:15:00Z",
+ "fetched_at": "2026-12-04T15:11:47Z",
  "posts": [
   {
    "title": "Email Signature Security: Safer Contact Details for Business Teams",
@@ -113,17 +113,6 @@
     "Vulnerability",
     "ZeroDay Bug",
     "4HTTP2ROOT"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Penetration Testing Statistics in 2026: How to Read a Vendor’s Numbers Without Getting Fooled",
-   "url": "https://www.cyberkendra.com/2026/11/penetration-testing-statistics-in-2026-how-to-read-a-vendors-numbers-without-getting-fooled.html",
-   "date": "2026-11-28",
-   "categories": [
-    "Cybersecurity",
-    "AI",
-    "Pentesting"
    ],
    "pq": false
   }
