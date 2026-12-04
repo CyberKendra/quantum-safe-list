@@ -42,6 +42,12 @@
   "aliases": [
    "google chrome",
    "chromium"
+  ],
+  "related": [
+   {
+    "title": "Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings",
+    "url": "https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html"
+   }
   ]
  },
  "imessage": {

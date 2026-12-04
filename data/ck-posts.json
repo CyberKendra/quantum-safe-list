@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-04T15:11:47Z",
+ "fetched_at": "2026-12-04T17:15:00Z",
  "posts": [
+  {
+   "title": "Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings",
+   "url": "https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html",
+   "date": "2026-12-04",
+   "categories": [
+    "Security",
+    "Internet",
+    "Chrome"
+   ],
+   "pq": true
+  },
   {
    "title": "Email Signature Security: Safer Contact Details for Business Teams",
    "url": "https://www.cyberkendra.com/2026/12/email-signature-security-safer-contact-details-for-business-teams.html",

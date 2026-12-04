@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-04.1511",
- "generated_at": "2026-12-04T15:11:29Z",
+ "dataset_version": "2026-12-04.1711",
+ "generated_at": "2026-12-04T17:11:38Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2761,7 +2761,7 @@
    "vendor": "Google",
    "category": "browsers",
    "website": "https://www.google.com/chrome/",
-   "summary": "Partly: Chrome already encrypts your connections with quantum-resistant hybrid ML-KEM key exchange by default, but website identity checks (certificates) are still classical, with Google's quantum-safe certificate plan targeted for 2027.",
+   "summary": "Partly: Chrome already protects your connections with quantum-resistant hybrid ML-KEM key exchange by default. Website identity checks are still classical; Google says Chrome will support post-quantum Merkle Tree Certificates very early in 2027, and from March 15, 2027 it intends to stop trusting ECDSA P-256 certificate authority keys.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768 (hybrid X25519 + ML-KEM-768)",
@@ -2776,14 +2776,21 @@
     "algorithm": "Merkle Tree Certificates (MTCs); no ML-DSA X.509 in public root store",
     "since": "",
     "scope": "Public web PKI. Phase 1 feasibility experiment with Cloudflare (MTCs served to part of Chrome Beta 146, wound down Aug 2026); Phase 2 (Q1 2027) bootstrap public MTCs with CT log operators; Phase 3 (Q3 2027) launch Chrome Quantum-resistant Root Store (MTC-only).",
-    "notes": "Google says it has no immediate plan to add traditional post-quantum X.509 certificates to the Chrome Root Store; quantum-resistant X.509 expected only for private PKIs. During the experiment every MTC connection was backed by a classical certificate.",
-    "announced": "",
-    "target": ""
+    "notes": "Dec 3, 2026 (Chrome Security Team): \"Chrome will support MTCs and is working with CAs to ensure availability very early next year\"; interop testing is under way. Same post: as of March 15, 2027 Chrome intends to stop trusting CA keys using ECDSA P-256 (secp256r1), showing a full-page warning on affected sites; operators should get a replacement certificate from a CA that doesn't use P-256 (ideally CNSA 1.0 compliant). Earlier: Google says it has no immediate plan to add traditional post-quantum X.509 certificates to the Chrome Root Store; during the Phase 1 experiment every MTC connection was backed by a classical certificate.",
+    "announced": "2026-12-03",
+    "target": "Very early 2027 (MTC support, working with CAs); Quantum-resistant Root Store planned Q3 2027"
    },
    "action_needed": false,
-   "steps": "Keep Chrome updated (version 131 or later). Protection only applies when the website also supports post-quantum key exchange; nothing to switch on.",
+   "steps": "Keep Chrome updated (version 131 or later); nothing to switch on, and protection applies only when the website also supports post-quantum key exchange. Website owners: check whether any certificate in your chain uses an ECDSA P-256 CA key and replace it before March 15, 2027, or Chrome visitors will see a full-page warning.",
    "min_version": "131",
    "sources": [
+    {
+     "title": "Keeping HTTPS Connections Safe in Chrome",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "publisher": "Google (Chrome Security Team)",
+     "date": "2026-12-03",
+     "first_party": true
+    },
     {
      "title": "A new path for Kyber on the web",
      "url": "https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html?m=1",
@@ -2854,7 +2861,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Google, Dec 3, 2026: Chrome intends to distrust ECDSA P-256 CA keys from March 15, 2027 and to support post-quantum Merkle Tree Certificates very early in 2027."
   },
   {
    "slug": "google-cloud-load-balancing",

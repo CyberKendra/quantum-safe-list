@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
+- **[Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings](https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 4, 2026
 - **[NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?](https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 3, 2026
 - **[Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 1, 2026
 - **[Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Nov 30, 2026
-- **[Email Signature Security: Safer Contact Details for Business Teams](https://www.cyberkendra.com/2026/12/email-signature-security-safer-contact-details-for-business-teams.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 4, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
@@ -112,7 +112,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **GnuTLS** | 🟡 Off by default | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/gnutls?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://lists.gnupg.org/pipermail/gnutls-help/2024-November/004865.html) |
 | **Go standard library (crypto/tls)** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/go?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://go.dev/doc/go1.24) |
 | **Google Account and passkeys** | 🟢 Protected | Connections | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-account?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap) |
-| **Google Chrome** | 🟢 Protected | Connections | Web browsers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/chrome?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html?m=1) |
+| **Google Chrome** | 🟢 Protected | Connections | Web browsers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/chrome?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/) |
 | **Google Cloud Load Balancing** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-cloud-load-balancing?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls) |
 | **Google Messages (RCS)** | ⚪ Not yet | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-messages?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.google/products-and-platforms/platforms/android/android-ios-end-to-end-encrypted-rcs-messaging) |
 | **Google Workspace (Gmail, Drive, Meet)** | 🟡 Partly | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-workspace?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap) |
@@ -267,6 +267,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | March 31, 2027 (reported) | [Solana](https://www.cyberkendra.com/quantum-safe/solana?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Mainnet accounts Q1 2027 (pending audits) | [Sui](https://www.cyberkendra.com/quantum-safe/sui?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Q2 2027 | [Cloudflare](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
+| Very early 2027 (MTC support, working with CAs); Quantum-resistant Root Store planned Q3 2027 | [Google Chrome](https://www.cyberkendra.com/quantum-safe/chrome?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | 2027 | [Proton VPN](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | 2028 | [Google Workspace (Gmail, Drive, Meet)](https://www.cyberkendra.com/quantum-safe/google-workspace?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
 | No later than 2028 | [XRP Ledger](https://www.cyberkendra.com/quantum-safe/xrp-ledger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
@@ -303,7 +304,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-04.1511). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-04.1711). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 
