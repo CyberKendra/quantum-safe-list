@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T11:00:00Z",
+ "fetched_at": "2026-12-04T12:39:27Z",
  "posts": [
   {
    "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
@@ -7,7 +7,8 @@
    "date": "2026-12-04",
    "categories": [
     "Security",
-    "Vulnerability"
+    "Vulnerability",
+    "Teancity"
    ],
    "pq": false
   },
@@ -40,7 +41,8 @@
    "categories": [
     "AI",
     "Data Breached",
-    "Security"
+    "Security",
+    "perplexity AI hack"
    ],
    "pq": false
   },
@@ -57,6 +59,17 @@
    "pq": true
   },
   {
+   "title": "Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide",
+   "url": "https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html",
+   "date": "2026-11-30",
+   "categories": [
+    "AI",
+    "Tips",
+    "Claude Fable"
+   ],
+   "pq": false
+  },
+  {
    "title": "Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof",
    "url": "https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html",
    "date": "2026-11-30",
@@ -68,6 +81,40 @@
     "RSA-2048"
    ],
    "pq": true
+  },
+  {
+   "title": "Joomla Patches Critical PHP Object Injection Flaw CVE-2026-133347 in 5.4.12 and 6.2.2",
+   "url": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html",
+   "date": "2026-11-30",
+   "categories": [
+    "Security",
+    "Joomla",
+    "vulnerability"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Cacti 4HTTP2ROOT Zero-Day Enables RCE via Guest Access",
+   "url": "https://www.cyberkendra.com/2026/11/cacti-4http2root-zero-day-rce.html",
+   "date": "2026-11-28",
+   "categories": [
+    "Security",
+    "Vulnerability",
+    "ZeroDay Bug",
+    "4HTTP2ROOT"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Penetration Testing Statistics in 2026: How to Read a Vendor’s Numbers Without Getting Fooled",
+   "url": "https://www.cyberkendra.com/2026/11/penetration-testing-statistics-in-2026-how-to-read-a-vendors-numbers-without-getting-fooled.html",
+   "date": "2026-11-28",
+   "categories": [
+    "Cybersecurity",
+    "AI",
+    "Pentesting"
+   ],
+   "pq": false
   }
  ]
 }
