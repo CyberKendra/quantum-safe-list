@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-05T10:23:52Z",
+  "type": "added",
+  "slug": "le-vpn",
+  "name": "Le VPN"
+ },
+ {
   "date": "2026-12-05T09:10:58Z",
   "type": "added",
   "slug": "rustup",

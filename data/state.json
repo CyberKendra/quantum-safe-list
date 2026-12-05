@@ -1,8 +1,8 @@
 {
- "hash": "084d6c0718dc9dc82b5acf4efcb1b91dcdb93df2154013889625d11d9957b611",
- "built_at": "2026-12-05T09:10:58Z",
- "dataset_version": "2026-12-05.0910",
- "data_changed_at": "2026-12-05T09:10:58Z",
+ "hash": "39d0b483e9144b6a12ac13a6b5b3745564883743de27c47944db0e88867633a5",
+ "built_at": "2026-12-05T10:23:52Z",
+ "dataset_version": "2026-12-05.1023",
+ "data_changed_at": "2026-12-05T10:23:52Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -261,7 +261,7 @@
    "transport": "on",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-05"
   },
   "fireblocks": {
    "name": "Fireblocks",
@@ -416,6 +416,13 @@
    "auth": "optin",
    "certs": "optin",
    "verified": "2026-12-04"
+  },
+  "le-vpn": {
+   "name": "Le VPN",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "lets-encrypt": {
    "name": "Let's Encrypt",

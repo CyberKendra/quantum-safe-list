@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-110-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%205%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-111-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%205%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
-Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **110 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
+Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **111 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 30 of 110 protect you by default today, 42 offer it partly or as an opt-in, 22 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 5, 2026.
+> **At a glance:** 30 of 111 protect you by default today, 43 offer it partly or as an opt-in, 22 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 5, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -104,7 +104,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **F5 BIG-IP** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/f5?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://techdocs.f5.com/en-us/bigip-17-5-1/big-ip-release-notes/big-ip-new-features.html) |
 | **Facebook Messenger** | ⚪ Unknown | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/facebook-messenger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://engineering.fb.com/2023/12/06/security/building-end-to-end-security-for-messenger/) |
-| **Fastly** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fastly?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.fastly.com/blog/future-proofing-tls-encryption-against-quantum-threats) |
+| **Fastly** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fastly?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://fastly.com/blog/post-quantum-key-exchange-origins) |
 | **Fireblocks** | ⚪ Unconfirmed | Connections | Crypto & blockchains | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fireblocks?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://coinfomania.com/fireblocks-begins-transitioning-to-post-quantum-cryptography/) |
 | **Fortinet FortiGate (FortiOS)** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fortinet?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.fortinet.com/document/fortigate/7.6.0/new-features/4) |
 
@@ -157,6 +157,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
+| **Le VPN** | 🟡 Off by default | Connections | VPNs | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/le-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.le-vpn.com/post-quantum-encryption/) |
 | **Let's Encrypt** | 🔵 Planned | Certificates | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/lets-encrypt?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://letsencrypt.org/2026/12/03/crypto-algorithms) |
 
 ### M
@@ -302,6 +303,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 5, 2026: Added Le VPN
 - Dec 5, 2026: Added rustup
 - Dec 5, 2026: Added Grok
 - Dec 5, 2026: Added crates.io
@@ -311,7 +313,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 5, 2026: Added Stellar
 - Dec 5, 2026: Added OpenVPN
 - Dec 5, 2026: Added Fireblocks
-- Dec 5, 2026: Added Base
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -331,7 +332,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-05.0910). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-05.1023). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

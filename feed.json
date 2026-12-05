@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0910",
- "generated_at": "2026-12-05T09:10:58Z",
+ "dataset_version": "2026-12-05.1023",
+ "generated_at": "2026-12-05T10:23:52Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2422,13 +2422,13 @@
    "vendor": "Fastly",
    "category": "web-infrastructure",
    "website": "https://www.fastly.com/",
-   "summary": "Yes for visitors' connections: since April 2025 Fastly's CDN offers ML-KEM post-quantum key exchange to every TLS 1.3 client automatically. Fastly hasn't said the same for connections to customers' own servers or for certificates.",
+   "summary": "Yes for visitors' connections, and growing to origins: Fastly's CDN offers ML-KEM hybrid key exchange to every TLS 1.3 client since April 2025. On Dec 3, 2026 it said connections to customers' own servers (origins) also use X25519MLKEM768 on Compute and, for delivery services, as a per-origin setting that becomes the default. Certificates are still classical.",
    "transport": {
     "status": "on",
     "algorithm": "ML-KEM (hybrid TLS 1.3 key exchange)",
     "since": "2025-04",
     "scope": "Client-to-Fastly TLS 1.3 connections across the CDN; clients without ML-KEM connect as before.",
-    "notes": "Connections from Fastly to origin servers are not covered in Fastly's post.",
+    "notes": "Dec 3, 2026: Fastly says Compute services already use X25519MLKEM768 to origins, and delivery services can switch it on per origin (UI, API, VCL, CLI or Terraform); it says this 'will be the default for all customers next week'. Classical fallback stays, and origins must support TLS 1.3 and X25519MLKEM768.",
     "announced": "",
     "target": ""
    },
@@ -2437,14 +2437,21 @@
     "algorithm": "",
     "since": "",
     "scope": "",
-    "notes": "",
+    "notes": "Fastly plans to support Merkle Tree Certificates, with no timeline.",
     "announced": "",
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing to do if your site uses TLS 1.3 on Fastly; it's automatic.",
+   "steps": "Nothing to do for visitor connections. For delivery services, turn on post-quantum key exchange for each origin until it becomes the default, and make sure your origin server supports TLS 1.3 with X25519MLKEM768.",
    "min_version": "",
    "sources": [
+    {
+     "title": "End-to-End Post Quantum",
+     "url": "https://fastly.com/blog/post-quantum-key-exchange-origins",
+     "publisher": "Fastly",
+     "date": "2026-12-03",
+     "first_party": true
+    },
     {
      "title": "Future-proofing TLS encryption against quantum threats",
      "url": "https://www.fastly.com/blog/future-proofing-tls-encryption-against-quantum-threats",
@@ -2454,8 +2461,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-04",
+   "internal_notes": "Dec 3 post also says origin support started January 2026, which conflicts with 'default next week'; kept both as Fastly states them.",
+   "verified": "2026-12-05",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -2466,7 +2473,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Fastly: post-quantum key exchange now reaches customers' origin servers (Dec 3)."
   },
   {
    "slug": "fireblocks",
@@ -4027,6 +4035,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "le-vpn",
+   "name": "Le VPN",
+   "vendor": "VTNV Solutions Limited",
+   "category": "vpn",
+   "website": "https://www.le-vpn.com",
+   "summary": "Off by default: since Nov 27, 2026 Le VPN apps have a Quantum-safe switch that adds ML-KEM-768 to WireGuard and Stealth WireGuard connections on Windows, Mac, Linux, Android and Apple devices. It's rolling out gradually.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "ML-KEM-768 hybrid with Curve25519 (secret mixed in as the WireGuard pre-shared key)",
+    "since": "2026-11-27",
+    "scope": "WireGuard and Stealth WireGuard only (not OpenVPN or IKEv2). iPhone, iPad and Mac App Store 3.11.0; Mac and Android from le-vpn.com 3.11.1; Windows and Linux 3.6.0; Apple TV and Vision Pro.",
+    "notes": "Key renewed every 24 hours on long sessions. If the exchange fails or the server doesn't answer within 5 seconds, the app connects the classic way. Google Play Android version was still under review.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Le VPN's page covers key exchange only.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Pick WireGuard or Stealth WireGuard, then turn on Quantum-safe in VPN settings (just before Local Connections; on Windows and Linux between Cryptographic ID and Local Connections; on Apple TV it's the QUANTUM-SAFE row in the menu).",
+   "min_version": "3.11.0 (Apple), 3.11.1 (Mac/Android direct), 3.6.0 (Windows/Linux)",
+   "sources": [
+    {
+     "title": "Post-Quantum VPN Encryption, Now in Our Apps",
+     "url": "https://www.le-vpn.com/post-quantum-encryption/",
+     "publisher": "Le VPN",
+     "date": "2026-11-27",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Le VPN: opt-in ML-KEM-768 for WireGuard since Nov 27, 2026."
   },
   {
    "slug": "lets-encrypt",
