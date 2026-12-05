@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.1023",
- "generated_at": "2026-12-05T10:23:52Z",
+ "dataset_version": "2026-12-05.1238",
+ "generated_at": "2026-12-05T12:38:17Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -673,6 +673,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Base: post-quantum signatures and account migration targeted for Q1 2027 (Dec 4, 2026 plan)."
+  },
+  {
+   "slug": "binance",
+   "name": "Binance",
+   "vendor": "Binance",
+   "category": "crypto",
+   "website": "https://www.binance.com",
+   "summary": "Planned: Binance is moving its cold-wallet funds to new addresses whose public keys have never been on-chain, then updating its proof of reserves, and says it will move to post-quantum signatures once blockchains like Bitcoin support them. No dates yet, and users don't need to do anything.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Binance's own systems: authentication, communications, software signing and wallet infrastructure.",
+    "notes": "Dec 3, 2026: Binance says it is reviewing its cryptographic dependencies and moving its transport and operational layers toward NIST post-quantum standards. Nothing is described as live yet.",
+    "announced": "2026-12-03",
+    "target": "No date given"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Customer funds in Binance cold wallets.",
+    "notes": "Dec 5, 2026: cold-wallet assets move in batches to addresses whose public keys have never appeared on-chain (large transfers will be visible), then Proof of Reserves is updated. That reduces exposure but isn't post-quantum signing; Binance will finish the move once protocol-level post-quantum signatures exist for Bitcoin. It also pledged at least $10M for a Post-Quantum Support Program for open-source research, tools and migration pilots, with an independent committee and yearly third-party audit.",
+    "announced": "2026-12-05",
+    "target": "No dates; 'timelines for each workstream are still being assessed'"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do; Binance says it handles assets held on the platform. Binance will never ask you to send funds or share a recovery phrase or private key, so ignore any 'quantum upgrade' or 'wallet migration' message that does.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Advancing Security Together: Binance's Initial Post-Quantum Actions and Industry Support Plan",
+     "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
+     "publisher": "Binance",
+     "date": "2026-12-05",
+     "first_party": true
+    },
+    {
+     "title": "Our Approach to Post-Quantum Readiness",
+     "url": "https://www.binance.com/en/blog/security/7596298178168053590",
+     "publisher": "Binance",
+     "date": "2026-12-03",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Binance: cold-wallet move to unexposed addresses and a $10M+ post-quantum support program (Dec 5)."
   },
   {
    "slug": "bitcoin",

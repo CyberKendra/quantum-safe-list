@@ -1,8 +1,8 @@
 {
- "hash": "39d0b483e9144b6a12ac13a6b5b3745564883743de27c47944db0e88867633a5",
- "built_at": "2026-12-05T10:23:52Z",
- "dataset_version": "2026-12-05.1023",
- "data_changed_at": "2026-12-05T10:23:52Z",
+ "hash": "77f298be2f9f57e810ac6931277604202e4cfa9b5fe424a43154398edb03adfa",
+ "built_at": "2026-12-05T12:38:17Z",
+ "dataset_version": "2026-12-05.1238",
+ "data_changed_at": "2026-12-05T12:38:17Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -70,6 +70,13 @@
   "base": {
    "name": "Base",
    "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-05"
+  },
+  "binance": {
+   "name": "Binance",
+   "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-05"
