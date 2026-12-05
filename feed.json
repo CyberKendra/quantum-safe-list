@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0217",
- "generated_at": "2026-12-05T02:17:35Z",
+ "dataset_version": "2026-12-05.0511",
+ "generated_at": "2026-12-05T05:11:40Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -5956,6 +5956,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "stellar",
+   "name": "Stellar",
+   "vendor": "Stellar Development Foundation",
+   "category": "crypto",
+   "website": "https://stellar.org",
+   "summary": "Partly: Stellar smart-contract (Soroban) accounts can already verify ML-DSA signatures on Mainnet since Protocol 30 in November 2026. Post-quantum signers for ordinary classic accounts are targeted for Q1 2027, keeping the same address and balance.",
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA (all three security levels); hybrid with Ed25519 planned for classic accounts",
+    "since": "2026-11",
+    "scope": "Live: post-quantum signature verification for Soroban contract accounts (Protocol 30, CAP-87, on Mainnet since November 2026). Planned: post-quantum signers on every classic account (Stage 2), then retiring Ed25519 (Stage 3).",
+    "notes": "December 2026 update: Stellar moved Stage 2 up to Q1 2027. An existing classic account will add a post-quantum signer and later retire its old key without changing address or moving funds. Ed25519 retirement has no date and will be decided with the community. Stellar is also exploring SLH-DSA.",
+    "announced": "2026-12",
+    "target": "Q1 2027 for post-quantum signers on classic accounts; no date for retiring Ed25519"
+   },
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do for classic accounts yet. Once Stage 2 ships (targeted Q1 2027), add a post-quantum signer to your account; your address and balance stay the same. Developers can already use ML-DSA verification in Soroban contract accounts.",
+   "min_version": "Protocol 30 (contract accounts)",
+   "sources": [
+    {
+     "title": "Stellar's Quantum Preparedness Update: Where We Are and What's Next",
+     "url": "https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update",
+     "publisher": "Stellar Development Foundation",
+     "date": "2026-12",
+     "first_party": true
+    },
+    {
+     "title": "Introducing the Quantum Preparedness Plan",
+     "url": "https://stellar.org/blog/foundation-news/introducing-the-quantum-preparedness-plan",
+     "publisher": "Stellar Development Foundation",
+     "date": "2026-06",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Update page shows no publish date; TokenPost reported it Dec 4, 2026. Second source title from search; not opened.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Stellar: ML-DSA live for contract accounts; classic-account post-quantum signers moved up to Q1 2027."
   },
   {
    "slug": "sui",

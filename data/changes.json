@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-05T05:11:40Z",
+  "type": "added",
+  "slug": "stellar",
+  "name": "Stellar"
+ },
+ {
   "date": "2026-12-05T02:17:35Z",
   "type": "added",
   "slug": "openvpn",

@@ -1,8 +1,8 @@
 {
- "hash": "cbe66eec429841822f43b49cd6bb4865f6bc24e800d7fa960c8bb02ca68dfcf6",
- "built_at": "2026-12-05T02:17:35Z",
- "dataset_version": "2026-12-05.0217",
- "data_changed_at": "2026-12-05T02:17:35Z",
+ "hash": "626ad084596e089b40bfcf070a791e1828c6e757fc0272e59ad589c10c699fea",
+ "built_at": "2026-12-05T05:11:40Z",
+ "dataset_version": "2026-12-05.0511",
+ "data_changed_at": "2026-12-05T05:11:40Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -605,6 +605,13 @@
    "auth": "reported",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "stellar": {
+   "name": "Stellar",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "sui": {
    "name": "Sui",
