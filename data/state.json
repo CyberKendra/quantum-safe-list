@@ -1,8 +1,8 @@
 {
- "hash": "df2c795f05a1773fad491ea267e17ff76d551d1f16295024b0f07fbbdcfcfb85",
- "built_at": "2026-12-04T18:18:40Z",
- "dataset_version": "2026-12-04.1818",
- "data_changed_at": "2026-12-04T18:18:40Z",
+ "hash": "abd839e1db11b9386fe36a3c16bdf114a5f10e8078f054219506c0efdc933dbc",
+ "built_at": "2026-12-05T01:10:32Z",
+ "dataset_version": "2026-12-05.0110",
+ "data_changed_at": "2026-12-05T01:10:32Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -108,6 +108,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "bunny-net": {
+   "name": "bunny.net",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "cardano": {
    "name": "Cardano",
@@ -501,6 +508,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "polygon": {
+   "name": "Polygon",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-05"
+  },
   "proton-mail": {
    "name": "Proton Mail",
    "transport": "optin",
@@ -514,6 +528,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "pushin-eu": {
+   "name": "Pushin.eu",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "rustls": {
    "name": "rustls",
@@ -640,6 +661,13 @@
    "auth": "optin",
    "certs": "optin",
    "verified": "2026-12-04"
+  },
+  "x-vpn": {
+   "name": "X-VPN",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "xrp-ledger": {
    "name": "XRP Ledger",

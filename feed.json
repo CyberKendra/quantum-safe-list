@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-04.1818",
- "generated_at": "2026-12-04T18:18:40Z",
+ "dataset_version": "2026-12-05.0110",
+ "generated_at": "2026-12-05T01:10:32Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1016,6 +1016,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "bunny-net",
+   "name": "bunny.net",
+   "vendor": "bunny.net",
+   "category": "web-infrastructure",
+   "website": "https://bunny.net",
+   "summary": "Protected by default: since Dec 4, 2026 bunny.net uses hybrid X25519MLKEM768 key exchange for all CDN Pull Zone traffic over TLS 1.3, plus its API for clients that support it. Post-quantum certificates are planned with no date.",
+   "transport": {
+    "status": "on",
+    "algorithm": "X25519MLKEM768",
+    "since": "2026-12-04",
+    "scope": "All Pull Zone traffic over TLS 1.3, which covers Stream, Storage served through a Pull Zone, Magic Containers, Edge Scripting and bunny.run. The api.bunny.net API supports it for compatible clients. Origin connections use it when the origin offers it.",
+    "notes": "Visitors' browsers need to support X25519MLKEM768 to get it.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "bunny.net says post-quantum authentication is planned, with no timeline.",
+    "announced": "2026-12-04",
+    "target": "No date given"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do for most sites. If you upload your own certificate and its chain uses a P-256 CA, replace it before Mar 15, 2027, when Chrome stops trusting P-256 CA keys. bunny.net's managed certificates use a P-384 chain and need no change.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography at bunny.net and what Chrome's certificate change means for you",
+     "url": "https://bunny.net/blog/post-quantum-cryptography-at-bunny-net-and-what-chromes-certificate-change-means-for-you/",
+     "publisher": "bunny.net",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added bunny.net: hybrid ML-KEM on by default across its CDN since Dec 4, 2026."
   },
   {
    "slug": "cardano",
@@ -4961,6 +5014,66 @@
    ]
   },
   {
+   "slug": "polygon",
+   "name": "Polygon",
+   "vendor": "Polygon Labs",
+   "category": "crypto",
+   "website": "https://polygon.technology/",
+   "summary": "Not yet on mainnet: Polygon says native post-quantum signature checks are live on its devnet and come to the Amoy testnet next, then Polygon Chain mainnet in a coming hard fork, with no dates yet. Users don't need to do anything today.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-65 (FIPS 204) first, then SLH-DSA-SHA2-128s (FIPS 205), as built-in verifiers",
+    "since": "",
+    "scope": "Built-in post-quantum signature verification that any smart contract or smart account (ERC-4337, EIP-7702) can use, so apps can accept classical and post-quantum signatures side by side. Heimdall validator signatures and the checkpoints Ethereum verifies move to post-quantum schemes later.",
+    "notes": "Dec 3, 2026: live on Polygon devnet; Amoy testnet next, then mainnet via an upcoming hard fork (not named). Polygon says a post-quantum roadmap with dates per product will be published in early 2027, and it is adding rate limits and extra safeguards to the Polygon-Ethereum bridge meanwhile. No opt-in key migration for regular accounts is described yet.",
+    "announced": "2026-12-03",
+    "target": "Amoy testnet next, then mainnet; dated roadmap promised for early 2027"
+   },
+   "action_needed": false,
+   "steps": "Nothing to do today: keep using your wallet as usual and don't move funds. Polygon says it will never ask you to move funds to a 'quantum-safe wallet', migrate keys through a link or share your seed phrase. Developers: list the keys and signatures your app depends on and test post-quantum verification once it reaches Amoy.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "How Polygon is preparing for post-quantum cryptography",
+     "url": "https://polygon.technology/blog/polygon-post-quantum-readiness",
+     "publisher": "Polygon",
+     "date": "2026-12-03",
+     "first_party": true
+    },
+    {
+     "title": "Polygon Rolls Out Post-Quantum Signatures on Devnet Ahead of Amoy and Mainnet",
+     "url": "https://blockonomi.com/polygon-rolls-out-post-quantum-signatures-on-devnet-ahead-of-amoy-and-mainnet/",
+     "publisher": "Blockonomi",
+     "date": "2026-12-04",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Polygon's post says 'Polygon Chain' throughout (PoS not named). Precompiles described as being added; devnet status of the precompiles themselves not spelled out.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "lead": "auth",
+   "change_note": "Added Dec 5, 2026: Polygon's Dec 3 post says native post-quantum signature verification is live on devnet, with Amoy and mainnet next."
+  },
+  {
    "slug": "proton-mail",
    "name": "Proton Mail",
    "vendor": "Proton AG",
@@ -5134,6 +5247,59 @@
    },
    "lead": "",
    "change_note": "Proton VPN told TechRadar on Dec 4, 2026 that post-quantum key exchange rolls out from December and authentication follows in 2027."
+  },
+  {
+   "slug": "pushin-eu",
+   "name": "Pushin.eu",
+   "vendor": "Pushin.eu",
+   "category": "developer",
+   "website": "https://pushin.eu",
+   "summary": "Partly: EU-hosted Git host Pushin.eu supports hybrid ML-KEM key exchange over SSH and HTTPS, and since Dec 4, 2026 offers opt-in post-quantum SSH keys (mldsa44-ed25519) on a second SSH port, 2222.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "mlkem768x25519-sha256 (SSH); X25519 + ML-KEM-768 (HTTPS, TLS 1.3)",
+    "since": "",
+    "scope": "SSH on ports 22 and 2222; HTTPS over TLS 1.3",
+    "notes": "Pushin.eu says both are supported. It doesn't say whether HTTPS picks the hybrid group by default, so this is marked partly.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519)",
+    "since": "2026-12-04",
+    "scope": "Opt-in SSH endpoint on port 2222, which can also present a post-quantum host key. Port 22 is unchanged.",
+    "notes": "Needs OpenSSH 10.6 or newer on your machine.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "For post-quantum SSH sign-in: run ssh-keygen -t mldsa44-ed25519 with OpenSSH 10.6 or newer, add the public key in Pushin.eu under Settings > SSH keys, then clone with ssh://git@git.pushin.eu:2222/... and check the host fingerprint against the one Pushin.eu publishes.",
+   "min_version": "OpenSSH 10.6 (client)",
+   "sources": [
+    {
+     "title": "Pushin now supports post-quantum SSH keys",
+     "url": "https://pushin.eu/blog/2026-12-04-post-quantum-ssh",
+     "publisher": "Pushin.eu",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Blog names no legal entity, so vendor is the service name.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Pushin.eu: opt-in post-quantum SSH keys on port 2222 (Dec 4, 2026)."
   },
   {
    "slug": "rustls",
@@ -6357,6 +6523,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "x-vpn",
+   "name": "X-VPN",
+   "vendor": "LightningLink Networks Pte. Ltd.",
+   "category": "vpn",
+   "website": "https://xvpn.io",
+   "summary": "Off by default: X-VPN has a Post-Quantum Encryption switch in its apps that adds hybrid ML-KEM key exchange, but only on its Talaria and Everest protocols. Free and paid users can turn it on.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "Hybrid ML-KEM key exchange (X-VPN doesn't name the exact group)",
+    "since": "",
+    "scope": "Talaria and Everest protocols on iOS, Android, Windows and macOS. On Windows and macOS only in the app downloaded from X-VPN's own site.",
+    "notes": "X-VPN's own guide says the setting is off by default and available to free and paid users.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "X-VPN says nothing about post-quantum authentication.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Turn it on yourself. On iOS or Android: Me > VPN Settings > Security > Post-Quantum Encryption. On Windows or macOS: Settings > VPN Settings > Security > Post-Quantum Encryption. Use the Talaria or Everest protocol, since other protocols don't get it.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-Quantum Cryptography: How X-VPN keeps you secure",
+     "url": "https://xvpn.io/resources/post-quantum-cryptography-x-vpn-security",
+     "publisher": "X-VPN",
+     "date": "2026-01-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Page dated Jan 9, 2026. X25519MLKEM768 appears on the page only as an example, so the exact group isn't confirmed.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added X-VPN: post-quantum key exchange is an opt-in setting on the Talaria and Everest protocols."
   },
   {
    "slug": "xrp-ledger",

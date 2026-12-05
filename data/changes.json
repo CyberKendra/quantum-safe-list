@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-05T01:10:32Z",
+  "type": "added",
+  "slug": "x-vpn",
+  "name": "X-VPN"
+ },
+ {
+  "date": "2026-12-05T01:10:32Z",
+  "type": "added",
+  "slug": "pushin-eu",
+  "name": "Pushin.eu"
+ },
+ {
+  "date": "2026-12-05T01:10:32Z",
+  "type": "added",
+  "slug": "polygon",
+  "name": "Polygon"
+ },
+ {
+  "date": "2026-12-05T01:10:32Z",
+  "type": "added",
+  "slug": "bunny-net",
+  "name": "bunny.net"
+ },
+ {
   "date": "2026-12-04T18:18:40Z",
   "type": "added",
   "slug": "cardano",
