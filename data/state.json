@@ -1,8 +1,8 @@
 {
- "hash": "abd839e1db11b9386fe36a3c16bdf114a5f10e8078f054219506c0efdc933dbc",
- "built_at": "2026-12-05T01:10:32Z",
- "dataset_version": "2026-12-05.0110",
- "data_changed_at": "2026-12-05T01:10:32Z",
+ "hash": "2fe3f0204a6368f9b887b648d7ed153cb5febed0659dcf52c1f05b8f4fbd135c",
+ "built_at": "2026-12-05T01:12:26Z",
+ "dataset_version": "2026-12-05.0112",
+ "data_changed_at": "2026-12-05T01:12:26Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -66,6 +66,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "base": {
+   "name": "Base",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "bitwarden": {
    "name": "Bitwarden",

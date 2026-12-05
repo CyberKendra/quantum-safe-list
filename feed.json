@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0110",
- "generated_at": "2026-12-05T01:10:32Z",
+ "dataset_version": "2026-12-05.0112",
+ "generated_at": "2026-12-05T01:12:26Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -620,6 +620,59 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "base",
+   "name": "Base",
+   "vendor": "Coinbase",
+   "category": "crypto",
+   "website": "https://www.base.org",
+   "summary": "Planned: Base, Coinbase's Ethereum layer 2, targets post-quantum signatures and account migration in Q1 2027 and a full protocol upgrade in H1 2027. Base calls these targets, not commitments, and nothing is live yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "NIST-standardized post-quantum signatures (scheme not yet named)",
+    "since": "",
+    "scope": "Post-quantum signature support and a path for users to move accounts to post-quantum keys, then the core protocol, proving, networking and settlement layers.",
+    "notes": "Dec 4, 2026: Base says a technical spec, account migration design and testnet schedule are coming in the coming weeks, and that its timelines are targets, not commitments.",
+    "announced": "2026-12-04",
+    "target": "Q1 2027 for post-quantum signatures and account migration; H1 2027 for the full protocol upgrade (targets, not commitments)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Base says users don't need to take any action today; you'll be able to test once post-quantum support reaches Base testnet. Builders are advised to audit where their apps depend on signatures.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "How Base Is Moving to Post-Quantum Security in 2027",
+     "url": "https://www.base.org/blog/post-quantum-roadmap",
+     "publisher": "Base",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Base: post-quantum signatures and account migration targeted for Q1 2027 (Dec 4, 2026 plan)."
   },
   {
    "slug": "bitwarden",
