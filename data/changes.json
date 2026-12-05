@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-05T07:55:15Z",
+  "type": "added",
+  "slug": "wireguard",
+  "name": "WireGuard"
+ },
+ {
+  "date": "2026-12-05T07:55:15Z",
+  "type": "added",
+  "slug": "bitcoin",
+  "name": "Bitcoin"
+ },
+ {
   "date": "2026-12-05T05:11:40Z",
   "type": "added",
   "slug": "stellar",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0511",
- "generated_at": "2026-12-05T05:11:40Z",
+ "dataset_version": "2026-12-05.0755",
+ "generated_at": "2026-12-05T07:55:15Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -673,6 +673,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Base: post-quantum signatures and account migration targeted for Q1 2027 (Dec 4, 2026 plan)."
+  },
+  {
+   "slug": "bitcoin",
+   "name": "Bitcoin",
+   "vendor": "Bitcoin (open-source network)",
+   "category": "crypto",
+   "website": "https://bitcoin.org",
+   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. Proposals exist, like BIP 360 (a draft that hides public keys) and hash-based signature schemes, but none has been accepted or scheduled.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "Transaction signatures (ECDSA and Schnorr).",
+    "notes": "BIP 360 (Pay-to-Merkle-Root) is a Draft soft-fork proposal that removes Taproot's key-path spend to reduce exposure; it does not add post-quantum signatures. Blockstream researcher Jonas Nick told Cointelegraph (Dec 1, 2026) he expects a concrete proposal building on the hash-based SHRINCS+ scheme in 2027. Other proposals would freeze coins that don't migrate. None has community consensus or an activation date.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. Coins at addresses whose public key has never been revealed (you haven't spent from them) are less exposed; avoid reusing addresses.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "BIP 360: Pay to Merkle Root (P2MR)",
+     "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+     "publisher": "Bitcoin BIPs repository",
+     "date": "2024-12-18",
+     "first_party": true
+    },
+    {
+     "title": "Bitcoin quantum-safe proposal expected in 2027, says Blockstream researcher",
+     "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream",
+     "publisher": "Cointelegraph",
+     "date": "2026-12-01",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Second source title paraphrased from the article.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Bitcoin: no post-quantum upgrade agreed; BIP 360 is a draft and a hash-based proposal is expected in 2027."
   },
   {
    "slug": "bitwarden",
@@ -6685,6 +6745,59 @@
    "lead": ""
   },
   {
+   "slug": "wireguard",
+   "name": "WireGuard",
+   "vendor": "Jason A. Donenfeld / WireGuard project",
+   "category": "vpn",
+   "website": "https://www.wireguard.com",
+   "summary": "Not built in: the WireGuard protocol's key exchange is classical (Curve25519). It has an optional pre-shared key that can add post-quantum resistance, but you must create and share that key safely yourself. VPN services like Mullvad and NordVPN add post-quantum layers on top.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "Optional pre-shared symmetric key mixed into the Curve25519 Noise_IKpsk2 handshake (no post-quantum KEM)",
+    "since": "",
+    "scope": "Any WireGuard tunnel where both peers set the same PresharedKey.",
+    "notes": "WireGuard's protocol page offers the pre-shared key 'for, say, post-quantum resistance'. There's no official WireGuard v2 or post-quantum key exchange announcement as of Dec 5, 2026.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "Curve25519 static keys",
+    "since": "",
+    "scope": "",
+    "notes": "Peer authentication uses classical Curve25519 keys.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "If you run your own WireGuard, generate a pre-shared key with wg genpsk, add it as PresharedKey for each peer on both sides, and share it over a channel you trust. If you use a VPN service, check whether it offers its own post-quantum WireGuard option.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Protocol & Cryptography",
+     "url": "https://www.wireguard.com/protocol/",
+     "publisher": "WireGuard",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Dec 2026 HN thread (Tailscale's apenwarr): 'nothing to announce yet' on a v2.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added WireGuard: no built-in post-quantum key exchange; optional pre-shared key only."
+  },
+  {
    "slug": "wolfssl",
    "name": "wolfSSL",
    "vendor": "wolfSSL Inc.",
@@ -6941,7 +7054,7 @@
    "vendor": "Zcash community (Zakura node)",
    "category": "crypto",
    "website": "https://z.cash/",
-   "summary": "Not yet: Zcash still uses classical signatures. On December 3, 2026, the Zakura node team proposed Bonsai, a hash-based post-quantum signature for Zcash's public (transparent) addresses, aiming to ship within weeks, but it is unreviewed and not live.",
+   "summary": "Not yet, but speeding up: on Dec 5, 2026 the Zcash Open Development Lab (ZODL) laid out a three-stage move: post-quantum signatures for public (transparent) transactions, new encryption for shielded ones, then a new quantum-resistant shielded pool. No activation dates yet; one node team targets January 2027 for the first step.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -6956,14 +7069,28 @@
     "algorithm": "Bonsai: hash-based, adapted from SLH-DSA (FIPS 205) with WOTS+C",
     "since": "",
     "scope": "Transparent (public) addresses only; shielded pools are not covered.",
-    "notes": "Zakura's repository says there is no security proof or outside review yet and warns not to protect anything of value with it. How it would be activated on the network was not explained.",
-    "announced": "2026-12-03",
-    "target": "Within weeks (Zakura); no network activation date"
+    "notes": "Dec 5, 2026: ZODL's 'Zcash's Transition to Post-Quantum Security' (posted on X and the Zcash forum, as reported by CoinGabbar) describes three stages run in parallel by ZODL, the Zcash Foundation, Shielded Labs, Valar Group and Project Tachyon: (1) new signatures for transparent transactions and starting to retire legacy shielded pools, (2) new encryption inside the existing shielded protocol, (3) a new quantum-resistant shielded pool. No algorithms or dates named. Dec 3: the Zakura node team proposed Bonsai, a hash-based signature adapted from SLH-DSA, with no security proof or outside review yet. Ironwood (NU6.3) already added quantum-recoverable notes to the Orchard pool as an exit route, not full protection.",
+    "announced": "2026-12-05",
+    "target": "No activation dates; Zakura targets January 2027 for transparent-address signatures; Shielded Labs aims for a post-quantum shielded pool by end of 2027"
    },
    "action_needed": false,
-   "steps": "Nothing to do yet. Don't move funds to anything called Bonsai until it ships in an official, reviewed release.",
+   "steps": "Nothing to do yet. Zcash developers say wallet guidance is coming; keep your wallet updated.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Zcash Post Quantum Security Plan Speeds Up After NSA Guidance",
+     "url": "https://www.coingabbar.com/en/zcash-post-quantum-security-plan-zodl-roadmap-update",
+     "publisher": "CoinGabbar",
+     "date": "2026-12-05",
+     "first_party": false
+    },
+    {
+     "title": "Zcash Developers Speed Up Post-Quantum Plans After NSA Alert",
+     "url": "https://coinmarketcap.com/academy/article/zcash-developers-post-quantum-nsa-warning",
+     "publisher": "CoinMarketCap Academy",
+     "date": "2026-12-04",
+     "first_party": false
+    },
     {
      "title": "Zakura Aims to Bring Post-Quantum Bonsai Signatures to Zcash Within Weeks",
      "url": "https://unchainedcrypto.com/zakura-aims-to-bring-post-quantum-bonsai-signatures-to-zcash-within-weeks/",
@@ -6980,8 +7107,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Primary: github.com/valargroup/bonsai and Zakura X post; not read directly.",
-   "verified": "2026-12-04",
+   "internal_notes": "ZODL's own X and forum posts weren't readable; plan details from CoinGabbar (Dec 5). CMC date approximate ('1d ago' on Dec 5).",
+   "verified": "2026-12-05",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -6992,7 +7119,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Zcash: ZODL's Dec 5 three-stage post-quantum plan added (no activation dates yet)."
   },
   {
    "slug": "zoom",

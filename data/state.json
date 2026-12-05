@@ -1,8 +1,8 @@
 {
- "hash": "626ad084596e089b40bfcf070a791e1828c6e757fc0272e59ad589c10c699fea",
- "built_at": "2026-12-05T05:11:40Z",
- "dataset_version": "2026-12-05.0511",
- "data_changed_at": "2026-12-05T05:11:40Z",
+ "hash": "34637ef5f892ec6c0f575c50a609b472e81b9172a98b5b7090e3a4ae607b2001",
+ "built_at": "2026-12-05T07:55:15Z",
+ "dataset_version": "2026-12-05.0755",
+ "data_changed_at": "2026-12-05T07:55:15Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -71,6 +71,13 @@
    "name": "Base",
    "transport": "unknown",
    "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-05"
+  },
+  "bitcoin": {
+   "name": "Bitcoin",
+   "transport": "unknown",
+   "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-05"
   },
@@ -683,6 +690,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "wireguard": {
+   "name": "WireGuard",
+   "transport": "optin",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-05"
+  },
   "wolfssl": {
    "name": "wolfSSL",
    "transport": "optin",
@@ -716,7 +730,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-05"
   },
   "zoom": {
    "name": "Zoom",
