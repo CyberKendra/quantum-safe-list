@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-04T17:11:51Z",
+ "fetched_at": "2026-12-05T05:11:52Z",
  "posts": [
+  {
+   "title": "Android 18 Beta 1: Features, Pixel List and How to Install",
+   "url": "https://www.cyberkendra.com/2026/12/android-18-beta-1-pixel-features-install.html",
+   "date": "2026-12-05",
+   "categories": [
+    "Android",
+    "Android 18",
+    "android developer"
+   ],
+   "pq": false
+  },
   {
    "title": "Chrome Will Distrust P-256 CA Keys From March 15, 2027 — Sites Face Full-Page Warnings",
    "url": "https://www.cyberkendra.com/2026/12/chrome-distrust-p256-ca-keys-march-2027.html",
@@ -103,17 +114,6 @@
     "RSA-2048"
    ],
    "pq": true
-  },
-  {
-   "title": "Joomla Patches Critical PHP Object Injection Flaw CVE-2026-133347 in 5.4.12 and 6.2.2",
-   "url": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html",
-   "date": "2026-11-30",
-   "categories": [
-    "Security",
-    "Joomla",
-    "vulnerability"
-   ],
-   "pq": false
   }
  ]
 }
