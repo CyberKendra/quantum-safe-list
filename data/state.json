@@ -1,8 +1,8 @@
 {
- "hash": "77f298be2f9f57e810ac6931277604202e4cfa9b5fe424a43154398edb03adfa",
- "built_at": "2026-12-05T12:38:17Z",
- "dataset_version": "2026-12-05.1238",
- "data_changed_at": "2026-12-05T12:38:17Z",
+ "hash": "22f2da8a1c99d39b900adb39787be91876c8c5ed567d66ae918024bb15562bea",
+ "built_at": "2026-12-05T15:14:38Z",
+ "dataset_version": "2026-12-05.1514",
+ "data_changed_at": "2026-12-05T15:14:38Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -570,6 +570,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "photon": {
+   "name": "Photon",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-05"
   },
   "polygon": {
    "name": "Polygon",
