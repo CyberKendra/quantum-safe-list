@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-05T02:17:35Z",
+  "type": "added",
+  "slug": "openvpn",
+  "name": "OpenVPN"
+ },
+ {
+  "date": "2026-12-05T02:17:35Z",
+  "type": "added",
+  "slug": "fireblocks",
+  "name": "Fireblocks"
+ },
+ {
   "date": "2026-12-05T01:12:26Z",
   "type": "added",
   "slug": "base",

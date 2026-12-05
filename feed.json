@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0112",
- "generated_at": "2026-12-05T01:12:26Z",
+ "dataset_version": "2026-12-05.0217",
+ "generated_at": "2026-12-05T02:17:35Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2301,6 +2301,73 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "fireblocks",
+   "name": "Fireblocks",
+   "vendor": "Fireblocks",
+   "category": "crypto",
+   "website": "https://www.fireblocks.com",
+   "summary": "Unconfirmed: a Dec 5, 2026 news report says crypto custody firm Fireblocks has started a two-year move to post-quantum cryptography. Fireblocks' own posts describe planned work, like adding a second key exchange to internal connections, but give no dates.",
+   "transport": {
+    "status": "reported",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Dec 5, 2026: Coinfomania reported a two-year post-quantum migration focused on algorithm agility, hybrid encryption and long-lived secrets, citing a Fireblocks post on X that we couldn't read. Fireblocks' own Dec 1 blog says it plans to add a second, independent key exchange alongside today's on internal connections and to protect backup recovery packages with several encryption schemes combined, with no dates.",
+    "announced": "2026-12-05",
+    "target": "Two-year migration (reported, not confirmed by Fireblocks)"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Oct 1, 2026: Fireblocks rotated one NEAR mainnet account from Ed25519 to ML-DSA-65 as a demonstration, not a product. Its Dec 1 post says it still plans to publish a threshold ML-DSA protocol.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. Fireblocks hasn't announced customer-facing post-quantum features or dates.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Fireblocks Begins Transitioning to Post-Quantum Cryptography",
+     "url": "https://coinfomania.com/fireblocks-begins-transitioning-to-post-quantum-cryptography/",
+     "publisher": "Coinfomania",
+     "date": "2026-12-05",
+     "first_party": false
+    },
+    {
+     "title": "A New Quantum Result on Lattices: What It Means",
+     "url": "https://www.fireblocks.com/?p=32810",
+     "publisher": "Fireblocks",
+     "date": "2026-12-01",
+     "first_party": true
+    },
+    {
+     "title": "Post-quantum key rotation with ML-DSA on NEAR",
+     "url": "https://www.fireblocks.com/blog/post-quantum-key-rotation-ml-dsa-near",
+     "publisher": "Fireblocks",
+     "date": "2026-10-01",
+     "first_party": true
+    }
+   ],
+   "confidence": "low",
+   "internal_notes": "Coinfomania says its summary is AI-generated; the cited Fireblocks X post and official announcement weren't readable. Upgrade if Fireblocks confirms.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Fireblocks as unconfirmed: a Dec 5 report says it began a two-year post-quantum move."
   },
   {
    "slug": "fortinet",
@@ -4905,6 +4972,66 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "openvpn",
+   "name": "OpenVPN",
+   "vendor": "OpenVPN Inc.",
+   "category": "vpn",
+   "website": "https://openvpn.net",
+   "summary": "Partly: OpenVPN Access Server and OpenVPN Connect on macOS, iOS and Android use hybrid X25519MLKEM768 automatically when both ends run OpenSSL 3.5 or newer. Connect for Windows is due in December 2026 and CloudConnexa in January 2027.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768",
+    "since": "",
+    "scope": "Access Server on Ubuntu 26.04, RHEL 9.8 or RHEL 10; OpenVPN Connect v3 on macOS, iOS and Android; open-source OpenVPN 2 on Linux with OpenSSL 3.5+; the OpenVPN2 GUI client on Windows.",
+    "notes": "Turns on automatically when server and client both run OpenSSL 3.5 or newer. Older clients still connect with classical key exchange unless the admin enforces post-quantum.",
+    "announced": "2026-12-04",
+    "target": "OpenVPN Connect v3 for Windows in December 2026; CloudConnexa for all customers in January 2027 (on, not enforced)"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "OpenVPN's Dec 4, 2026 plan gives no timeline for post-quantum certificates or authentication.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Access Server admins: move the server to Ubuntu 26.04, RHEL 9.8 or RHEL 10 so it runs OpenSSL 3.5+, use clients with OpenSSL 3.5+, and check the logs to see which key exchange each connection used. On Windows, use the OpenVPN2 GUI client until Connect v3 for Windows ships. CloudConnexa users don't need to do anything yet.",
+   "min_version": "OpenSSL 3.5 on server and client",
+   "sources": [
+    {
+     "title": "Migrating to Post-Quantum Cryptography: OpenVPN's Plan",
+     "url": "https://blog.openvpn.net/ai-threat-to-encryption-post-quantum",
+     "publisher": "OpenVPN",
+     "date": "2026-12-04",
+     "first_party": true
+    },
+    {
+     "title": "Post-Quantum Encryption in Access Server: How to Turn It On",
+     "url": "https://blog.openvpn.net/access-server-post-quantum-encryption",
+     "publisher": "OpenVPN",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Second source title from search only; not opened.",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added OpenVPN: hybrid ML-KEM in Access Server and Connect (macOS, iOS, Android); Windows Dec 2026, CloudConnexa Jan 2027."
   },
   {
    "slug": "outlook",
