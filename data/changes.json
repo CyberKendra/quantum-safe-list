@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-05T09:10:58Z",
+  "type": "added",
+  "slug": "rustup",
+  "name": "rustup"
+ },
+ {
+  "date": "2026-12-05T09:10:58Z",
+  "type": "added",
+  "slug": "grok",
+  "name": "Grok"
+ },
+ {
+  "date": "2026-12-05T09:10:58Z",
+  "type": "added",
+  "slug": "crates-io",
+  "name": "crates.io"
+ },
+ {
+  "date": "2026-12-05T09:10:58Z",
+  "type": "added",
+  "slug": "cargo",
+  "name": "Cargo"
+ },
+ {
   "date": "2026-12-05T07:55:15Z",
   "type": "added",
   "slug": "wireguard",

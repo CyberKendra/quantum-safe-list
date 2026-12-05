@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.0755",
- "generated_at": "2026-12-05T07:55:15Z",
+ "dataset_version": "2026-12-05.0910",
+ "generated_at": "2026-12-05T09:10:58Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1244,6 +1244,59 @@
    "change_note": "Added Dec 4, 2026: Hoskinson's draft 'verify old, sign new' post-quantum plan (Dec 3) and draft CIP for ML-DSA-44 block production."
   },
   {
+   "slug": "cargo",
+   "name": "Cargo",
+   "vendor": "Rust Project",
+   "category": "developer",
+   "website": "https://doc.rust-lang.org/cargo/",
+   "summary": "Partly: Cargo uses post-quantum key exchange by default on macOS, Linux and other platforms since Rust 1.89 (August 2025), but not on Windows, where no version does it by default.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Hybrid post-quantum key exchange (algorithm not named)",
+    "since": "2025-08",
+    "scope": "All platforms except Windows, for Cargo installed via rustup from Rust 1.89.",
+    "notes": "Rust Foundation, Dec 4, 2026: 'No past or current versions support PQC on Windows by default' (tracked in cargo issue #17857).",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "On macOS and Linux, use Rust 1.89 or later and you're covered. On Windows, Cargo needs manual configuration to use post-quantum key exchange; follow cargo issue #17857 for a fix.",
+   "min_version": "Rust 1.89 (non-Windows)",
+   "sources": [
+    {
+     "title": "Rust, Post-Quantum Cryptography, and You",
+     "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+     "publisher": "Rust Foundation",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Cargo: post-quantum by default except on Windows (Rust Foundation, Dec 4)."
+  },
+  {
    "slug": "check-point",
    "name": "Check Point Quantum (Gaia R82)",
    "vendor": "Check Point Software",
@@ -1701,6 +1754,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "crates-io",
+   "name": "crates.io",
+   "vendor": "Rust Foundation / Rust Project",
+   "category": "developer",
+   "website": "https://crates.io",
+   "summary": "Yes for downloads: crates.io, index.crates.io and static.crates.io support post-quantum key exchange, and their Fastly CDN is being set to prefer it. Trusted Publishing tokens from GitHub aren't post-quantum yet.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid post-quantum key exchange (algorithm not named)",
+    "since": "",
+    "scope": "crates.io, index.crates.io and static.crates.io, served through Fastly; servers run OpenSSL 3.5+.",
+    "notes": "Rust Foundation, Dec 4, 2026: the sites 'already support PQ' and will prefer it when available after a Fastly CDN change. Database upgrade work is ongoing.",
+    "announced": "2026-12-04",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "Trusted Publishing (GitHub OIDC tokens)",
+    "notes": "JWT tokens from GitHub don't use post-quantum signatures yet; crates.io is updating its code to support them once GitHub does.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do on the registry side. Make sure your Cargo and rustup are current so your downloads use post-quantum key exchange (see the Cargo and rustup entries).",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Rust, Post-Quantum Cryptography, and You",
+     "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+     "publisher": "Rust Foundation",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added crates.io: supports post-quantum key exchange; CDN set to prefer it (Rust Foundation, Dec 4)."
   },
   {
    "slug": "digicert",
@@ -3382,6 +3488,59 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "grok",
+   "name": "Grok",
+   "vendor": "xAI",
+   "category": "cloud-apps",
+   "website": "https://grok.com",
+   "summary": "Unknown: xAI hasn't said whether Grok's own apps and API use post-quantum encryption. On Dec 4, 2026 it launched a Post-Quantum Upgrade Project template in Grok Build to help teams migrate their own code and cloud setups.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "xAI's Dec 4, 2026 post covers a migration tool for customers, not the post-quantum status of grok.com or the Grok API.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on in Grok. Teams using Grok Build can start the Post-Quantum Upgrade Project template; eligible paid Teams and Enterprise orgs get a one-time credit if they start by Jan 31, 2027.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Migrate to Post-Quantum Cryptography with Grok Build",
+     "url": "https://grok.com/news/post-quantum-migration-with-grok-build",
+     "publisher": "xAI",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Couldn't test grok.com's TLS key exchange from here (proxy terminates TLS).",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Grok: xAI launched a post-quantum migration template in Grok Build (Dec 4); its own services' status is not stated."
   },
   {
    "slug": "hyperliquid",
@@ -5547,13 +5706,13 @@
    "vendor": "rustls project (ISRG / Prossimo)",
    "category": "libraries",
    "website": "https://github.com/ctz/rustls",
-   "summary": "Yes: with its default aws-lc-rs crypto provider, rustls prefers the hybrid X25519MLKEM768 key exchange by default (since 0.23.27), and since 0.23.44 accepts ML-DSA certificates by default. The ring provider does not offer the hybrid.",
-   "steps": "Use rustls 0.23.27 or later with the default aws-lc-rs provider and default features (prefer-post-quantum). If you switched to the ring provider or disabled default features, you will not get PQ key exchange. ML-DSA certificates work only with private CAs.",
+   "summary": "Yes: rustls prefers the hybrid X25519MLKEM768 key exchange by default (since 0.23.27), and since 0.23.48 (Dec 3, 2026) always prefers post-quantum key exchange even when default features are turned off. It accepts ML-DSA certificates by default since 0.23.44.",
+   "steps": "Update to rustls 0.23.48 or later and use the default aws-lc-rs provider (or rustls-graviola). If you set default-features = false on an older version, enable the prefer-post-quantum feature. The ring provider is deprecated and doesn't offer the hybrid.",
    "action_needed": false,
-   "min_version": "0.23.22",
+   "min_version": "0.23.48 (always prefers PQ); 0.23.27 with default features",
    "confidence": "medium",
    "lead": "",
-   "verified": "2026-12-04",
+   "verified": "2026-12-05",
    "logo_url": "",
    "internal_notes": "'Default since 0.23.27' is from Cloudflare's PQ support list, not rustls itself; first-party docs (0.23.48) confirm prefer-post-quantum and aws_lc_rs are default features. X25519MLKEM768 moved into core rustls from 0.23.22 (opt-in feature then). Experimental Kyber support existed in 2024 via rustls-post-quantum crate. ML-KEM-1024 added 0.23.37. Security fix in 0.23.46 for a case where later ClientHellos could carry only classical X25519.",
    "transport": {
@@ -5563,7 +5722,7 @@
     "announced": "",
     "target": "",
     "scope": "TLS 1.3 with aws-lc-rs provider (default)",
-    "notes": "Highest priority group via default prefer-post-quantum feature. Pure MLKEM768 not enabled by default. Not available with ring provider."
+    "notes": "Many projects disabled default features and lost the post-quantum preference; 0.23.48 (Dec 3, 2026) fixes this by always preferring post-quantum key exchange, and deprecates the ring provider. Pure MLKEM768 not enabled by default."
    },
    "auth": {
     "status": "on",
@@ -5584,6 +5743,13 @@
     "notes": "Public CAs do not issue ML-DSA certificates."
    },
    "sources": [
+    {
+     "title": "Rust, Post-Quantum Cryptography, and You",
+     "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+     "publisher": "Rust Foundation",
+     "date": "2026-12-04",
+     "first_party": true
+    },
     {
      "title": "rustls defaults manual (0.23.48)",
      "url": "https://docs.rs/crate/rustls/latest/source/src/manual/defaults.rs",
@@ -5626,7 +5792,61 @@
      "date": "2026-09-07",
      "first_party": false
     }
-   ]
+   ],
+   "change_note": "rustls 0.23.48 (Dec 3) always prefers post-quantum key exchange, even without default features."
+  },
+  {
+   "slug": "rustup",
+   "name": "rustup",
+   "vendor": "Rust Project",
+   "category": "developer",
+   "website": "https://rustup.rs",
+   "summary": "Planned: rustup has supported post-quantum key exchange since 1.28.0 but never preferred it over classical options. Version 1.29.4, in the works, turns it on by default.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid post-quantum key exchange (algorithm not named)",
+    "since": "",
+    "scope": "Toolchain downloads by rustup.",
+    "notes": "Rust Foundation, Dec 4, 2026: versions 1.28.0 to 1.29.3 support post-quantum key exchange but don't prioritize it when both kinds are available. The Rustup team is working on 1.29.4 to enable it by default (rustup issue #5302).",
+    "announced": "2026-12-04",
+    "target": "rustup 1.29.4 (no release date given)"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Run rustup self update once 1.29.4 is released.",
+   "min_version": "1.29.4 (upcoming)",
+   "sources": [
+    {
+     "title": "Rust, Post-Quantum Cryptography, and You",
+     "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+     "publisher": "Rust Foundation",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-05",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added rustup: post-quantum by default coming in 1.29.4 (Rust Foundation, Dec 4)."
   },
   {
    "slug": "salesforce",
