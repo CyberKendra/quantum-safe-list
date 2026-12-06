@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-06.1007",
- "generated_at": "2026-12-06T10:07:39Z",
+ "dataset_version": "2026-12-06.1154",
+ "generated_at": "2026-12-06T11:54:29Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4519,7 +4519,7 @@
    "vendor": "Microsoft",
    "category": "browsers",
    "website": "https://www.microsoft.com/edge",
-   "summary": "Partly: Edge (built on Chromium) uses quantum-resistant hybrid ML-KEM key exchange by default and, since version 147, it can no longer be turned off, but website certificates are still classical.",
+   "summary": "Partly: Edge (built on Chromium) protects your connections with quantum-resistant hybrid ML-KEM key exchange by default, and since version 147 it can't be turned off. Website certificates are still classical; Microsoft says Edge will support post-quantum Merkle Tree Certificates in early 2027, and from March 15, 2027 it will stop trusting ECDSA P-256 certificate authority keys, WebView2 apps included.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768 (hybrid X25519 + ML-KEM-768)",
@@ -4530,18 +4530,25 @@
     "target": ""
    },
    "auth": {
-    "status": "none",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates (MTCs)",
     "since": "",
-    "scope": "",
-    "notes": "Cloudflare's browser table lists Edge PQ signatures as 'Not yet'. Edge stable release notes contain no post-quantum entries; no Microsoft plan for PQ certificates in Edge found.",
-    "announced": "",
-    "target": ""
+    "scope": "Public web certificates in Edge and apps using Microsoft WebView2.",
+    "notes": "Dec 4, 2026 (Microsoft Edge blog): Edge is working with the Microsoft Trusted Root Program and CAs so that MTCs are available in early 2027. By March 15, 2027 Edge plans to stop trusting CA certificates with ECDSA P-256 keys; visitors to affected sites will see a full-page warning. Microsoft gives no Edge version numbers.",
+    "announced": "2026-12-04",
+    "target": "Early 2027 (MTC support)"
    },
    "action_needed": false,
-   "steps": "Keep Edge updated (131 or later; 147+ always on). The website must also support post-quantum key exchange.",
+   "steps": "Keep Edge updated (131 or later; 147+ always on); nothing to switch on. Website owners: check every CA certificate in your chain, including the root, and replace any that uses an ECDSA P-256 key before March 15, 2027, or Edge and WebView2 users will see a full-page warning. Microsoft also advises moving your own certificate key off P-256 and enabling X25519MLKEM768 now.",
    "min_version": "131",
    "sources": [
+    {
+     "title": "Post-quantum certificate changes coming to Microsoft Edge",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+     "publisher": "Microsoft Edge Blog",
+     "date": "2026-12-04",
+     "first_party": true
+    },
     {
      "title": "Microsoft Edge Browser Policy: PostQuantumKeyAgreementEnabled",
      "url": "https://learn.microsoft.com/en-my/deployEdge/microsoft-edge-policies/postquantumkeyagreementenabled",
@@ -4566,7 +4573,7 @@
    ],
    "confidence": "medium",
    "internal_notes": "Edge 131 as first ML-KEM default version comes from Cloudflare's table (third-party), consistent with Chromium 131; 'since' month inferred from Chrome 131 timing, not from a Microsoft source. Microsoft policy page confirms default-on and non-disableable from 147.",
-   "verified": "2026-12-04",
+   "verified": "2026-12-06",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -4577,7 +4584,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Microsoft, Dec 4, 2026: Edge will distrust ECDSA P-256 CA keys from March 15, 2027 (WebView2 too) and support Merkle Tree Certificates in early 2027."
   },
   {
    "slug": "microsoft-entra",
@@ -7603,6 +7611,66 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "x-money",
+   "name": "X Money",
+   "vendor": "X Corp",
+   "category": "cloud-apps",
+   "website": "https://money.x.com/",
+   "summary": "Yes for website connections, per X Money: it says its site now accepts only TLS 1.3 with hybrid X25519MLKEM768 key exchange, so browsers that support it get quantum-resistant encryption automatically. Its certificates (P-384) are still classical, and it hasn't said anything about its apps.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid X25519MLKEM768 (TLS 1.3 only)",
+    "since": "2026-12-05",
+    "scope": "Browser connections to the X Money website. X Money's statement doesn't cover its mobile apps.",
+    "notes": "Per X Money's own X post (Dec 5, 2026), as reported by Tao Media; we couldn't read the post directly or test the site's TLS ourselves.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "ECDSA P-384 (classical)",
+    "since": "",
+    "scope": "Website TLS certificates",
+    "notes": "P-384 is stronger classical cryptography, not post-quantum.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to turn on. Use an up-to-date browser (Chrome, Edge or Firefox all support X25519MLKEM768).",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "X Money post: site is post-quantum ready",
+     "url": "https://x.com/XMoney/status/2129282497926283285",
+     "publisher": "X Money (X)",
+     "date": "2026-12-05",
+     "first_party": true
+    },
+    {
+     "title": "X Money says browser connections use quantum-resistant key exchange",
+     "url": "https://www.tao.media/x-money-says-browser-connections-use-quantum-resistant-key-exchange/",
+     "publisher": "Tao Media",
+     "date": "2026-12-05",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "X post not readable (robots); details via Tao Media's paraphrase. Couldn't test money.x.com TLS (proxy terminates TLS).",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added X Money: says its site uses TLS 1.3 only with hybrid X25519MLKEM768 key exchange (Dec 5); certificates still classical."
   },
   {
    "slug": "x-vpn",

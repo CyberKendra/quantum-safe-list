@@ -1,8 +1,8 @@
 {
- "hash": "3672d484379304b5c0518976fff48fe019f9c15eac171cfc22af1db7c1591ff8",
- "built_at": "2026-12-06T10:07:39Z",
- "dataset_version": "2026-12-06.1007",
- "data_changed_at": "2026-12-06T10:07:39Z",
+ "hash": "46ccee9f17ddb35cb00ea430684f8ab5229f356ace8956e56346d39149eac0ef",
+ "built_at": "2026-12-06T11:54:29Z",
+ "dataset_version": "2026-12-06.1154",
+ "data_changed_at": "2026-12-06T11:54:29Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -476,9 +476,9 @@
   "edge": {
    "name": "Microsoft Edge",
    "transport": "on",
-   "auth": "none",
+   "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-06"
   },
   "microsoft-entra": {
    "name": "Microsoft Entra ID",
@@ -794,6 +794,13 @@
    "auth": "optin",
    "certs": "optin",
    "verified": "2026-12-04"
+  },
+  "x-money": {
+   "name": "X Money",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "none",
+   "verified": "2026-12-06"
   },
   "x-vpn": {
    "name": "X-VPN",

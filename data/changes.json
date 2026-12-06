@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-06T11:54:29Z",
+  "type": "added",
+  "slug": "x-money",
+  "name": "X Money"
+ },
+ {
+  "date": "2026-12-06T11:54:29Z",
+  "type": "status",
+  "slug": "edge",
+  "name": "Microsoft Edge",
+  "part": "auth",
+  "from": "none",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-06T10:07:39Z",
   "type": "added",
   "slug": "ledger",
