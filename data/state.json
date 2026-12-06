@@ -1,8 +1,8 @@
 {
- "hash": "17e13d53fd9303531e9f76427c4be324735ec9d9f199c317ab77f31178f6212f",
- "built_at": "2026-12-06T08:21:18Z",
- "dataset_version": "2026-12-06.0821",
- "data_changed_at": "2026-12-06T08:21:18Z",
+ "hash": "3672d484379304b5c0518976fff48fe019f9c15eac171cfc22af1db7c1591ff8",
+ "built_at": "2026-12-06T10:07:39Z",
+ "dataset_version": "2026-12-06.1007",
+ "data_changed_at": "2026-12-06T10:07:39Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -17,6 +17,13 @@
    "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "age": {
+   "name": "age (file encryption)",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-06"
   },
   "akamai": {
    "name": "Akamai",
@@ -437,6 +444,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "ledger": {
+   "name": "Ledger (hardware wallets)",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-06"
   },
   "lets-encrypt": {
    "name": "Let's Encrypt",

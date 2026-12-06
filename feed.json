@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-06.0821",
- "generated_at": "2026-12-06T08:21:18Z",
+ "dataset_version": "2026-12-06.1007",
+ "generated_at": "2026-12-06T10:07:39Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -151,6 +151,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "age",
+   "name": "age (file encryption)",
+   "vendor": "Filippo Valsorda (open source)",
+   "category": "developer",
+   "website": "https://age-encryption.org/",
+   "summary": "Yes for new keys, but you have to act: since version 1.4.0 (early December 2026), age-keygen makes hybrid post-quantum keys by default and age warns whenever an older X25519 key is used. Files encrypted to older keys stay exposed until you re-encrypt them.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid ML-KEM-768 + X25519 recipients (shown as mlkem768x25519)",
+    "since": "2026-12",
+    "scope": "File encryption keys made with age-keygen 1.4.0 and later. Post-quantum key types arrived in 1.3.0; password-encrypted files (age -p) were already post-quantum.",
+    "notes": "Older X25519-only keys still work but trigger a warning. The age project says future versions will block encrypting to them.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "age encrypts files and doesn't sign them, so there's no signature part.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update to age 1.4.0 (or rage 0.13.0), make a new key with age-keygen, and re-encrypt files that used your old X25519 key. Check a file with age-inspect. Treat files already seen by others as possibly exposed, even after re-encrypting. Hardware key plugins need updating too.",
+   "min_version": "1.4.0 (post-quantum keys by default)",
+   "sources": [
+    {
+     "title": "age v1.4.0 release notes",
+     "url": "https://newreleases.io/project/github/FiloSottile/age/release/v1.4.0",
+     "publisher": "newreleases.io (GitHub release)",
+     "date": "2026-12",
+     "first_party": false
+    },
+    {
+     "title": "Post-quantum warning and migration guide",
+     "url": "https://age-encryption.org/pq-warning",
+     "publisher": "age project",
+     "date": "2026-12",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Release page said '3 days ago' on Dec 5 (so about Dec 2); exact date not shown. Algorithm read from age-inspect output label.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added age: 1.4.0 makes post-quantum keys by default and warns on old keys; users must re-encrypt (Dec 2026)."
   },
   {
    "slug": "akamai",
@@ -4201,6 +4261,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Le VPN: opt-in ML-KEM-768 for WireGuard since Nov 27, 2026."
+  },
+  {
+   "slug": "ledger",
+   "name": "Ledger (hardware wallets)",
+   "vendor": "Ledger",
+   "category": "crypto",
+   "website": "https://www.ledger.com/",
+   "summary": "Planned: Ledger says a hybrid post-quantum Secure Channel and the first post-quantum hardware accelerators (in Ledger Atom) come in 2027, with signed updates and Genuine Check moving to quantum-resistant algorithms later. Nothing to do now beyond keeping Ledger software updated.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid classical + ML-KEM",
+    "since": "",
+    "scope": "Secure Channel between Ledger devices and Ledger's servers (HSMs)",
+    "notes": "Ledger gives no month.",
+    "announced": "2026-12-03",
+    "target": "2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "Signed firmware updates and Genuine Check on Ledger OS and Ledger HSMs",
+    "notes": "Ledger's developer SDK has had experimental ML-KEM and ML-DSA since June 2026, without side-channel protections yet; a hardened SDK is planned for 2027. Post-quantum hardware accelerators arrive in Ledger Atom in 2027.",
+    "announced": "2026-12-03",
+    "target": "Not dated"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now. You don't need to move funds or replace your device; keep Ledger OS and your apps updated so the new cryptography reaches you.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Preparing for post-quantum cryptography",
+     "url": "https://www.ledger.com/blog-preparing-post-quantum-cryptography",
+     "publisher": "Ledger",
+     "date": "2026-12-03",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Whether blockchains themselves move to PQ signatures depends on each chain; Ledger only recommends hybrid schemes.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Ledger: hybrid post-quantum Secure Channel and hardware support planned for 2027 (Dec 3)."
   },
   {
    "slug": "lets-encrypt",

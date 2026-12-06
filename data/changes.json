@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-06T10:07:39Z",
+  "type": "added",
+  "slug": "ledger",
+  "name": "Ledger (hardware wallets)"
+ },
+ {
+  "date": "2026-12-06T10:07:39Z",
+  "type": "added",
+  "slug": "age",
+  "name": "age (file encryption)"
+ },
+ {
   "date": "2026-12-06T08:21:18Z",
   "type": "added",
   "slug": "ton",
