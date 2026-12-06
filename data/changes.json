@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-06T14:09:48Z",
+  "type": "added",
+  "slug": "pera-wallet",
+  "name": "Pera Wallet (Algorand)"
+ },
+ {
+  "date": "2026-12-06T14:09:48Z",
+  "type": "added",
+  "slug": "ibm",
+  "name": "IBM (Z, LinuxONE and Power servers)"
+ },
+ {
   "date": "2026-12-06T11:54:29Z",
   "type": "added",
   "slug": "x-money",

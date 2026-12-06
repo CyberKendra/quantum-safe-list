@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-06.1154",
- "generated_at": "2026-12-06T11:54:29Z",
+ "dataset_version": "2026-12-06.1409",
+ "generated_at": "2026-12-06T14:09:48Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -853,7 +853,7 @@
    "vendor": "Bitcoin (open-source network)",
    "category": "crypto",
    "website": "https://bitcoin.org",
-   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. Proposals exist, like BIP 360 (a draft that hides public keys) and hash-based signature schemes, but none has been accepted or scheduled.",
+   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 3, 2026 nine prominent Bitcoin developers made post-quantum signatures their top priority and pledged draft proposals by the end of January 2027, using hash-based signatures. Adoption is up to users and no activation date exists.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -868,9 +868,9 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "BIP 360 (Pay-to-Merkle-Root) is a Draft soft-fork proposal that removes Taproot's key-path spend to reduce exposure; it does not add post-quantum signatures. Blockstream researcher Jonas Nick told Cointelegraph (Dec 1, 2026) he expects a concrete proposal building on the hash-based SHRINCS+ scheme in 2027. Other proposals would freeze coins that don't migrate. None has community consensus or an activation date.",
-    "announced": "",
-    "target": ""
+    "notes": "Dec 3, 2026: nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said in a joint statement on the Delving Bitcoin forum that they will draft a post-quantum signature scheme, a way to use it in Bitcoin Script and at least one new output type by the end of January 2027, considering only hash-based schemes (such as SLH-DSA and Blockstream's SHRINCS). They sign as individuals, not for Bitcoin Core. BIP 360 (Pay-to-Merkle-Root) is a separate Draft soft fork that reduces exposure but adds no post-quantum signatures. Other proposals would freeze coins that don't migrate. None has consensus or an activation date.",
+    "announced": "2026-12-03",
+    "target": "Draft proposals by end of January 2027 (no activation date)"
    },
    "certs": {
     "status": "unknown",
@@ -898,14 +898,21 @@
      "publisher": "Cointelegraph",
      "date": "2026-12-01",
      "first_party": false
+    },
+    {
+     "title": "Nine Bitcoin developers make post-quantum signatures their top priority",
+     "url": "https://www.bankless.com/read/news/nine-bitcoin-developers-make-post-quantum-signatures-their-top-priority",
+     "publisher": "Bankless",
+     "date": "2026-12-04",
+     "first_party": false
     }
    ],
    "confidence": "high",
    "internal_notes": "Second source title paraphrased from the article.",
-   "verified": "2026-12-05",
+   "verified": "2026-12-06",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Bitcoin: no post-quantum upgrade agreed; BIP 360 is a draft and a hash-based proposal is expected in 2027."
+   "change_note": "Nine Bitcoin developers pledged post-quantum signature drafts by end of January 2027 (Dec 3); still no agreed upgrade."
   },
   {
    "slug": "bitwarden",
@@ -3776,6 +3783,59 @@
    "lead": ""
   },
   {
+   "slug": "ibm",
+   "name": "IBM (Z, LinuxONE and Power servers)",
+   "vendor": "IBM",
+   "category": "web-infrastructure",
+   "website": "https://www.ibm.com/quantum/quantum-safe",
+   "summary": "Partly: IBM z17, LinuxONE 5 and Power11 servers and IBM's hardware security modules already support NIST's post-quantum algorithms, including quantum-safe secure boot. IBM plans post-quantum key exchange across its communication protocols in 2027 and broad protection by 2029.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "ML-KEM (hybrid recommended)",
+    "since": "",
+    "scope": "Communication protocols across IBM products",
+    "notes": "IBM's Dec 3, 2026 roadmap: post-quantum key exchange across communication protocols in 2027, stronger encryption and key protection for stored data through 2028.",
+    "announced": "2026-12-03",
+    "target": "2027; stored-data protection through 2028"
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "Secure boot on z17, LinuxONE 5 and Power11; NIST post-quantum algorithms in Crypto Express 8S and IBM 4770 hardware security modules.",
+    "notes": "IBM targets resilience against the most relevant quantum risks by 2029.",
+    "announced": "2026-12-03",
+    "target": "Wider quantum-resistant signatures 2028-2029; operating systems and infrastructure software by 2029"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on for the built-in features. IBM advises starting with data in transit that must stay secret for years, checking hardware early and asking suppliers which algorithms they support.",
+   "min_version": "z17, LinuxONE 5, Power11",
+   "sources": [
+    {
+     "title": "IBM advances quantum-safe security",
+     "url": "https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography",
+     "publisher": "IBM",
+     "date": "2026-12-03",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Roadmap is broad; IBM Cloud not mentioned. Date per coordinator (Dec 3); page date not confirmed in fetch.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added IBM: post-quantum on its newest servers and HSMs now; key exchange across protocols in 2027, broad protection by 2029."
+  },
+  {
    "slug": "imessage",
    "name": "iMessage",
    "vendor": "Apple Inc.",
@@ -5815,6 +5875,59 @@
    ]
   },
   {
+   "slug": "pera-wallet",
+   "name": "Pera Wallet (Algorand)",
+   "vendor": "Pera",
+   "category": "crypto",
+   "website": "https://perawallet.app/",
+   "summary": "Yes, if you switch: Pera now offers optional Algorand Quantum Accounts signed with FALCON, a post-quantum signature scheme. You can create one or rekey an existing account to it and keep your address. Regular accounts stay classical, and your EVM addresses aren't covered.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "FALCON (NIST-selected post-quantum signatures)",
+    "since": "2026-12",
+    "scope": "Algorand accounts in Pera on iOS, Android and the Chrome extension, when you create a Quantum Account or rekey to one.",
+    "notes": "Quantum-signed transactions need a higher minimum network fee. A Quantum Account can't be part of a shared (multisig) account, EVM addresses aren't quantum-resilient, and some dApps may not fully support it. Rekeying a Ledger account is possible but not recommended.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update Pera, tap + on Home and choose Algorand Quantum Account, and back up its 25-word passphrase. To protect an existing account, create the Quantum Account first, then open the account and go to More > Rekey Account > To a quantum account. After rekeying, the old passphrase can no longer sign for that account.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Create or upgrade to a Quantum Account on Pera Wallet",
+     "url": "https://support.perawallet.app/en/article/create-or-upgrade-to-a-quantum-account-on-pera-wallet-19d53rn/",
+     "publisher": "Pera Wallet Support",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Help page names FALCON but not the variant; coordinator's report said FALCON-1024 and version 8 (not confirmed on the page).",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Pera Wallet: optional Algorand Quantum Accounts with FALCON signatures (Dec 2026)."
+  },
+  {
    "slug": "photon",
    "name": "Photon",
    "vendor": "Photon",
@@ -7485,15 +7598,15 @@
    "vendor": "Jason A. Donenfeld / WireGuard project",
    "category": "vpn",
    "website": "https://www.wireguard.com",
-   "summary": "Not built in: the WireGuard protocol's key exchange is classical (Curve25519). It has an optional pre-shared key that can add post-quantum resistance, but you must create and share that key safely yourself. VPN services like Mullvad and NordVPN add post-quantum layers on top.",
+   "summary": "Not built in: the WireGuard protocol's key exchange is classical (Curve25519). It has an optional pre-shared key that can add post-quantum resistance, but you must create and share that key safely yourself. Creator Jason Donenfeld said on Dec 2, 2026 that he has started planning a quantum-hardened WireGuard v2, at an early, exploratory stage with no date.",
    "transport": {
     "status": "optin",
     "algorithm": "Optional pre-shared symmetric key mixed into the Curve25519 Noise_IKpsk2 handshake (no post-quantum KEM)",
     "since": "",
     "scope": "Any WireGuard tunnel where both peers set the same PresharedKey.",
-    "notes": "WireGuard's protocol page offers the pre-shared key 'for, say, post-quantum resistance'. There's no official WireGuard v2 or post-quantum key exchange announcement as of Dec 5, 2026.",
-    "announced": "",
-    "target": ""
+    "notes": "WireGuard's protocol page offers the pre-shared key 'for, say, post-quantum resistance'. On Dec 2, 2026 Jason Donenfeld told the WireGuard mailing list he has begun charting a path to a quantum-hardened v2; he called it early and exploratory, and gave no algorithms or release date. VPN services like Mullvad and NordVPN already add their own post-quantum layers.",
+    "announced": "2026-12-02",
+    "target": "WireGuard v2 (exploratory, no date)"
    },
    "auth": {
     "status": "none",
@@ -7523,14 +7636,21 @@
      "publisher": "WireGuard",
      "date": "",
      "first_party": true
+    },
+    {
+     "title": "WireGuard creator talks post-quantum cryptography support for new version",
+     "url": "https://www.techradar.com/vpn/vpn-services/wireguard-creator-talks-post-quantum-cryptography-support-for-new-version-following-nsa-warning",
+     "publisher": "TechRadar",
+     "date": "2026-12-04",
+     "first_party": false
     }
    ],
    "confidence": "high",
    "internal_notes": "Dec 2026 HN thread (Tailscale's apenwarr): 'nothing to announce yet' on a v2.",
-   "verified": "2026-12-05",
+   "verified": "2026-12-06",
    "logo_url": "",
    "lead": "transport",
-   "change_note": "Added WireGuard: no built-in post-quantum key exchange; optional pre-shared key only."
+   "change_note": "Jason Donenfeld has started planning a quantum-hardened WireGuard v2 (Dec 2, 2026); early, no date."
   },
   {
    "slug": "wolfssl",

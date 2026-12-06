@@ -1,8 +1,8 @@
 {
- "hash": "46ccee9f17ddb35cb00ea430684f8ab5229f356ace8956e56346d39149eac0ef",
- "built_at": "2026-12-06T11:54:29Z",
- "dataset_version": "2026-12-06.1154",
- "data_changed_at": "2026-12-06T11:54:29Z",
+ "hash": "2f22dbb0447b632123c1cfccab26ac7fc157f06c124800a75ee4dc4a80d8350e",
+ "built_at": "2026-12-06T14:09:48Z",
+ "dataset_version": "2026-12-06.1409",
+ "data_changed_at": "2026-12-06T14:09:48Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -100,7 +100,7 @@
    "transport": "unknown",
    "auth": "none",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-06"
   },
   "bitwarden": {
    "name": "Bitwarden",
@@ -389,6 +389,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "ibm": {
+   "name": "IBM (Z, LinuxONE and Power servers)",
+   "transport": "announced",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-06"
+  },
   "imessage": {
    "name": "iMessage",
    "transport": "on",
@@ -606,6 +613,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "pera-wallet": {
+   "name": "Pera Wallet (Algorand)",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-06"
+  },
   "photon": {
    "name": "Photon",
    "transport": "on",
@@ -786,7 +800,7 @@
    "transport": "optin",
    "auth": "none",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-06"
   },
   "wolfssl": {
    "name": "wolfSSL",
