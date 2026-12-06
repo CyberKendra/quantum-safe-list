@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-05T05:11:52Z",
+ "fetched_at": "2026-12-06T20:33:31Z",
  "posts": [
+  {
+   "title": "Five Free OSINT Tools Every Security Team Should Know",
+   "url": "https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html",
+   "date": "2026-12-06",
+   "categories": [
+    "OSINT",
+    "Cybersecurity",
+    "cyber security"
+   ],
+   "pq": false
+  },
   {
    "title": "Android 18 Beta 1: Features, Pixel List and How to Install",
    "url": "https://www.cyberkendra.com/2026/12/android-18-beta-1-pixel-features-install.html",
@@ -90,17 +101,6 @@
     "RSA-2048"
    ],
    "pq": true
-  },
-  {
-   "title": "Claude Fable 5.2 API Pricing, 5.1 Migration Breaking Changes, and Effort Tuning Guide",
-   "url": "https://www.cyberkendra.com/2026/11/claude-fable-5-2-api-pricing-5-1-migration-breaking-changes-and-effort-tuning-guide.html",
-   "date": "2026-11-30",
-   "categories": [
-    "AI",
-    "Tips",
-    "Claude Fable"
-   ],
-   "pq": false
   },
   {
    "title": "Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof",
