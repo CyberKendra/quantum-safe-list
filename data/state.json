@@ -1,8 +1,8 @@
 {
- "hash": "2f22dbb0447b632123c1cfccab26ac7fc157f06c124800a75ee4dc4a80d8350e",
- "built_at": "2026-12-06T14:09:48Z",
- "dataset_version": "2026-12-06.1409",
- "data_changed_at": "2026-12-06T14:09:48Z",
+ "hash": "54b81a29045155bef64ae4258e7c5b50651897ef751c63176fc66338404b00b4",
+ "built_at": "2026-12-06T14:11:55Z",
+ "dataset_version": "2026-12-06.1411",
+ "data_changed_at": "2026-12-06T14:11:55Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -777,9 +777,9 @@
   "vercel": {
    "name": "Vercel",
    "transport": "on",
-   "auth": "unknown",
-   "certs": "unknown",
-   "verified": "2026-12-04"
+   "auth": "announced",
+   "certs": "none",
+   "verified": "2026-12-06"
   },
   "whatsapp": {
    "name": "WhatsApp",

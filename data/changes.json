@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-06T14:11:55Z",
+  "type": "status",
+  "slug": "vercel",
+  "name": "Vercel",
+  "part": "certs",
+  "from": "unknown",
+  "to": "none"
+ },
+ {
+  "date": "2026-12-06T14:11:55Z",
+  "type": "status",
+  "slug": "vercel",
+  "name": "Vercel",
+  "part": "auth",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-06T14:09:48Z",
   "type": "added",
   "slug": "pera-wallet",

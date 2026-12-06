@@ -249,7 +249,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
-| **Vercel** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/vercel?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://vercel.com/changelog/post-quantum-crypto) |
+| **Vercel** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/vercel?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography) |
 
 ### W
 
@@ -314,6 +314,8 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 6, 2026: Vercel: Certificates ⚪ Unknown → ⚪ Not yet
+- Dec 6, 2026: Vercel: Signatures ⚪ Unknown → 🔵 Planned
 - Dec 6, 2026: Added Pera Wallet (Algorand)
 - Dec 6, 2026: Added IBM (Z, LinuxONE and Power servers)
 - Dec 6, 2026: Added X Money
@@ -322,8 +324,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 6, 2026: Added age (file encryption)
 - Dec 6, 2026: Added TON (The Open Network)
 - Dec 6, 2026: Added Orbeon Forms
-- Dec 6, 2026: Added OpenAI (ChatGPT and API)
-- Dec 6, 2026: Added Anthropic (Claude and API)
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -343,7 +343,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-06.1409). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-06.1411). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

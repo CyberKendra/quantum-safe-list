@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-06.1409",
- "generated_at": "2026-12-06T14:09:48Z",
+ "dataset_version": "2026-12-06.1411",
+ "generated_at": "2026-12-06T14:11:55Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7400,29 +7400,36 @@
    "vendor": "Vercel",
    "category": "web-infrastructure",
    "website": "https://vercel.com/",
-   "summary": "Yes for visitors' connections: since November 2025 HTTPS connections to all Vercel deployments use post-quantum key exchange automatically in modern browsers, with no setup or extra cost.",
+   "summary": "Yes for visitors' connections: since November 2025 every Vercel deployment uses hybrid X25519MLKEM768 key exchange automatically in modern browsers. Certificates are still classical (RSA-2048, moving to ECDSA P-384 on renewal), and Vercel says its OIDC tokens will move to post-quantum signatures like ML-DSA, with no date.",
    "transport": {
     "status": "on",
-    "algorithm": "Post-quantum TLS key exchange (Vercel does not name the algorithm in its changelog)",
+    "algorithm": "Hybrid X25519MLKEM768",
     "since": "2025-11-07",
-    "scope": "TLS handshakes for HTTPS connections to the Vercel network, all deployments.",
-    "notes": "No configuration needed. Vercel's encryption docs have the details.",
+    "scope": "Incoming HTTPS to all Vercel deployments (TLS 1.3 preferred, TLS 1.2 minimum), plus outgoing connections from supported Node.js runtimes.",
+    "notes": "Vercel's Dec 3, 2026 post: all supported Node.js versions support X25519MLKEM768 for outgoing calls (Vercel has applied the needed Node.js 22 and 24 updates); Node.js 20 or older doesn't, so upgrade to Node.js 24. The Python runtime is being updated to use post-quantum ciphers. Outgoing calls only get it if the other service supports it.",
     "announced": "",
     "target": ""
    },
    "auth": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "ML-DSA (or similar post-quantum signatures)",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "OIDC tokens issued by Vercel KMS",
+    "notes": "Vercel says the rollout will be careful because post-quantum signatures are much larger. JWTs signed with shared-key (symmetric) algorithms aren't affected.",
+    "announced": "2026-12-03",
+    "target": "Not dated"
    },
-   "action_needed": false,
-   "steps": "Nothing to do. Visitors on current browsers get it automatically.",
-   "min_version": "",
+   "action_needed": true,
+   "steps": "Nothing to do for visitors' connections or certificates. If your functions run on Node.js 20 or older, upgrade to Node.js 24 so outgoing connections use post-quantum key exchange, and check that the outside services you call support it.",
+   "min_version": "Node.js 22+ for outgoing connections (24 recommended)",
    "sources": [
+    {
+     "title": "Vercel's response to the NSA guidance on post-quantum cryptography",
+     "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+     "publisher": "Vercel",
+     "date": "2026-12-03",
+     "first_party": true
+    },
     {
      "title": "Post-quantum crypto (changelog)",
      "url": "https://vercel.com/changelog/post-quantum-crypto",
@@ -7431,20 +7438,21 @@
      "first_party": true
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Changelog names no algorithm; assumed X25519MLKEM768 like other edges but not stated, so algorithm field says so.",
-   "verified": "2026-12-04",
+   "confidence": "high",
+   "internal_notes": "Algorithm now named in Vercel's Dec 3 post.",
+   "verified": "2026-12-06",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "none",
+    "algorithm": "RSA-2048 today; ECDSA P-384 on renewal (classical)",
     "since": "",
-    "scope": "",
-    "notes": "Vercel's changelog does not mention certificates.",
-    "announced": "",
-    "target": ""
+    "scope": "Vercel-managed TLS certificates",
+    "notes": "No publicly trusted post-quantum certificates exist yet; Vercel says it will roll them out automatically once CAs and browsers adopt them, expected in 2027.",
+    "announced": "2026-12-03",
+    "target": "2027 (follows CAs and browsers)"
    },
-   "lead": ""
+   "lead": "transport",
+   "change_note": "Vercel, Dec 3, 2026: certificates move to ECDSA P-384 on renewal, OIDC tokens to ML-DSA (no date); Node.js 20 or older needs an upgrade."
   },
   {
    "slug": "whatsapp",
