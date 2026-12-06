@@ -1,8 +1,8 @@
 {
- "hash": "22f2da8a1c99d39b900adb39787be91876c8c5ed567d66ae918024bb15562bea",
- "built_at": "2026-12-05T15:14:38Z",
- "dataset_version": "2026-12-05.1514",
- "data_changed_at": "2026-12-05T15:14:38Z",
+ "hash": "17e13d53fd9303531e9f76427c4be324735ec9d9f199c317ab77f31178f6212f",
+ "built_at": "2026-12-06T08:21:18Z",
+ "dataset_version": "2026-12-06.0821",
+ "data_changed_at": "2026-12-06T08:21:18Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -31,6 +31,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "anthropic": {
+   "name": "Anthropic (Claude and API)",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-06"
   },
   "icloud": {
    "name": "Apple iCloud",
@@ -338,7 +345,7 @@
    "transport": "on",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-06"
   },
   "google-cloud-load-balancing": {
    "name": "Google Cloud Load Balancing",
@@ -492,7 +499,7 @@
    "transport": "on",
    "auth": "none",
    "certs": "none",
-   "verified": "2026-12-04"
+   "verified": "2026-12-06"
   },
   "netskope": {
    "name": "Netskope One (Next Gen SWG)",
@@ -536,6 +543,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "openai": {
+   "name": "OpenAI (ChatGPT and API)",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-06"
+  },
   "openssh": {
    "name": "OpenSSH",
    "transport": "on",
@@ -556,6 +570,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "orbeon-forms": {
+   "name": "Orbeon Forms",
+   "transport": "optin",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-06"
   },
   "outlook": {
    "name": "Outlook.com / Microsoft 365 Outlook",
@@ -710,6 +731,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "ton": {
+   "name": "TON (The Open Network)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-06"
   },
   "tuta": {
    "name": "Tuta Mail",

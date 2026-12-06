@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-06T08:21:18Z",
+  "type": "added",
+  "slug": "ton",
+  "name": "TON (The Open Network)"
+ },
+ {
+  "date": "2026-12-06T08:21:18Z",
+  "type": "added",
+  "slug": "orbeon-forms",
+  "name": "Orbeon Forms"
+ },
+ {
+  "date": "2026-12-06T08:21:18Z",
+  "type": "added",
+  "slug": "openai",
+  "name": "OpenAI (ChatGPT and API)"
+ },
+ {
+  "date": "2026-12-06T08:21:18Z",
+  "type": "added",
+  "slug": "anthropic",
+  "name": "Anthropic (Claude and API)"
+ },
+ {
   "date": "2026-12-05T15:14:38Z",
   "type": "added",
   "slug": "photon",

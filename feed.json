@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-05.1514",
- "generated_at": "2026-12-05T15:14:38Z",
+ "dataset_version": "2026-12-06.0821",
+ "generated_at": "2026-12-06T08:21:18Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -269,6 +269,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "anthropic",
+   "name": "Anthropic (Claude and API)",
+   "vendor": "Anthropic",
+   "category": "cloud-apps",
+   "website": "https://www.anthropic.com/",
+   "summary": "Planned: in a Dec 5, 2026 joint statement, Anthropic and its co-signer said they are moving their own systems to post-quantum cryptography in the first half of 2027, with critical systems finishing earlier. The statement names no products and asks nothing of users.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Anthropic's own systems (the statement does not say which ones)",
+    "notes": "The statement does not say whether this covers connections to its apps and API, internal systems, or both.",
+    "announced": "2026-12-05",
+    "target": "First half of 2027; critical systems earlier"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Anthropic's own systems (not specified)",
+    "notes": "No algorithms or products named.",
+    "announced": "2026-12-05",
+    "target": "First half of 2027; critical systems earlier"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. The migration is on the company's side; no user action was announced.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Joint statement on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "publisher": "OpenAI and Anthropic",
+     "date": "2026-12-05",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Statement is broad ('our own systems'); couldn't test the live TLS key exchange from here (proxy terminates TLS). Status reflects the plan only.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Anthropic (Claude and API): joint statement with its co-signer (Dec 5) moves its own systems to post-quantum in the first half of 2027."
   },
   {
    "slug": "icloud",
@@ -3317,7 +3370,7 @@
    ],
    "confidence": "high",
    "internal_notes": "Transport: confirmed from Google blog + Chrome 131 notes date + Chromium commit. Chrome 131 release notes page itself does not list ML-KEM; the 131 version comes from Google's 2024-09 blog and Cloudflare's table. Chrome on iOS behaviour not checked separately. Auth: Google Feb 2026 blog gives phased MTC plan; Cloudflare Sept 2026 post says Chrome Beta 146 experiment wound down Aug 2026.",
-   "verified": "2026-12-04",
+   "verified": "2026-12-06",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -3329,7 +3382,7 @@
     "target": ""
    },
    "lead": "",
-   "change_note": "Google, Dec 3, 2026: Chrome intends to distrust ECDSA P-256 CA keys from March 15, 2027 and to support post-quantum Merkle Tree Certificates very early in 2027."
+   "change_note": "Re-checked against Google's Dec 3, 2026 post: P-256 CA keys distrusted from March 15, 2027; Merkle Tree Certificates very early 2027."
   },
   {
    "slug": "google-cloud-load-balancing",
@@ -4736,7 +4789,7 @@
    "transport": {
     "status": "on",
     "algorithm": "Hybrid classical + ML-KEM (X25519MLKEM768)",
-    "since": "",
+    "since": "2026-12-04",
     "scope": "Browser-to-edge HTTPS on Netlify's Standard Edge and High-Performance Edge, and api.netlify.com. About 53% of HTTPS traffic to the edge used it on 2026-12-04, per Netlify.",
     "notes": "Netlify says it is auditing its other services, adding P-384 key exchange to the edge and bringing post-quantum algorithms to every Netlify surface, with no dates.",
     "announced": "",
@@ -4765,7 +4818,7 @@
    ],
    "confidence": "high",
    "internal_notes": "",
-   "verified": "2026-12-04",
+   "verified": "2026-12-06",
    "logo_url": "",
    "certs": {
     "status": "none",
@@ -4776,7 +4829,8 @@
     "announced": "",
     "target": "2027 (follows Let's Encrypt)"
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Re-checked against Netlify's Dec 4, 2026 post: hybrid ML-KEM by default on the edge and api.netlify.com; certificates still classical."
   },
   {
    "slug": "netskope",
@@ -5182,6 +5236,59 @@
    ]
   },
   {
+   "slug": "openai",
+   "name": "OpenAI (ChatGPT and API)",
+   "vendor": "OpenAI",
+   "category": "cloud-apps",
+   "website": "https://openai.com/",
+   "summary": "Planned: in a Dec 5, 2026 joint statement, OpenAI and its co-signer said they are moving their own systems to post-quantum cryptography in the first half of 2027, with critical systems finishing earlier. The statement names no products and asks nothing of users.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "OpenAI's own systems (the statement does not say which ones)",
+    "notes": "The statement does not say whether this covers connections to its apps and API, internal systems, or both.",
+    "announced": "2026-12-05",
+    "target": "First half of 2027; critical systems earlier"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "OpenAI's own systems (not specified)",
+    "notes": "No algorithms or products named.",
+    "announced": "2026-12-05",
+    "target": "First half of 2027; critical systems earlier"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. The migration is on the company's side; no user action was announced.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Joint statement on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+     "publisher": "OpenAI and Anthropic",
+     "date": "2026-12-05",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Statement is broad ('our own systems'); couldn't test the live TLS key exchange from here (proxy terminates TLS). Status reflects the plan only.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added OpenAI (ChatGPT and API): joint statement with its co-signer (Dec 5) moves its own systems to post-quantum in the first half of 2027."
+  },
+  {
    "slug": "openssh",
    "name": "OpenSSH",
    "vendor": "OpenBSD Project",
@@ -5372,6 +5479,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added OpenVPN: hybrid ML-KEM in Access Server and Connect (macOS, iOS, Android); Windows Dec 2026, CloudConnexa Jan 2027."
+  },
+  {
+   "slug": "orbeon-forms",
+   "name": "Orbeon Forms",
+   "vendor": "Orbeon",
+   "category": "developer",
+   "website": "https://www.orbeon.com/",
+   "summary": "Not built in yet: Orbeon Forms 2026.1 moves stored-data and session encryption to AES-256-GCM, which Orbeon calls quantum-resistant, but uses no post-quantum key exchange or signatures itself. You can protect traffic now by turning on hybrid post-quantum TLS at your proxy or server.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "Hybrid TLS 1.3 key exchange such as X25519MLKEM768, set up outside Orbeon Forms",
+    "since": "",
+    "scope": "TLS is handled by your reverse proxy, load balancer or Tomcat/JVM, not by Orbeon Forms, in any version.",
+    "notes": "Orbeon says you don't need to wait for an upgrade to protect traffic on the wire.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "PE license verification moves from SHA1withDSA to SHA256withRSA in 2026.1 (classical).",
+    "notes": "Orbeon says adding ML-DSA license verification will be straightforward once FIPS 140-3 modules with post-quantum support finish certification; no date given.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Turn on hybrid post-quantum TLS 1.3 (ML-KEM) at your reverse proxy, load balancer or Tomcat/JVM. If you use field or attachment encryption, plan the upgrade to 2026.1 and re-encrypt stored data to AES-256-GCM.",
+   "min_version": "2026.1 (AES-256-GCM data encryption)",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography in Orbeon Forms",
+     "url": "https://www.orbeon.com/2026/12/post-quantum-cryptography-in-orbeon-forms",
+     "publisher": "Orbeon",
+     "date": "2026-12-06",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Transport set to opt-in because PQ TLS is the customer's proxy/server setting, not an Orbeon feature.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Orbeon Forms: 2026.1 moves to AES-256-GCM; post-quantum TLS is set at your proxy (Dec 6)."
   },
   {
    "slug": "outlook",
@@ -6880,6 +7040,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "ton",
+   "name": "TON (The Open Network)",
+   "vendor": "TON Core",
+   "category": "crypto",
+   "website": "https://ton.org/",
+   "summary": "Planned: TON Core says popular TON wallets will let users create post-quantum keys within about two weeks of its early-December 2026 post, with validator tools to follow. Algorithm details are still to be published, and there's nothing to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Wallet and validator keys: users will be able to create post-quantum keys and link them to existing keys on-chain",
+    "notes": "TON Core says algorithm details and message formats will be published soon. If current cryptography is found vulnerable, it plans to halt the chain and hard fork, moving wallets with registered post-quantum keys and their funds as of the fork.",
+    "announced": "2026-12-05",
+    "target": "About two weeks after the announcement (late December 2026)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. When your TON wallet adds post-quantum keys, create one and link it on-chain as the wallet guides you. Ignore unofficial instructions or links asking you to move funds.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "TON Core post on post-quantum keys",
+     "url": "https://t.me/toncore/139",
+     "publisher": "TON Core (Telegram)",
+     "date": "2026-12",
+     "first_party": true
+    },
+    {
+     "title": "TON Core plans quantum-resistant key upgrade",
+     "url": "https://www.hokanews.com/2026/12/ton-core-plans-quantum-resistant-key.html",
+     "publisher": "Hokanews",
+     "date": "2026-12-05",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Telegram post shows no date; Hokanews dates the announcement Dec 5. Wallets not named; algorithm not yet published.",
+   "verified": "2026-12-06",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added TON: TON Core says popular wallets get post-quantum keys within about two weeks (Dec 2026)."
   },
   {
    "slug": "tuta",
