@@ -1,8 +1,8 @@
 {
- "hash": "2b8385c4146dc87da2a918a92d1c4712154b0696b8c9e3ace368dfa76e7df207",
- "built_at": "2026-12-07T10:14:20Z",
- "dataset_version": "2026-12-07.1014",
- "data_changed_at": "2026-12-07T10:14:20Z",
+ "hash": "84cff0612d5cb778cc5ebe0a747443f06cb3355b8355c38366732c18355c3c28",
+ "built_at": "2026-12-07T17:11:15Z",
+ "dataset_version": "2026-12-07.1711",
+ "data_changed_at": "2026-12-07T17:11:15Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -381,6 +381,13 @@
    "auth": "announced",
    "certs": "announced",
    "verified": "2026-12-04"
+  },
+  "grapheneos": {
+   "name": "GrapheneOS",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "none",
+   "verified": "2026-12-07"
   },
   "grok": {
    "name": "Grok",

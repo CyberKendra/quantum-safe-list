@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07T17:11:15Z",
+  "type": "added",
+  "slug": "grapheneos",
+  "name": "GrapheneOS"
+ },
+ {
   "date": "2026-12-07T10:14:20Z",
   "type": "added",
   "slug": "tron",

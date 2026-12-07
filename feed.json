@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-07.1014",
- "generated_at": "2026-12-07T10:14:20Z",
+ "dataset_version": "2026-12-07.1711",
+ "generated_at": "2026-12-07T17:11:15Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3737,6 +3737,66 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "grapheneos",
+   "name": "GrapheneOS",
+   "vendor": "GrapheneOS Foundation",
+   "category": "operating-systems",
+   "website": "https://grapheneos.org/",
+   "summary": "Yes for connections: GrapheneOS says hybrid post-quantum key exchange is already fully deployed in the OS (as in AOSP) and all of its own services, with nothing to turn on. Signatures are still classical for now; it plans hybrid post-quantum signing for its own apps and ML-DSA verified boot at its Pixel 11 launch, with no dates.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid post-quantum key exchange (algorithm not named by GrapheneOS)",
+    "since": "",
+    "scope": "Key exchange in the OS (inherited from AOSP) and all GrapheneOS services, per the project.",
+    "notes": "GrapheneOS's official forum account: 'Hybrid post-quantum cryptography is already fully deployed for key exchange in AOSP and GrapheneOS', covering 'all of our services'. It doesn't list the services one by one.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Hybrid APK signing (Android 17); ML-DSA verified boot (Android 17 QPR2)",
+    "since": "",
+    "scope": "GrapheneOS's standalone app releases and verified boot on Pixel 11",
+    "notes": "Older supported Pixels verify chip and secure element firmware with P-384 and the OS with RSA-4096. GrapheneOS says it's fine to keep using RSA and ECDSA for signing for now, and that replacing P-256 everywhere isn't realistic yet.",
+    "announced": "2026-12-04",
+    "target": "Pixel 11 launch for verified boot (no date)"
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "GrapheneOS says hybrid certificates aren't standardised or needed yet; it has replaced or plans to replace many P-256 certificates.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to turn on. Keep GrapheneOS updated.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "New NSA advisory to move away from classical crypto immediately (GrapheneOS forum)",
+     "url": "https://discuss.grapheneos.org/d/43918-new-nsa-advisory-to-move-away-from-classical-crypto-immediately",
+     "publisher": "GrapheneOS (official forum account)",
+     "date": "2026-12",
+     "first_party": true
+    },
+    {
+     "title": "GrapheneOS post-quantum security for apps and Pixel 11",
+     "url": "https://www.androidheadlines.com/2026/12/grapheneos-post-quantum-security-apps-pixel-11.html",
+     "publisher": "Android Headlines",
+     "date": "2026-12-04",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Forum posts undated in fetch; services not itemised.",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added GrapheneOS: hybrid post-quantum key exchange in the OS and its services; PQ app signing and ML-DSA verified boot planned for Pixel 11."
   },
   {
    "slug": "grok",
