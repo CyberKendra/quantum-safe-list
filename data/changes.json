@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07T18:11:19Z",
+  "type": "added",
+  "slug": "avalanche",
+  "name": "Avalanche (AVAX)"
+ },
+ {
   "date": "2026-12-07T17:42:03Z",
   "type": "added",
   "slug": "resend",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-07.1742",
- "generated_at": "2026-12-07T17:42:03Z",
+ "dataset_version": "2026-12-07.1811",
+ "generated_at": "2026-12-07T18:11:19Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -721,6 +721,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "avalanche",
+   "name": "Avalanche (AVAX)",
+   "vendor": "Ava Labs",
+   "category": "crypto",
+   "website": "https://www.avax.network/",
+   "summary": "Planned, not live: on Dec 7, 2026 Ava Labs published a working, experimental add-on that lets smart-contract wallets check ML-DSA post-quantum signatures, but it isn't switched on for any network. Native post-quantum signing on the P-Chain and X-Chain is planned as opt-in, with no dates.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Ava Labs lists ML-DSA support in TLS certificates as a future item, with no date.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-44/65/87 (EVM precompile, proof of concept); ML-DSA and SLH-DSA hybrid owners proposed for P-Chain and X-Chain",
+    "since": "",
+    "scope": "Smart-contract wallet signatures (C-Chain or EVM L1s, once enabled); native P-Chain and X-Chain transaction signing, opt-in",
+    "notes": "The precompile is experimental code under review and not deployed. Ava Labs also plans to replace ICM's BLS signatures without user changes.",
+    "announced": "2026-12-07",
+    "target": "No dates"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. To limit key exposure, Ava Labs suggests single-use addresses; validators can send P-Chain staking outputs to fresh addresses. Opt in to post-quantum signing on the P-Chain and X-Chain once it ships.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Avalanche publishes working proof of concept for post-quantum signature verification",
+     "url": "https://www.avalanche.com/about/blog/avalanche-publishes-working-proof-of-concept-post-quantum-signature-verification",
+     "publisher": "Ava Labs",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Avalanche: experimental ML-DSA signature check published Dec 7; not live on any network, P-Chain/X-Chain opt-in planned."
   },
   {
    "slug": "aws-lc",

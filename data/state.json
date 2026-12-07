@@ -1,8 +1,8 @@
 {
- "hash": "d9723bae2aed50d03533c48893d7e2f6ca508a5b39ff1d58a8000ae492967f1f",
- "built_at": "2026-12-07T17:42:03Z",
- "dataset_version": "2026-12-07.1742",
- "data_changed_at": "2026-12-07T17:42:03Z",
+ "hash": "f383c3c83ff403a8fe19b223ec67c57bdf9906de250b63f476b69928c2f175e5",
+ "built_at": "2026-12-07T18:11:19Z",
+ "dataset_version": "2026-12-07.1811",
+ "data_changed_at": "2026-12-07T18:11:19Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -80,6 +80,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "avalanche": {
+   "name": "Avalanche (AVAX)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-07"
   },
   "aws-lc": {
    "name": "AWS-LC",
