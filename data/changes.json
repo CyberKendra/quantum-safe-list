@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07T17:42:03Z",
+  "type": "added",
+  "slug": "resend",
+  "name": "Resend"
+ },
+ {
   "date": "2026-12-07T17:11:15Z",
   "type": "added",
   "slug": "grapheneos",

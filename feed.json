@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-07.1711",
- "generated_at": "2026-12-07T17:11:15Z",
+ "dataset_version": "2026-12-07.1742",
+ "generated_at": "2026-12-07T17:42:03Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -6463,6 +6463,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Pushin.eu: opt-in post-quantum SSH keys on port 2222 (Dec 4, 2026)."
+  },
+  {
+   "slug": "resend",
+   "name": "Resend",
+   "vendor": "Resend",
+   "category": "email",
+   "website": "https://resend.com/",
+   "summary": "Yes for connections to Resend: its API, dashboard and SMTP relay use TLS 1.3 with hybrid X25519MLKEM768 key exchange automatically for clients that support it. Email signing (DKIM) is still classical RSA; Resend plans ML-DSA-44 signatures once DKIM2 is standardised and mailbox providers check it.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid X25519MLKEM768 (TLS 1.3)",
+    "since": "",
+    "scope": "Connections to Resend's API, dashboard and SMTP relay, for clients that support it (current browsers, OpenSSL 3.5+).",
+    "notes": "Resend's Dec 7, 2026 post doesn't say whether mail it delivers on to recipients' mail servers is protected the same way, or when this was switched on.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-44 under DKIM2, alongside RSA DKIM",
+    "since": "",
+    "scope": "DKIM signatures on email you send",
+    "notes": "Today Resend signs with 1024-bit RSA keys and is moving to 2048-bit (new domains will default to 2048-bit; existing domains need a one-time DNS change). Resend is joining the IETF DKIM working group.",
+    "announced": "2026-12-07",
+    "target": "Once DKIM2 is standardised and mailbox providers verify it (no date)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Nothing to switch on for API or SMTP connections. When Resend shows new 2048-bit DKIM records in your dashboard, add them to your DNS; your current key keeps signing until the new records verify.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Resend and post-quantum cryptography for email",
+     "url": "https://resend.com/blog/resend-and-post-quantum-cryptography-for-email",
+     "publisher": "Resend",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Stored content AES-256-GCM and webhook HMAC-SHA256 listed as not affected.",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Resend: hybrid post-quantum TLS for its API, dashboard and SMTP relay; post-quantum DKIM planned (Dec 7)."
   },
   {
    "slug": "rustls",
