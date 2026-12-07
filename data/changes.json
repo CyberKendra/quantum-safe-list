@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "added",
+  "slug": "tron",
+  "name": "TRON"
+ },
+ {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "added",
+  "slug": "teleport",
+  "name": "Teleport"
+ },
+ {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "status",
+  "slug": "openssh",
+  "name": "OpenSSH",
+  "part": "auth",
+  "from": "none",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "added",
+  "slug": "monero",
+  "name": "Monero (XMR)"
+ },
+ {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "added",
+  "slug": "aptos",
+  "name": "Aptos"
+ },
+ {
+  "date": "2026-12-07T10:14:20Z",
+  "type": "status",
+  "slug": "1password",
+  "name": "1Password",
+  "part": "certs",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-06T14:11:55Z",
   "type": "status",
   "slug": "vercel",

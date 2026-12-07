@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-06.1411",
- "generated_at": "2026-12-06T14:11:55Z",
+ "dataset_version": "2026-12-07.1014",
+ "generated_at": "2026-12-07T10:14:20Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -85,7 +85,7 @@
    "vendor": "1Password (AgileBits Inc.)",
    "category": "password-managers",
    "website": "https://1password.com",
-   "summary": "Partly: since 2026 all connections from 1Password's apps and web app to its servers use hybrid post-quantum (X25519MLKEM768) TLS automatically, and it can now create ML-DSA post-quantum passkeys for sites that support them, but 1Password hasn't said its end-to-end vault encryption itself is post-quantum yet.",
+   "summary": "Partly: all connections from 1Password's apps and web app use hybrid post-quantum TLS automatically, and it can create ML-DSA post-quantum passkeys for sites that support them. On Dec 4, 2026 it said it aims to finish its post-quantum migration in 2027, with hybrid ML-DSA/Ed25519 SSH signatures due in Q1 2027.",
    "transport": {
     "status": "partial",
     "algorithm": "X25519MLKEM768 (hybrid TLS key exchange)",
@@ -100,14 +100,21 @@
     "algorithm": "ML-DSA (passkeys)",
     "since": "2026-10-20",
     "scope": "ML-DSA passkeys that 1Password creates and stores for websites that support ML-DSA; creation not available on iOS or in the native macOS autofill extension (sign-in works everywhere). Not the sign-in to your 1Password account itself.",
-    "notes": "1Password only creates ML-DSA passkeys where the website supports them; whether that is automatic or user-selected is not explicit.",
-    "announced": "",
-    "target": ""
+    "notes": "1Password only creates ML-DSA passkeys where the website supports them. Dec 4, 2026 plan: hybrid ML-DSA/Ed25519 signatures for SSH in Q1 2027, post-quantum algorithms paired with a classical one of at least 192-bit strength (such as P-384) where possible, and the whole migration finished in 2027.",
+    "announced": "2026-12-04",
+    "target": "SSH signatures Q1 2027; full migration 2027"
    },
    "action_needed": false,
-   "steps": "Keep 1Password updated (8.12.44+ for ML-DSA passkeys) and use a current Chrome, Edge or Firefox for the web app; post-quantum TLS is automatic.",
+   "steps": "Keep 1Password updated (8.12.44+ for ML-DSA passkeys). You don't need to change your account password, replace passkeys or turn on a setting.",
    "min_version": "1Password 8.12.44 (ML-DSA passkeys)",
    "sources": [
+    {
+     "title": "What NSA's post-quantum guidance means for 1Password customers",
+     "url": "https://1password.com/blog/what-nsas-post-quantum-guidance-means-for-1password-customers",
+     "publisher": "1Password Blog",
+     "date": "2026-12-04",
+     "first_party": true
+    },
     {
      "title": "Post-quantum cryptography (1Password blog)",
      "url": "https://1password.com/blog/post-quantum-cryptography",
@@ -139,18 +146,19 @@
    ],
    "confidence": "high",
    "internal_notes": "Vault data uses symmetric encryption (generally considered quantum-resistant at 256-bit), but the public-key parts (sharing/key wrapping) were not covered by any PQ statement found; hence 'partial'.",
-   "verified": "2026-12-04",
+   "verified": "2026-12-07",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "1Password's web certificates",
+    "notes": "1Password says no publicly trusted post-quantum web certificates exist yet and it will move to Merkle Tree Certificates when providers are ready.",
+    "announced": "2026-12-04",
+    "target": "When providers support MTCs (no date)"
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "1Password, Dec 4, 2026: post-quantum migration to finish in 2027; hybrid ML-DSA/Ed25519 SSH signatures due Q1 2027."
   },
   {
    "slug": "age",
@@ -535,6 +543,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "aptos",
+   "name": "Aptos",
+   "vendor": "Aptos Foundation",
+   "category": "crypto",
+   "website": "https://aptosnetwork.com/",
+   "summary": "Not yet on mainnet: Aptos accepted an optional post-quantum signature scheme (SLH-DSA) in April 2026, and a Petra-built USDC Vault announced Dec 4 can switch to it without changing its address. It runs on devnet only; mainnet needs a governance vote with no date.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "SLH-DSA-SHA2-128s (optional, AIP-137)",
+    "since": "",
+    "scope": "Account signatures; Ed25519 stays the default",
+    "notes": "Devnet only as of Dec 6, 2026, per Crypto Briefing.",
+    "announced": "2026-12-04",
+    "target": "Mainnet after a governance vote (no date)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet; the option isn't on mainnet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Aptos USDC Vault adds post-quantum security path",
+     "url": "https://cryptobriefing.com/aptos-usdc-vault-post-quantum-security/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-06",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Only a news report read; AIP-137 not opened.",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Aptos: optional SLH-DSA signatures on devnet; mainnet needs a governance vote."
   },
   {
    "slug": "atlassian",
@@ -4787,6 +4848,59 @@
    ]
   },
   {
+   "slug": "monero",
+   "name": "Monero (XMR)",
+   "vendor": "Monero project",
+   "category": "crypto",
+   "website": "https://www.getmonero.org/",
+   "summary": "Planned, no dates: Monero posted an accelerated three-stage roadmap on Dec 5, 2026: FCMP++ and Carrot first, then Jamtis addresses with post-quantum privacy, then a fully post-quantum protocol that moves old coins through a turnstile. Nothing for holders to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Draft: SPHINCS+ signatures, FRI-based zk-STARKs, X448 + MIKE key exchange",
+    "since": "",
+    "scope": "Whole protocol (privacy and spending)",
+    "notes": "",
+    "announced": "2026-12-05",
+    "target": "No dates"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Monero accelerates post-quantum roadmap",
+     "url": "https://cryptonews.net/news/analytics/33858473/",
+     "publisher": "Cryptonews",
+     "date": "2026-12-06",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Monero's X post and tevador's GitHub proposal not read directly.",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Monero: accelerated post-quantum roadmap (Dec 5), no dates."
+  },
+  {
    "slug": "firefox",
    "name": "Mozilla Firefox",
    "vendor": "Mozilla",
@@ -5475,13 +5589,13 @@
    "vendor": "OpenBSD Project",
    "category": "libraries",
    "website": "https://www.openssh.org/",
-   "summary": "Yes: OpenSSH 10.0 (April 2025) uses the hybrid mlkem768x25519-sha256 key exchange by default, and PQ key exchange (sntrup761x25519) has been the default since 9.0 in 2022. Not yet for signatures: host and user keys are still classical.",
-   "steps": "Keep both client and server on OpenSSH 10.0 or later so connections use ML-KEM hybrid key exchange automatically. From 10.1 the client warns when a connection is not post-quantum; treat that warning as a sign the server needs upgrading. No PQ host keys exist yet.",
+   "summary": "Yes for connections, opt-in for keys: OpenSSH 10.0 (April 2025) uses hybrid mlkem768x25519-sha256 key exchange by default, and since 10.6 (October 2026) you can use hybrid post-quantum ssh-mldsa44-ed25519 keys. Development code added ML-DSA-87 + ECDSA P-384 signatures on Dec 5, 2026 (not on by default) and made ssh-keygen create ECDSA P-384 keys by default.",
+   "steps": "Keep client and server on OpenSSH 10.0 or later for post-quantum key exchange. For post-quantum keys, update both sides to 10.6 or later and generate an ssh-mldsa44-ed25519 key; regenerate any keys made with the old experimental version. From 10.1 the client warns when a connection isn't post-quantum.",
    "action_needed": false,
    "min_version": "9.0",
    "confidence": "high",
-   "lead": "",
-   "verified": "2026-12-04",
+   "lead": "auth",
+   "verified": "2026-12-07",
    "logo_url": "",
    "internal_notes": "9.0 (2022-04) made sntrup761x25519-sha512 default; 9.9 added mlkem768x25519-sha256; 10.0 (2025-04-09) made it default. OpenSSH says PQ signatures will come 'in the future' with no date. Certs here = SSH certificates, also classical.",
    "transport": {
@@ -5494,13 +5608,13 @@
     "notes": "ML-KEM hybrid available since 9.9, default since 10.0. Earlier default sntrup761x25519-sha512 since 9.0 (2022). 10.1 warns on non-PQ key exchange (WarnWeakCrypto)."
    },
    "auth": {
-    "status": "none",
-    "algorithm": "",
-    "since": "",
-    "announced": "",
-    "target": "",
-    "scope": "Host keys and user keys",
-    "notes": "OpenSSH says it will add PQ signature algorithms in the future; no timeline."
+    "status": "optin",
+    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519); ssh-mldsa87-p384 in development",
+    "since": "2026-10-06",
+    "scope": "Host and user keys you generate with the new key type; regular Ed25519 and ECDSA keys stay classical.",
+    "notes": "OpenSSH 10.6 release notes: 'enable hybrid post-quantum ssh-mldsa44-ed25519 signature algorithm'; keys from the earlier experimental @openssh.com version must be regenerated or removed. Dec 5, 2026 commit adds composite ssh-mldsa87-p384 keys and certificates, 'not yet enabled by default'. Dec 3 commit switches ssh-keygen's default key type to ECDSA P-384 (classical). Neither commit is released yet.",
+    "announced": "2026-12-05",
+    "target": "ssh-mldsa87-p384 in the next release (no date)"
    },
    "certs": {
     "status": "none",
@@ -5512,6 +5626,13 @@
     "notes": "No PQ certificate algorithms."
    },
    "sources": [
+    {
+     "title": "OpenSSH 10.6 release notes",
+     "url": "https://www.openssh.org/txt/release-10.6",
+     "publisher": "OpenSSH",
+     "date": "2026-10-06",
+     "first_party": true
+    },
     {
      "title": "OpenSSH Post-Quantum Cryptography",
      "url": "https://www.openssh.org/pq.html",
@@ -5525,8 +5646,23 @@
      "publisher": "OpenSSH",
      "date": "2025-04-09",
      "first_party": true
+    },
+    {
+     "title": "Add support for composite ML-DSA 87 / ECDSA p384",
+     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+     "publisher": "OpenSSH (GitHub)",
+     "date": "2026-12-05",
+     "first_party": true
+    },
+    {
+     "title": "Switch default key type generated to ECDSA NISTP384",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "publisher": "OpenSSH (GitHub)",
+     "date": "2026-12-03",
+     "first_party": true
     }
-   ]
+   ],
+   "change_note": "OpenSSH: hybrid ssh-mldsa44-ed25519 keys available since 10.6 (Oct 2026); ML-DSA-87 + P-384 added in development code (Dec 5)."
   },
   {
    "slug": "openssl",
@@ -6871,7 +7007,7 @@
    "vendor": "Mysten Labs / Sui Foundation",
    "category": "crypto",
    "website": "https://sui.io/",
-   "summary": "Not yet on mainnet: Sui is adding ML-DSA-65 post-quantum accounts, which have run on devnet since October 2026, with mainnet targeted for Q1 2027. Upgrading will be opt-in and keep your address and seed phrase.",
+   "summary": "Not yet on mainnet: Sui's ML-DSA-65 post-quantum account signatures are now enabled on testnet (protocol version 143), after running on devnet since October 2026. Mainnet is targeted for Q1 2027; upgrading will be opt-in and keep your address and seed phrase.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -6886,7 +7022,7 @@
     "algorithm": "ML-DSA-65 (accounts); SLH-DSA-SHA2-128s (Move smart-contract vaults)",
     "since": "",
     "scope": "Native account signatures (opt-in) and quantum-safe vaults in smart contracts.",
-    "notes": "Devnet v1.82.0 (2026-10-12) added ML-DSA-65 as an account signature type. Sui says timelines depend on audits and testnet feedback.",
+    "notes": "Devnet v1.82.0 (2026-10-12) added ML-DSA-65 as an account signature type. Sui's release notes: ML-DSA-65 account signatures, standalone and as multisig members, are enabled on testnet in protocol version 143 (testnet v1.85.2). A Dec 6 Phemex report says a new build sets them for mainnet in the next protocol upgrade; no date. Sui says timelines depend on audits.",
     "announced": "2026-08-06",
     "target": "Mainnet accounts Q1 2027 (pending audits)"
    },
@@ -6894,6 +7030,13 @@
    "steps": "Nothing to do now. Later you'll derive a quantum-safe key from your existing recovery phrase in your wallet; your address and assets stay where they are.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Sui release notes",
+     "url": "https://www.docs.sui.io/references/release-notes",
+     "publisher": "Sui Docs",
+     "date": "2026-12",
+     "first_party": true
+    },
     {
      "title": "Making Sui quantum-ready",
      "url": "https://www.sui.io/blog/making-sui-quantum-ready",
@@ -6911,7 +7054,7 @@
    ],
    "confidence": "high",
    "internal_notes": "",
-   "verified": "2026-12-04",
+   "verified": "2026-12-07",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -6922,7 +7065,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Sui ML-DSA-65 accounts now enabled on testnet (protocol 143); mainnet still targeted Q1 2027."
   },
   {
    "slug": "surfshark",
@@ -7165,6 +7309,59 @@
    "lead": ""
   },
   {
+   "slug": "teleport",
+   "name": "Teleport",
+   "vendor": "Gravitational (Teleport)",
+   "category": "identity",
+   "website": "https://goteleport.com/",
+   "summary": "Yes for connections: Teleport uses hybrid ML-KEM key exchange by default for most TLS and SSH connections in all supported versions, and in FIPS mode from v19.0.0. Its certificates are still classical; ML-DSA certificate suites are due in Q1 2027.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid ML-KEM key exchange",
+    "since": "2025",
+    "scope": "TLS and SSH connections managed by Teleport, all supported versions (non-FIPS since 2025; FIPS mode from v19.0.0, v18 backport in progress).",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (pqc-v1 and balanced-v2 signature suites)",
+    "since": "",
+    "scope": "Teleport-managed certificate authorities, standard and FIPS modes",
+    "notes": "Post-quantum web certificates for Teleport Cloud expected in 2027 with CA partners, no date.",
+    "announced": "2026-12-03",
+    "target": "Q1 2027"
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Classical today; see the signature plan.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on; stay on a supported Teleport version (v19.0.0 or later for FIPS mode).",
+   "min_version": "v19.0.0 for FIPS mode",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography support in Teleport",
+     "url": "https://goteleport.com/blog/post-quantum-cryptography-support/",
+     "publisher": "Teleport",
+     "date": "2026-12-03",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Teleport: hybrid ML-KEM by default for TLS and SSH; ML-DSA signature suites due Q1 2027."
+  },
+  {
    "slug": "thales",
    "name": "Thales Luna HSMs",
    "vendor": "Thales",
@@ -7334,6 +7531,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added TON: TON Core says popular wallets get post-quantum keys within about two weeks (Dec 2026)."
+  },
+  {
+   "slug": "tron",
+   "name": "TRON",
+   "vendor": "TRON DAO",
+   "category": "crypto",
+   "website": "https://tron.network/",
+   "summary": "Planned: Falcon-512 post-quantum signatures are on TRON's Nile testnet, and Justin Sun said on Dec 5, 2026 that a complete post-quantum solution comes in Q1 2027. No mainnet date and nothing for users to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Falcon-512",
+    "since": "",
+    "scope": "Account signatures (Nile testnet)",
+    "notes": "",
+    "announced": "2026-12-05",
+    "target": "Q1 2027 (no mainnet date)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Solana and TRON post-quantum security upgrades",
+     "url": "https://crypto.news/solana-tron-post-quantum-security-upgrade-2027",
+     "publisher": "crypto.news",
+     "date": "2026-12-06",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Justin Sun's X post not readable directly; no TRON-run page found.",
+   "verified": "2026-12-07",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added TRON: Falcon-512 on Nile testnet; full post-quantum solution promised for Q1 2027."
   },
   {
    "slug": "tuta",
@@ -7859,7 +8109,7 @@
    "vendor": "Ripple",
    "category": "crypto",
    "website": "https://xrpl.org/",
-   "summary": "Not yet: XRP Ledger accounts still use classical signatures. Ripple is testing post-quantum signatures on developer networks and targets a full transition no later than 2028.",
+   "summary": "Not yet on mainnet: XRP Ledger accounts still use classical signatures. On its AlphaNet test network, the list publisher and all six validators have signed with UOV post-quantum signatures since Dec 5, 2026, after a switch to ML-DSA-44 on Dec 3. The code isn't released, no mainnet date is set, and Ripple targets a full transition no later than 2028.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -7871,17 +8121,24 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "NIST-standardised signatures (ML-DSA tested on AlphaNet)",
+    "algorithm": "UOV on AlphaNet since Dec 5, 2026 (ML-DSA-44 tried Dec 3); mainnet choice not final",
     "since": "",
     "announced": "2026-04-20",
     "target": "No later than 2028",
     "scope": "Account signatures. Plan: testing in 2026, devnet integration in the second half of 2026, then an amendment for native post-quantum signatures.",
-    "notes": "Ripple's own post says 2028. Some December 2026 reports mention 2027; we found no Ripple source for that."
+    "notes": "XRP Ledger Foundation's migration page (updated Dec 5, 2026): QuantumUOV and OnChainManifests amendments are enabled on AlphaNet; the planned order for mainnet is 'the same as AlphaNet', but the code is not yet released and a restart issue is still open. Node identities stay classical. Ripple's own post says the full transition comes no later than 2028."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. The XRP Ledger already lets you rotate an account's signing key without changing the account, which will help when post-quantum keys arrive.",
    "min_version": "",
    "sources": [
+    {
+     "title": "XRP Ledger quantum migration",
+     "url": "https://pages.xrpl.foundation/quantum-migration/",
+     "publisher": "XRP Ledger Foundation",
+     "date": "2026-12-05",
+     "first_party": true
+    },
     {
      "title": "Post-Quantum Readiness on the XRP Ledger",
      "url": "https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/",
@@ -7892,7 +8149,7 @@
    ],
    "confidence": "high",
    "internal_notes": "Coordinator lead said 2027; Ripple's first-party page says 2028. Kept 2028.",
-   "verified": "2026-12-04",
+   "verified": "2026-12-07",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -7903,7 +8160,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "auth",
+   "change_note": "XRP Ledger AlphaNet validators moved to UOV post-quantum signatures on Dec 5, 2026; no mainnet date."
   },
   {
    "slug": "yubico",
