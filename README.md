@@ -12,7 +12,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 - **[NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?](https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 3, 2026
 - **[Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 1, 2026
-- **[Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Nov 30, 2026
+- **[Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet](https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
 - **[Five Free OSINT Tools Every Security Team Should Know](https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 6, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
@@ -333,6 +333,7 @@ Full history: [CHANGELOG.md](CHANGELOG.md)
 
 ## 📚 Explainers
 
+- [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
 - [7 vendors that manage enterprise PQC transition programs](https://www.cyberkendra.com/2026/11/7-vendors-that-manage-enterprise-pqc-transition-programs.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
 
 ## Use the data

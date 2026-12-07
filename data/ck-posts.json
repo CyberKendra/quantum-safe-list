@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-06T20:33:31Z",
+ "fetched_at": "2026-12-07T10:14:33Z",
  "posts": [
+  {
+   "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html",
+   "date": "2026-12-07",
+   "categories": [
+    "ZeroDay Bug",
+    "Microsoft",
+    "MS Exchange"
+   ],
+   "pq": false
+  },
   {
    "title": "Five Free OSINT Tools Every Security Team Should Know",
    "url": "https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html",
@@ -98,19 +109,6 @@
     "Encryption",
     "Anthropic",
     "Tech",
-    "RSA-2048"
-   ],
-   "pq": true
-  },
-  {
-   "title": "Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof",
-   "url": "https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html",
-   "date": "2026-11-30",
-   "categories": [
-    "AI",
-    "Anthropic",
-    "Encryption",
-    "Cryptography",
     "RSA-2048"
    ],
    "pq": true
