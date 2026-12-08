@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-08T10:18:25Z",
+  "type": "added",
+  "slug": "upbit",
+  "name": "Upbit"
+ },
+ {
+  "date": "2026-12-08T10:18:25Z",
+  "type": "added",
+  "slug": "oraichain",
+  "name": "Oraichain"
+ },
+ {
+  "date": "2026-12-08T10:18:25Z",
+  "type": "added",
+  "slug": "digital-x",
+  "name": "Digital X (Korbit)"
+ },
+ {
+  "date": "2026-12-08T10:18:25Z",
+  "type": "added",
+  "slug": "coinone",
+  "name": "Coinone"
+ },
+ {
+  "date": "2026-12-08T10:18:25Z",
+  "type": "added",
+  "slug": "bithumb",
+  "name": "Bithumb"
+ },
+ {
   "date": "2026-12-08T08:13:53Z",
   "type": "added",
   "slug": "neo",

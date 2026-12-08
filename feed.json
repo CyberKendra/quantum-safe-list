@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-08.0813",
- "generated_at": "2026-12-08T08:13:53Z",
+ "dataset_version": "2026-12-08.1018",
+ "generated_at": "2026-12-08T10:18:25Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1041,6 +1041,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Developers posted a SHRINCS-based design with an optional P-521 path (Dec 7); drafts still due end of January 2027, no activation date."
+  },
+  {
+   "transport": {
+    "status": "announced",
+    "algorithm": "ML-KEM (with Aton's white-box cryptography)",
+    "since": "",
+    "scope": "Platform-wide, phased: input, authentication, transmission and storage",
+    "notes": "Feb 2026 technical agreement with Aton, per CIO Korea. crypto.news (Dec 8, 2026, citing Yonhap) says Bithumb plans a phased rollout across its operations with no disclosed deadline.",
+    "announced": "2026-02-20",
+    "target": "Phased; no dates"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "Authentication, as part of the same phased rollout",
+    "notes": "",
+    "announced": "2026-02-20",
+    "target": "Phased; no dates"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "logo_url": "",
+   "verified": "2026-12-08",
+   "internal_notes": "CIO title translated. No first-party Bithumb page found.",
+   "lead": "transport",
+   "slug": "bithumb",
+   "name": "Bithumb",
+   "vendor": "Bithumb",
+   "category": "crypto",
+   "website": "https://www.bithumb.com/",
+   "summary": "Not yet: Bithumb signed a deal with Korean security firm Aton in February 2026 to roll out ML-KEM and ML-DSA post-quantum cryptography across its exchange in phases, covering sign-in, transmission and storage. No dates are set, and a Dec 8, 2026 report still describes the rollout as planned.",
+   "sources": [
+    {
+     "title": "Bithumb adopts post-quantum cryptography to strengthen security (Korean)",
+     "url": "https://www.cio.com/article/4135044/빗썸-양자내성암호-도입해-보안-강화국내-거래.html",
+     "publisher": "CIO Korea",
+     "date": "2026-02-20",
+     "first_party": false
+    },
+    {
+     "title": "South Korean crypto exchanges race to adopt quantum-resistant security measures",
+     "url": "https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/",
+     "publisher": "crypto.news (citing Yonhap)",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "change_note": "Bithumb plans a phased ML-KEM and ML-DSA rollout with Aton across its exchange; no dates (reported Dec 8)."
   },
   {
    "slug": "bitwarden",
@@ -2117,6 +2177,59 @@
    ]
   },
   {
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "crypto.news, citing a Dec 8, 2026 Yonhap report: Coinone has begun preliminary internal assessments, including post-quantum cryptographic solutions; no plan or timeline disclosed.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "logo_url": "",
+   "verified": "2026-12-08",
+   "internal_notes": "Yonhap original blocked; only crypto.news read.",
+   "lead": "",
+   "slug": "coinone",
+   "name": "Coinone",
+   "vendor": "Coinone",
+   "category": "crypto",
+   "website": "https://coinone.co.kr/",
+   "summary": "Unknown: Coinone has begun early internal assessments of ways to limit public key exposure, add security layers and adopt post-quantum cryptography, according to a Dec 8, 2026 report. It hasn't announced a plan or dates.",
+   "sources": [
+    {
+     "title": "South Korean crypto exchanges race to adopt quantum-resistant security measures",
+     "url": "https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/",
+     "publisher": "crypto.news (citing Yonhap)",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "low",
+   "change_note": "Coinone has begun early assessments of post-quantum options; no plan announced (reported Dec 8)."
+  },
+  {
    "slug": "crates-io",
    "name": "crates.io",
    "vendor": "Rust Foundation / Rust Project",
@@ -2241,6 +2354,59 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "transport": {
+    "status": "partial",
+    "algorithm": "Not disclosed",
+    "since": "",
+    "scope": "Some communication systems (not specified)",
+    "notes": "crypto.news, citing a Dec 8, 2026 Yonhap report: Digital X has introduced quantum-resistant cryptography across some communication systems and plans to extend it to other channels throughout 2027.",
+    "announced": "",
+    "target": "Other channels through 2027"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "logo_url": "",
+   "verified": "2026-12-08",
+   "internal_notes": "Yonhap original blocked; only crypto.news read. Website left empty: new domain after the Korbit rename not confirmed.",
+   "lead": "transport",
+   "slug": "digital-x",
+   "name": "Digital X (Korbit)",
+   "vendor": "Digital X",
+   "category": "crypto",
+   "website": "",
+   "summary": "Partly: Digital X, the South Korean exchange formerly called Korbit, already uses quantum-resistant cryptography on some of its communication systems and plans to extend it to other channels through 2027, according to a Dec 8, 2026 report. It hasn't said which systems or algorithms.",
+   "sources": [
+    {
+     "title": "South Korean crypto exchanges race to adopt quantum-resistant security measures",
+     "url": "https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/",
+     "publisher": "crypto.news (citing Yonhap)",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "low",
+   "change_note": "Digital X (formerly Korbit) reportedly uses quantum-resistant cryptography on some communication systems, with more through 2027."
   },
   {
    "slug": "digitalocean",
@@ -6045,6 +6211,66 @@
    "change_note": "Added OpenVPN: hybrid ML-KEM in Access Server and Connect (macOS, iOS, Android); Windows Dec 2026, CloudConnexa Jan 2027."
   },
   {
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named (Cosmos SDK 0.55 supports ML-DSA-65)",
+    "since": "",
+    "scope": "Network upgrade (details not given)",
+    "notes": "Coinfomania reports Oraichain's Dec 8, 2026 X post announcing an upcoming upgrade with post-quantum security based on the latest Cosmos SDK features. Cosmos SDK docs: ML-DSA-65 accounts and validator consensus keys from SDK 0.55 with CometBFT 0.40; user accounts on EVM chains still need secp256k1.",
+    "announced": "2026-12-08",
+    "target": "Upcoming upgrade; no date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "logo_url": "",
+   "verified": "2026-12-08",
+   "internal_notes": "Oraichain X post unreadable (robots); Cosmos doc is context, not Oraichain's choice.",
+   "lead": "auth",
+   "slug": "oraichain",
+   "name": "Oraichain",
+   "vendor": "Oraichain Labs",
+   "category": "crypto",
+   "website": "https://orai.io/",
+   "summary": "Not yet: Oraichain said on Dec 8, 2026 that an upcoming network upgrade will add post-quantum security using new Cosmos SDK features. It gave no date or algorithm. Cosmos SDK 0.55 offers opt-in ML-DSA-65 accounts, but Oraichain hasn't confirmed what it will use.",
+   "sources": [
+    {
+     "title": "Oraichain Announces Plans for Post-Quantum Security Upgrade",
+     "url": "https://coinfomania.com/oraichain-announces-plans-for-post-quantum-security-upgrade/",
+     "publisher": "Coinfomania",
+     "date": "2026-12-08",
+     "first_party": false
+    },
+    {
+     "title": "Post-quantum keys",
+     "url": "https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys",
+     "publisher": "Cosmos SDK docs",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "change_note": "Oraichain announced an upcoming upgrade adding post-quantum security via Cosmos SDK; no date or algorithm (Dec 8)."
+  },
+  {
    "slug": "orbeon-forms",
    "name": "Orbeon Forms",
    "vendor": "Orbeon",
@@ -7943,6 +8169,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "crypto.news, citing a Dec 8, 2026 Yonhap report: Dunamu is evaluating several technical approaches to emerging cryptographic threats; no plan or timeline disclosed.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "logo_url": "",
+   "verified": "2026-12-08",
+   "internal_notes": "Yonhap original blocked; only crypto.news read.",
+   "lead": "",
+   "slug": "upbit",
+   "name": "Upbit",
+   "vendor": "Dunamu",
+   "category": "crypto",
+   "website": "https://upbit.com/",
+   "summary": "Unknown: Upbit's operator Dunamu is evaluating several approaches to quantum threats, from reducing public key exposure to automated weakness detection, according to a Dec 8, 2026 report. It hasn't announced a post-quantum rollout or dates.",
+   "sources": [
+    {
+     "title": "South Korean crypto exchanges race to adopt quantum-resistant security measures",
+     "url": "https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/",
+     "publisher": "crypto.news (citing Yonhap)",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "low",
+   "change_note": "Upbit's operator Dunamu is evaluating approaches to quantum threats; no plan announced (reported Dec 8)."
   },
   {
    "slug": "vercel",

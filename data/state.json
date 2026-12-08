@@ -1,8 +1,8 @@
 {
- "hash": "2c8724295c7ee55dbdd6a6f79597bb45d905c75d9d9d1b01849904699681fc5d",
- "built_at": "2026-12-08T08:13:53Z",
- "dataset_version": "2026-12-08.0813",
- "data_changed_at": "2026-12-08T08:13:53Z",
+ "hash": "305622886f631db8a1ede4be13724fb6bc37090e62c0b26b325c68df4a4de605",
+ "built_at": "2026-12-08T10:18:25Z",
+ "dataset_version": "2026-12-08.1018",
+ "data_changed_at": "2026-12-08T10:18:25Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -113,6 +113,13 @@
    "name": "Bitcoin",
    "transport": "unknown",
    "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-08"
+  },
+  "bithumb": {
+   "name": "Bithumb",
+   "transport": "announced",
+   "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-08"
   },
@@ -228,6 +235,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "coinone": {
+   "name": "Coinone",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-08"
+  },
   "crates-io": {
    "name": "crates.io",
    "transport": "on",
@@ -241,6 +255,13 @@
    "auth": "optin",
    "certs": "partial",
    "verified": "2026-12-04"
+  },
+  "digital-x": {
+   "name": "Digital X (Korbit)",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-08"
   },
   "digitalocean": {
    "name": "DigitalOcean",
@@ -634,6 +655,13 @@
    "certs": "unknown",
    "verified": "2026-12-05"
   },
+  "oraichain": {
+   "name": "Oraichain",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-08"
+  },
   "orbeon-forms": {
    "name": "Orbeon Forms",
    "transport": "optin",
@@ -836,6 +864,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "upbit": {
+   "name": "Upbit",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-08"
   },
   "vercel": {
    "name": "Vercel",
