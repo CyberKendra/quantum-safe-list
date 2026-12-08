@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-08T08:13:53Z",
+  "type": "added",
+  "slug": "neo",
+  "name": "Neo"
+ },
+ {
+  "date": "2026-12-08T08:13:53Z",
+  "type": "added",
+  "slug": "chainlink",
+  "name": "Chainlink"
+ },
+ {
   "date": "2026-12-07T18:11:19Z",
   "type": "added",
   "slug": "avalanche",

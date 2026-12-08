@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-08.0751",
- "generated_at": "2026-12-08T07:51:58Z",
+ "dataset_version": "2026-12-08.0813",
+ "generated_at": "2026-12-08T08:13:53Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1603,6 +1603,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Cargo: post-quantum by default except on Windows (Rust Foundation, Dec 4)."
+  },
+  {
+   "slug": "chainlink",
+   "name": "Chainlink",
+   "vendor": "Chainlink Labs",
+   "category": "crypto",
+   "website": "https://chain.link/",
+   "summary": "Not yet: Chainlink plans hybrid post-quantum cryptography, pairing classical and NIST-standardized post-quantum algorithms, with rollout set for 2027. Its Dec 7, 2026 post names no specific algorithms and says nothing is live yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Hybrid classical plus NIST post-quantum (specific algorithms not named)",
+    "since": "",
+    "scope": "Platform level, including Chainlink Runtime Environment (CRE) capabilities; the post doesn't say which parts (oracle network, CCIP, node signatures) are covered.",
+    "notes": "Dec 7, 2026 blog post: the upgrades 'combine established cryptography with NIST-standardized post-quantum algorithms in line with NSA guidance', aimed at AI-assisted code-breaking as well as quantum attacks. Work moved to top priority in Q4 2026; Chainlink says exact timelines may change.",
+    "announced": "2026-12-07",
+    "target": "2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Chainlink's Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats",
+     "url": "https://chain.link/blog/post-quantum-security",
+     "publisher": "Chainlink",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "First-party but vague: no algorithms or components named; filed under auth as the closest part.",
+   "verified": "2026-12-08",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Chainlink plans hybrid post-quantum cryptography across its platform in 2027 (Dec 7); nothing live, algorithms not named."
   },
   {
    "slug": "check-point",
@@ -5200,6 +5253,73 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "neo",
+   "name": "Neo",
+   "vendor": "Neo (open-source blockchain)",
+   "category": "crypto",
+   "website": "https://neo.org/",
+   "summary": "Not yet: Neo N3 accounts still use classical P-256 signatures. A design for a new Neo Smart Account would let users move assets once and later switch to post-quantum keys, with UOV preferred and ML-DSA-65 as backup. Co-founder Erik Zhang said on Dec 8, 2026 the first consensus changes are open for public review; testnet comes next, with no mainnet date.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "UOV-Is-pkc preferred, ML-DSA-65 backup (draft, not final)",
+    "since": "",
+    "scope": "Account signatures, through a new Neo Smart Account and a later rekey registry for standard addresses; needs hard forks.",
+    "notes": "R3E Network design note (Nov 30, choice added Dec 4, 2026): 'the current preference is UOV-Is-pkc; the final choice follows the official announcement', with ML-DSA-65 as a backup family. ChainCatcher reports Erik Zhang said on Dec 8 that the first batch of consensus changes is submitted for public review after three audit rounds, with testnet testing next and mainnet timing to be announced (his X post not checked).",
+    "announced": "2026-12-04",
+    "target": "Testnet next; no mainnet date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Once Smart Accounts launch, moving assets into one is optional; wallets and exchanges will need to support the new signature formats.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Smart Account post-quantum design",
+     "url": "https://github.com/r3e-network/neo-os-aa/blob/main/docs/proposals/SMARTACCOUNT-POST-QUANTUM.md",
+     "publisher": "R3E Network (GitHub)",
+     "date": "2026-12-04",
+     "first_party": true
+    },
+    {
+     "title": "Neo N3 post-quantum proposal lets accounts switch keys, keep addresses",
+     "url": "https://neonewstoday.com/development/neo-n3-post-quantum-proposal-lets-accounts-switch-keys-keep-addresses/",
+     "publisher": "Neo News Today",
+     "date": "2026-12-04",
+     "first_party": false
+    },
+    {
+     "title": "Neo co-founder Erik Zhang announced the post-quantum migration plan",
+     "url": "https://www.chaincatcher.com/en/article/2311203",
+     "publisher": "ChainCatcher",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Zhang's X post not opened; review claim via ChainCatcher. Design doc is R3E Network's, not neo-project's.",
+   "verified": "2026-12-08",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Neo set out a post-quantum Smart Account plan, UOV preferred with ML-DSA-65 backup; first consensus changes open for review (Dec 8), no mainnet date."
   },
   {
    "slug": "netlify",
