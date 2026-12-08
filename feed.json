@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-07.1811",
- "generated_at": "2026-12-07T18:11:19Z",
+ "dataset_version": "2026-12-08.0751",
+ "generated_at": "2026-12-08T07:51:49Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -967,7 +967,7 @@
    "vendor": "Bitcoin (open-source network)",
    "category": "crypto",
    "website": "https://bitcoin.org",
-   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 3, 2026 nine prominent Bitcoin developers made post-quantum signatures their top priority and pledged draft proposals by the end of January 2027, using hash-based signatures. Adoption is up to users and no activation date exists.",
+   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 7, 2026 ten developers posted a design for a new output type built on hash-based SHRINCS signatures, with P-521 as an easier option, and still plan draft proposals by the end of January 2027. No activation date exists.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -982,9 +982,9 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "Dec 3, 2026: nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said in a joint statement on the Delving Bitcoin forum that they will draft a post-quantum signature scheme, a way to use it in Bitcoin Script and at least one new output type by the end of January 2027, considering only hash-based schemes (such as SLH-DSA and Blockstream's SHRINCS). They sign as individuals, not for Bitcoin Core. BIP 360 (Pay-to-Merkle-Root) is a separate Draft soft fork that reduces exposure but adds no post-quantum signatures. Other proposals would freeze coins that don't migrate. None has consensus or an activation date.",
+    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators (including Pieter Wuille, Matt Corallo and Tim Ruffing) posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date.",
     "announced": "2026-12-03",
-    "target": "Draft proposals by end of January 2027 (no activation date)"
+    "target": "Draft BIPs by end of January 2027; possible 2028 rollout reported (no activation date)"
    },
    "certs": {
     "status": "unknown",
@@ -999,6 +999,13 @@
    "steps": "Nothing to switch on. Coins at addresses whose public key has never been revealed (you haven't spent from them) are less exposed; avoid reusing addresses.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Design for a Bitcoin cryptography upgrade",
+     "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+     "publisher": "Delving Bitcoin",
+     "date": "2026-12-07",
+     "first_party": true
+    },
     {
      "title": "BIP 360: Pay to Merkle Root (P2MR)",
      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
@@ -1019,14 +1026,21 @@
      "publisher": "Bankless",
      "date": "2026-12-04",
      "first_party": false
+    },
+    {
+     "title": "Adam Back eyes 2028 for Bitcoin's quantum-resistant signature upgrade",
+     "url": "https://crypto.news/adam-back-eyes-2028-for-bitcoins-quantum-resistant-signature-upgrade",
+     "publisher": "crypto.news",
+     "date": "2026-12-08",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "Second source title paraphrased from the article.",
-   "verified": "2026-12-06",
+   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement.",
+   "verified": "2026-12-08",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Nine Bitcoin developers pledged post-quantum signature drafts by end of January 2027 (Dec 3); still no agreed upgrade."
+   "change_note": "Developers posted a SHRINCS-based design with an optional P-521 path (Dec 7); drafts still due end of January 2027, no activation date."
   },
   {
    "slug": "bitwarden",

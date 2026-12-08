@@ -1,8 +1,8 @@
 {
- "hash": "f383c3c83ff403a8fe19b223ec67c57bdf9906de250b63f476b69928c2f175e5",
- "built_at": "2026-12-07T18:11:19Z",
- "dataset_version": "2026-12-07.1811",
- "data_changed_at": "2026-12-07T18:11:19Z",
+ "hash": "1120c2d4ecfb21bc415a812a6eba67a8acdb9f9009230f640531e645e72fb27e",
+ "built_at": "2026-12-08T07:51:49Z",
+ "dataset_version": "2026-12-08.0751",
+ "data_changed_at": "2026-12-08T07:51:49Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -114,7 +114,7 @@
    "transport": "unknown",
    "auth": "none",
    "certs": "unknown",
-   "verified": "2026-12-06"
+   "verified": "2026-12-08"
   },
   "bitwarden": {
    "name": "Bitwarden",
