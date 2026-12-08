@@ -3,7 +3,7 @@
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
  "dataset_version": "2026-12-08.0751",
- "generated_at": "2026-12-08T07:51:49Z",
+ "generated_at": "2026-12-08T07:51:58Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -982,7 +982,7 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators (including Pieter Wuille, Matt Corallo and Tim Ruffing) posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date.",
+    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date.",
     "announced": "2026-12-03",
     "target": "Draft BIPs by end of January 2027; possible 2028 rollout reported (no activation date)"
    },
