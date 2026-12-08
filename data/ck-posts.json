@@ -1,6 +1,50 @@
 {
- "fetched_at": "2026-12-07T17:14:16Z",
+ "fetched_at": "2026-12-08T03:33:24Z",
  "posts": [
+  {
+   "title": "Unpatched Windows PCs to Lose Windows Update Access in 2027",
+   "url": "https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html",
+   "date": "2026-12-07",
+   "categories": [
+    "Uncategorized"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs",
+   "url": "https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html",
+   "date": "2026-12-07",
+   "categories": [
+    "Linux",
+    "Security",
+    "Vulnerability",
+    "Debian",
+    "linux"
+   ],
+   "pq": false
+  },
+  {
+   "title": "CapCut vs Alight Motion: Which Mobile Video Editor Fits Your Workflow?",
+   "url": "https://www.cyberkendra.com/2026/12/capcut-vs-alight-motion-which-mobile-video-editor-fits-your-workflow.html",
+   "date": "2026-12-07",
+   "categories": [
+    "Tips",
+    "Video Editing"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play",
+   "url": "https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html",
+   "date": "2026-12-07",
+   "categories": [
+    "Security",
+    "Telegram",
+    "Vulnerability",
+    "telegram"
+   ],
+   "pq": false
+  },
   {
    "title": "TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients",
    "url": "https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html",
@@ -65,51 +109,6 @@
     "Cybersecurity",
     "Tips",
     "email security"
-   ],
-   "pq": false
-  },
-  {
-   "title": "CVE-2026-136858: TeamCity Auth Bypass Now Under Attack",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html",
-   "date": "2026-12-04",
-   "categories": [
-    "Security",
-    "Vulnerability",
-    "Teancity"
-   ],
-   "pq": false
-  },
-  {
-   "title": "NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?",
-   "url": "https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html",
-   "date": "2026-12-03",
-   "categories": [
-    "Encryption",
-    "AI",
-    "Technology",
-    "Cryptography",
-    "RSA-2048"
-   ],
-   "pq": true
-  },
-  {
-   "title": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
-   "url": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html",
-   "date": "2026-12-03",
-   "categories": [
-    "Uncategorized"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Perplexity Blocks Autonomous AI Attack Hunting Bedrock Keys",
-   "url": "https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html",
-   "date": "2026-12-03",
-   "categories": [
-    "AI",
-    "Data Breached",
-    "Security",
-    "perplexity AI hack"
    ],
    "pq": false
   }

@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
-- **[NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?](https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 3, 2026
-- **[TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients](https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
-- **[Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet](https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
-- **[Five Free OSINT Tools Every Security Team Should Know](https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 6, 2026
+- **[Unpatched Windows PCs to Lose Windows Update Access in 2027](https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
+- **[Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs](https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
+- **[CapCut vs Alight Motion: Which Mobile Video Editor Fits Your Workflow?](https://www.cyberkendra.com/2026/12/capcut-vs-alight-motion-which-mobile-video-editor-fits-your-workflow.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
+- **[Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
@@ -336,6 +336,7 @@ Full history: [CHANGELOG.md](CHANGELOG.md)
 
 ## 📚 Explainers
 
+- [NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?](https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
 - [Anthropic Lattice Papers: Quantum Attack on ML-KEM Math](https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
 - [Rumors of AI Breaking RSA-2048 Encryption Circulate Without Proof](https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
 - [7 vendors that manage enterprise PQC transition programs](https://www.cyberkendra.com/2026/11/7-vendors-that-manage-enterprise-pqc-transition-programs.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-explainer)
