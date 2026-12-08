@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-08T17:09:48Z",
+  "type": "added",
+  "slug": "appwrite",
+  "name": "Appwrite"
+ },
+ {
   "date": "2026-12-08T10:18:25Z",
   "type": "added",
   "slug": "upbit",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-08.1018",
- "generated_at": "2026-12-08T10:18:25Z",
+ "dataset_version": "2026-12-08.1709",
+ "generated_at": "2026-12-08T17:09:48Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -543,6 +543,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "appwrite",
+   "name": "Appwrite",
+   "vendor": "Appwrite",
+   "category": "developer",
+   "website": "https://appwrite.io/",
+   "summary": "Yes for connections: since Dec 3, 2026, connections to Appwrite Cloud in every region, and to self-hosted Appwrite through its bundled Traefik proxy, use hybrid X25519MLKEM768 post-quantum key exchange by default. Up-to-date browsers and clients use it automatically; older ones fall back to classical key exchange.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid X25519MLKEM768",
+    "since": "2026-12-03",
+    "scope": "Appwrite Cloud (all regions) and self-hosted Appwrite through the bundled Traefik proxy",
+    "notes": "Appwrite changelog, Dec 3, 2026: on by default; clients that don't support it use classical key exchange. No minimum Appwrite or Traefik version is stated for self-hosting.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do on Appwrite Cloud. If you self-host behind your own proxy instead of the bundled Traefik, enable X25519MLKEM768 there.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum key exchange across Appwrite",
+     "url": "https://appwrite.io/changelog/entry/2026-12-03",
+     "publisher": "Appwrite",
+     "date": "2026-12-03",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Changelog read via the .md URL. The own-proxy step is general advice, not from Appwrite.",
+   "verified": "2026-12-08",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Appwrite turned on hybrid X25519MLKEM768 key exchange by default for Cloud and self-hosted Traefik setups (Dec 3)."
   },
   {
    "slug": "aptos",

@@ -1,8 +1,8 @@
 {
- "hash": "305622886f631db8a1ede4be13724fb6bc37090e62c0b26b325c68df4a4de605",
- "built_at": "2026-12-08T10:18:25Z",
- "dataset_version": "2026-12-08.1018",
- "data_changed_at": "2026-12-08T10:18:25Z",
+ "hash": "de574301e57ffb7b11a4f3dfefd5fa5d59c9c3ef220d847ff7fc9fdcec144967",
+ "built_at": "2026-12-08T17:09:48Z",
+ "dataset_version": "2026-12-08.1709",
+ "data_changed_at": "2026-12-08T17:09:48Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -59,6 +59,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "appwrite": {
+   "name": "Appwrite",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-08"
   },
   "aptos": {
    "name": "Aptos",
