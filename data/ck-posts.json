@@ -1,6 +1,15 @@
 {
- "fetched_at": "2026-12-09T09:48:01Z",
+ "fetched_at": "2026-12-09T12:11:27Z",
  "posts": [
+  {
+   "title": "Is Cloudflare Hacked? What We Know About the Breach Claims",
+   "url": "https://www.cyberkendra.com/2026/12/cloudflare-hack-rumors-fact-check.html",
+   "date": "2026-12-09",
+   "categories": [
+    "CloudFlare"
+   ],
+   "pq": false
+  },
   {
    "title": "How to Check If Chrome’s P-256 Cutoff Will Break Your Site",
    "url": "https://www.cyberkendra.com/2026/12/check-chrome-p256-certificate-chain.html",
@@ -98,17 +107,6 @@
     "ZeroDay Bug",
     "Microsoft",
     "MS Exchange"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Five Free OSINT Tools Every Security Team Should Know",
-   "url": "https://www.cyberkendra.com/2026/12/five-free-osint-tools-every-security-team-should-know.html",
-   "date": "2026-12-06",
-   "categories": [
-    "OSINT",
-    "Cybersecurity",
-    "cyber security"
    ],
    "pq": false
   }
