@@ -1,6 +1,25 @@
 {
- "fetched_at": "2026-12-09T12:11:27Z",
+ "fetched_at": "2026-12-09T18:15:46Z",
  "posts": [
+  {
+   "title": "Google Researchers Say 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+   "url": "https://www.cyberkendra.com/2026/12/google-quantum-bitcoin-key-21-seconds.html",
+   "date": "2026-12-09",
+   "categories": [
+    "Quantum Computing",
+    "Encryption",
+    "Google",
+    "Bitcoin",
+    "Craig Gidney",
+    "Cryptocurrency",
+    "Ethereum",
+    "Google Quantum AI",
+    "Post-Quantum Cryptography",
+    "Quantum",
+    "Shor's Algorithm"
+   ],
+   "pq": true
+  },
   {
    "title": "Is Cloudflare Hacked? What We Know About the Breach Claims",
    "url": "https://www.cyberkendra.com/2026/12/cloudflare-hack-rumors-fact-check.html",
@@ -96,17 +115,6 @@
     "Uncategorized",
     "Vulnerability",
     "Team Viewer"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html",
-   "date": "2026-12-07",
-   "categories": [
-    "ZeroDay Bug",
-    "Microsoft",
-    "MS Exchange"
    ],
    "pq": false
   }
