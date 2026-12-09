@@ -1,8 +1,8 @@
 {
- "hash": "540ef29da9abd0e24c9495e41c6c20878cbfa616d3140e72a66dbe2655a6dae7",
- "built_at": "2026-12-09T06:10:32Z",
- "dataset_version": "2026-12-09.0610",
- "data_changed_at": "2026-12-09T06:10:32Z",
+ "hash": "12a54563094add2718dc89f2416908f3c401d5c51e1b1f8728c1f2377a6870ea",
+ "built_at": "2026-12-09T07:13:36Z",
+ "dataset_version": "2026-12-09.0713",
+ "data_changed_at": "2026-12-09T07:13:36Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -961,7 +961,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-09"
   },
   "zoom": {
    "name": "Zoom",
