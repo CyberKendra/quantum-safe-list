@@ -1,8 +1,8 @@
 {
- "hash": "f197031c2e14b758b1096d3c4f3ca1fb0f64af5a42c262bf64d5554fb7270110",
- "built_at": "2026-12-09T12:11:13Z",
- "dataset_version": "2026-12-09.1211",
- "data_changed_at": "2026-12-09T12:11:13Z",
+ "hash": "cf3b31385092c3c0d32654cb1b2502ae040f752676af59f04b5732d5d2668a3c",
+ "built_at": "2026-12-09T18:15:31Z",
+ "dataset_version": "2026-12-09.1815",
+ "data_changed_at": "2026-12-09T18:15:31Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -324,7 +324,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-09"
   },
   "expressvpn": {
    "name": "ExpressVPN",

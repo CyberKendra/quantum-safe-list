@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.1211",
- "generated_at": "2026-12-09T12:11:13Z",
+ "dataset_version": "2026-12-09.1815",
+ "generated_at": "2026-12-09T18:15:31Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2890,7 +2890,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. The Ethereum Foundation plans hash-based post-quantum signatures, with core pieces targeted for about 2029, and says users need do nothing now.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. The Ethereum Foundation now favors shipping the Hegotá upgrade, which makes user transactions quantum-safe, on mainnet in Q1 2027, and is exploring quantum-safe validator signatures by the same date.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -2902,35 +2902,35 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "Hash-based signatures (Keccak-256 preferred)",
+    "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "EIP-8141 (per-account signature agility) is being considered for the Hegota upgrade. Testing on development networks is ongoing; a progress review is expected in January 2027. Accounts that have never sent a transaction have extra protection because their public keys aren't on-chain.",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions, tested on the Daisugi devnet). Paths to a quantum-safe consensus layer by Q1 2027 are being explored (pq-devnet-1 replaced BLS with XMSS); a full proposal is due on All Core Devs. hegota-devnet-0 is running; leanSPHINCS and leanXMSS parameters are about to be frozen; ERC-4337 post-quantum smart accounts are in development. The post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet.",
     "announced": "2026-01",
-    "target": "About 2029 for core infrastructure (planning target)"
+    "target": "Q1 2027 for Hegotá mainnet (user transactions); consensus layer by the same date being explored"
    },
    "action_needed": false,
-   "steps": "Nothing to do yet. Your wallet will guide you when quantum-safe signatures are supported; never follow migration links sent to you.",
+   "steps": "Nothing is required yet. The Ethereum Foundation says users who want protection now can use an optional 'Bunker mode' (see its Dec 8 post). Never follow migration links sent to you.",
    "min_version": "",
    "sources": [
+    {
+     "title": "PQAI #2: Cryptographic War Mode",
+     "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+     "publisher": "Ethereum Foundation Blog",
+     "date": "2026-12-08",
+     "first_party": true
+    },
     {
      "title": "Quantum resistance (roadmap)",
      "url": "https://ethereum.org/roadmap/security/quantum-resistance/",
      "publisher": "ethereum.org",
      "date": "2026-10-23",
      "first_party": true
-    },
-    {
-     "title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
-     "url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
-     "publisher": "The Quantum Insider",
-     "date": "2026-11-27",
-     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-04",
+   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only).",
+   "verified": "2026-12-09",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -2941,7 +2941,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "auth",
+   "change_note": "The Ethereum Foundation now favors a Q1 2027 mainnet release of Hegotá to make user transactions quantum-safe, two years ahead of its earlier 2029 target; validator signatures by the same date are being explored."
   },
   {
    "slug": "expressvpn",
