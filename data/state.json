@@ -1,8 +1,8 @@
 {
- "hash": "ef65ee0a4119fe54f26f72d800697a8fbece709a4eb312bf3f3d074a5dc4bfe0",
- "built_at": "2026-12-09T11:10:12Z",
- "dataset_version": "2026-12-09.1110",
- "data_changed_at": "2026-12-09T11:10:12Z",
+ "hash": "f197031c2e14b758b1096d3c4f3ca1fb0f64af5a42c262bf64d5554fb7270110",
+ "built_at": "2026-12-09T12:11:13Z",
+ "dataset_version": "2026-12-09.1211",
+ "data_changed_at": "2026-12-09T12:11:13Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -255,6 +255,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-08"
+  },
+  "conflux": {
+   "name": "Conflux",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-09"
   },
   "crates-io": {
    "name": "crates.io",

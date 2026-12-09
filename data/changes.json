@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-09T12:11:13Z",
+  "type": "added",
+  "slug": "conflux",
+  "name": "Conflux"
+ },
+ {
   "date": "2026-12-09T11:10:12Z",
   "type": "added",
   "slug": "hugging-face",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.1110",
- "generated_at": "2026-12-09T11:10:12Z",
+ "dataset_version": "2026-12-09.1211",
+ "generated_at": "2026-12-09T12:11:13Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2341,6 +2341,59 @@
    ],
    "confidence": "low",
    "change_note": "Coinone has begun early assessments of post-quantum options; no plan announced (reported Dec 8)."
+  },
+  {
+   "slug": "conflux",
+   "name": "Conflux",
+   "vendor": "Conflux Foundation",
+   "category": "crypto",
+   "website": "https://confluxnetwork.org/",
+   "summary": "Not yet: Conflux plans a post-quantum testnet comparing ML-DSA-44, Falcon-512 and SLH-DSA, then post-quantum smart contract wallets on mainnet in mid-2027 without a hard fork, native account and PoS upgrades through 2028, and a full migration target of 2029. Users don't need to move funds now.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Testnet candidates: ML-DSA-44, Falcon-512, SLH-DSA-SHA2-128s; LMS considered for PoS votes",
+    "since": "",
+    "scope": "Account signatures (ERC-4337 smart contract wallets on eSpace first, then Core Space native accounts with key rotation) and PoS consensus votes",
+    "notes": "Conflux's roadmap (Dec 9, 2026): a dedicated post-quantum testnet, date to be announced, will compare signing time, signature size, on-chain verification cost and bandwidth. Mid-2027: post-quantum ERC-4337 wallets on eSpace mainnet with Fluent wallet support, no hard fork. 2028: hard forks for a new Core Space account system (register and rotate keys, change schemes) and PoS votes signed with post-quantum keys, possibly compressed with STARK proofs; eSpace native accounts follow Ethereum's schedule. 2029: users and validators migrate. Changes go through Conflux's CIP process.",
+    "announced": "2026-12-09",
+    "target": "Wallets mid-2027; protocol upgrades 2028; full migration 2029"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Conflux says users don't need to migrate mainnet assets now; watch for the post-quantum testnet and, from mid-2027, post-quantum smart contract wallets in Fluent.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Conflux Post-Quantum Cryptography Migration Roadmap",
+     "url": "https://x.com/Conflux_Network/status/2130603422613372983",
+     "publisher": "Conflux Network (X)",
+     "date": "2026-12-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read the official X article in the remote browser (Dec 9). No forum/blog/GitHub copy found. Testnet date not given. TokenPost's Dec 7 claim of an experimental Dilithium validator node is not in Conflux's roadmap; left out. No news sources cited.",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Conflux sets a post-quantum roadmap: testnet comparing ML-DSA-44, Falcon-512 and SLH-DSA; PQ smart contract wallets mid-2027; hard forks in 2028; full migration by 2029."
   },
   {
    "slug": "crates-io",
