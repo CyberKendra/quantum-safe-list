@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.0809",
- "generated_at": "2026-12-09T08:09:52Z",
+ "dataset_version": "2026-12-09.0947",
+ "generated_at": "2026-12-09T09:47:49Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2394,6 +2394,66 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added crates.io: supports post-quantum key exchange; CDN set to prefer it (Rust Foundation, Dec 4)."
+  },
+  {
+   "slug": "dash",
+   "name": "Dash",
+   "vendor": "Dash Core Group",
+   "category": "crypto",
+   "website": "https://www.dash.org/",
+   "summary": "Not yet: Dash Platform's next protocol version, 16, adds post-quantum identity keys (ML-DSA-65, ML-DSA-44, SLH-DSA, and a hybrid ML-DSA-65 plus P-384 key), ML-KEM keys for encryption and post-quantum addresses. The code is in Dash's development branch, but no testnet or mainnet date is set, and you'd get the keys by creating a new identity.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-65, ML-DSA-65 (hashed), ML-DSA-44, SLH-DSA-SHA2-128s, hybrid ML-DSA-65 + ECDSA P-384; ML-KEM for encryption keys",
+    "since": "",
+    "scope": "Dash Platform identity keys and Platform addresses (P2pqkh), from Platform protocol version 16; Dash Core payments not covered",
+    "notes": "Dash's GitHub (dashpay/platform issue 6394, Nov 30 to Dec 8, 2026): protocol version 16 adds ML-DSA-65 (key type 5), SLH-DSA-SHA2-128s (type 8), hashed ML-DSA-65 (type 9), ML-DSA-44 (type 12) and a composite ML-DSA-65 + P-384 key, with ML-KEM keys for encryption. As of Dec 8 the Rust wallet, iOS and Android SDKs and the JavaScript Evo SDK can derive and sign with them, and new identities register with four ML-DSA-65 keys where the network allows; a related change refuses new classical keys at version 16. Work is merged into the v5.2-dev branch; not yet run against a real network.",
+    "announced": "2026-11-30",
+    "target": "Platform protocol version 16; no testnet or mainnet date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Once protocol version 16 is live, post-quantum keys come with a new Dash Platform identity; keep your Dash wallet updated.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Wallet and mobile support for ML_DSA_65 identity keys",
+     "url": "https://github.com/dashpay/platform/issues/6394",
+     "publisher": "Dash (GitHub)",
+     "date": "2026-11-30",
+     "first_party": true
+    },
+    {
+     "title": "feat(platform)!: add ML-DSA-65 identity keys (PV16)",
+     "url": "https://github.com/dashpay/platform/pull/6354",
+     "publisher": "Dash (GitHub)",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read issue 6394 in the browser (WebFetch rate-limited). PR 6354 not opened itself; title from the issue. 'Refuses new classical keys at PV16' is from a Dec 6 issue comment about PR 6552. No news sources cited.",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dash Platform protocol version 16 adds ML-DSA, SLH-DSA, hybrid P-384 and ML-KEM identity keys; no testnet or mainnet date yet."
   },
   {
    "slug": "digicert",

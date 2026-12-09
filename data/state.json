@@ -1,8 +1,8 @@
 {
- "hash": "d7752b775505b7b4b6af261671f420d05841e88a8adc98838f69bee68e220d83",
- "built_at": "2026-12-09T08:09:52Z",
- "dataset_version": "2026-12-09.0809",
- "data_changed_at": "2026-12-09T08:09:52Z",
+ "hash": "3ba1f66c2f65c4dd702747d9e0408f4edfaabdc6af08ba7bbb1ad3e186bb38eb",
+ "built_at": "2026-12-09T09:47:49Z",
+ "dataset_version": "2026-12-09.0947",
+ "data_changed_at": "2026-12-09T09:47:49Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -262,6 +262,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "dash": {
+   "name": "Dash",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-09"
   },
   "digicert": {
    "name": "DigiCert",
