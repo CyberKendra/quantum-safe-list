@@ -1,8 +1,8 @@
 {
- "hash": "de574301e57ffb7b11a4f3dfefd5fa5d59c9c3ef220d847ff7fc9fdcec144967",
- "built_at": "2026-12-08T17:09:48Z",
- "dataset_version": "2026-12-08.1709",
- "data_changed_at": "2026-12-08T17:09:48Z",
+ "hash": "540ef29da9abd0e24c9495e41c6c20878cbfa616d3140e72a66dbe2655a6dae7",
+ "built_at": "2026-12-09T06:10:32Z",
+ "dataset_version": "2026-12-09.0610",
+ "data_changed_at": "2026-12-09T06:10:32Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -795,6 +795,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "steam": {
+   "name": "Steam",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-09"
+  },
   "stellar": {
    "name": "Stellar",
    "transport": "unknown",
@@ -885,6 +892,13 @@
    "auth": "announced",
    "certs": "none",
    "verified": "2026-12-06"
+  },
+  "warpgate": {
+   "name": "Warpgate",
+   "transport": "on",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-09"
   },
   "whatsapp": {
    "name": "WhatsApp",

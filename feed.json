@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-08.1709",
- "generated_at": "2026-12-08T17:09:48Z",
+ "dataset_version": "2026-12-09.0610",
+ "generated_at": "2026-12-09T06:10:32Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7521,6 +7521,59 @@
    "lead": ""
   },
   {
+   "slug": "steam",
+   "name": "Steam",
+   "vendor": "Valve",
+   "category": "cloud-apps",
+   "website": "https://store.steampowered.com/",
+   "summary": "Beta only: since Dec 8, 2026, the Steam Client Beta supports post-quantum ML-KEM key exchange for its persistent client connections, as part of what Valve calls ongoing work to move Steam to post-quantum cryptography. It isn't in the regular Steam client yet, and Valve hasn't said whether the beta uses it by default.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "ML-KEM (exact variant not stated)",
+    "since": "2026-12-08",
+    "scope": "Persistent connections between the Steam client and Valve's servers, in the Steam Client Beta only",
+    "notes": "Steam Client Beta notes, Dec 8, 2026: 'Updated the Steam clients cryptographic algorithms to support post-quantum ML-KEM key exchanges for our persistent client connections. This is part of ongoing work to update to post-quantum cryptography in Steam.' Marked opt-in because it ships only to users who join the beta; the notes don't say whether it's used by default there.",
+    "announced": "",
+    "target": "Regular client: no date"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing required. To try it now, join the Steam Client Beta in Steam's settings (Settings, Interface, Client Beta Participation); otherwise wait for it to reach the regular client.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Steam Client Beta - December 8th",
+     "url": "https://store.steampowered.com/news/group/4397053",
+     "publisher": "Valve (Steam Client Beta news hub)",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Read the Dec 8 notes on Steam's news hub in the browser (page needs JS). Medium because default-in-beta is unstated. Settings path for beta is general knowledge, not from the notes.",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Steam Client Beta added ML-KEM post-quantum key exchange for persistent client connections (Dec 8); not in the regular client yet."
+  },
+  {
    "slug": "stellar",
    "name": "Stellar",
    "vendor": "Stellar Development Foundation",
@@ -8335,6 +8388,59 @@
    },
    "lead": "transport",
    "change_note": "Vercel, Dec 3, 2026: certificates move to ECDSA P-384 on renewal, OIDC tokens to ML-DSA (no date); Node.js 20 or older needs an upgrade."
+  },
+  {
+   "slug": "warpgate",
+   "name": "Warpgate",
+   "vendor": "Warp Tech (open source)",
+   "category": "identity",
+   "website": "https://github.com/warp-tech/warpgate",
+   "summary": "Yes for most connections: Warpgate 0.32.0 (Dec 8, 2026) negotiates post-quantum key exchange automatically for HTTPS, Kubernetes, MySQL, PostgreSQL, RDP and VNC whenever the client supports it, and admins can require it with a post-quantum-only policy. It also adds hybrid ML-DSA SSH keys, which admins switch on themselves on existing installs.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Post-quantum key exchange (algorithm not named in the release notes)",
+    "since": "2026-12-08",
+    "scope": "HTTPS, Kubernetes, MySQL, PostgreSQL, RDP and VNC listeners",
+    "notes": "Warpgate v0.32.0 release notes: these listeners 'will automatically negotiate a post-quantum key exchange whenever available'. Global and per-target post-quantum-only policies (Config, Cryptography) can require it; AES-128 ciphers are refused wherever the policy applies.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA)",
+    "since": "2026-12-08",
+    "scope": "SSH client and host keys",
+    "notes": "Warpgate v0.32.0 generates hybrid ML-DSA client and host keys automatically. On existing installs the host key stays disabled (to avoid unknown host key warnings) until enabled in Config, SSH, Host keys, and the client key must be set in Manage, SSH keys. The notes don't say what new installs default to.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update to Warpgate 0.32.0. To use post-quantum SSH keys, enable the ML-DSA host key in Config, SSH, Host keys and set the client key in Manage, SSH keys; to require post-quantum key exchange, turn on the post-quantum-only policy in Config, Cryptography.",
+   "min_version": "0.32.0",
+   "sources": [
+    {
+     "title": "Warpgate v0.32.0",
+     "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.32.0",
+     "publisher": "Warp Tech (GitHub)",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Release page shows '08 Dec' without year; matches Dec 8, 2026 watch timing. Key exchange algorithm not named; docs not read.",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Warpgate 0.32.0 negotiates post-quantum key exchange automatically for HTTPS, database, RDP and VNC, and adds opt-in hybrid ML-DSA SSH keys (Dec 8)."
   },
   {
    "slug": "whatsapp",
