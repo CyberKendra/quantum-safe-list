@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-09T11:10:12Z",
+  "type": "added",
+  "slug": "hugging-face",
+  "name": "Hugging Face"
+ },
+ {
   "date": "2026-12-09T09:47:49Z",
   "type": "added",
   "slug": "dash",

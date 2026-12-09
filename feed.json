@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.0947",
- "generated_at": "2026-12-09T09:47:49Z",
+ "dataset_version": "2026-12-09.1110",
+ "generated_at": "2026-12-09T11:10:12Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4309,6 +4309,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Grok: xAI launched a post-quantum migration template in Grok Build (Dec 4); its own services' status is not stated."
+  },
+  {
+   "slug": "hugging-face",
+   "name": "Hugging Face",
+   "vendor": "Hugging Face",
+   "category": "developer",
+   "website": "https://huggingface.co/",
+   "summary": "Yes for SSH: Hugging Face uses hybrid ML-KEM-768 + X25519 key exchange for SSH since Dec 3, 2026, and from Dec 9 its SSH host keys for hf.co, Spaces and Jobs include a hybrid ML-DSA-44 + Ed25519 key. You can add your own post-quantum SSH key with OpenSSH 10.6 or later. HTTPS and tokens aren't part of this change.",
+   "transport": {
+    "status": "on",
+    "algorithm": "mlkem768x25519-sha256 (hybrid ML-KEM-768 + X25519)",
+    "since": "2026-12-03",
+    "scope": "SSH to hf.co (Git), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs); HTTPS not covered by this change",
+    "notes": "Hugging Face blog, Dec 8, 2026: live since Dec 3; it's the default key exchange since OpenSSH 10.0, so up-to-date clients use it automatically.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "on",
+    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519)",
+    "since": "2026-12-09",
+    "scope": "SSH host keys for hf.co, Spaces and Jobs; optional post-quantum user keys",
+    "notes": "Hugging Face rotated its SSH host keys on Dec 9, 2026 at 09:00 UTC; the new set includes a hybrid ML-DSA-44 + Ed25519 host key. Users can add ssh-mldsa44-ed25519 keys in their SSH key settings since Dec 7 (needs OpenSSH 10.6+); Ed25519, ECDSA and RSA keys keep working. The servers now refuse SHA-1 RSA signatures (ssh-rsa) and DSA keys.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "If you use Git over SSH, Spaces or Jobs: remove the old host entries with ssh-keygen -R and add the new known_hosts lines from Hugging Face's blog post (don't use ssh-keyscan). Optional: create an ssh-mldsa44-ed25519 key with OpenSSH 10.6+ and add it in your Hugging Face SSH key settings. DSA users should switch to Ed25519.",
+   "min_version": "OpenSSH 10.6 for post-quantum user keys",
+   "sources": [
+    {
+     "title": "Post-quantum SSH on the Hub",
+     "url": "https://huggingface.co/blog/ssh-post-quantum",
+     "publisher": "Hugging Face",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Rotation was scheduled for Dec 9 09:00 UTC in the Dec 8 post; rotation itself not independently checked. A user comment reports ssh-keygen -R trouble on OpenSSH 10.2p1 with the new lines (unverified).",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Hugging Face added hybrid ML-DSA-44 + Ed25519 SSH host keys on Dec 9, after switching SSH to hybrid ML-KEM key exchange on Dec 3; update known_hosts."
   },
   {
    "slug": "hyperliquid",

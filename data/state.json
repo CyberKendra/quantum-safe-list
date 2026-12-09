@@ -1,8 +1,8 @@
 {
- "hash": "3ba1f66c2f65c4dd702747d9e0408f4edfaabdc6af08ba7bbb1ad3e186bb38eb",
- "built_at": "2026-12-09T09:47:49Z",
- "dataset_version": "2026-12-09.0947",
- "data_changed_at": "2026-12-09T09:47:49Z",
+ "hash": "ef65ee0a4119fe54f26f72d800697a8fbece709a4eb312bf3f3d074a5dc4bfe0",
+ "built_at": "2026-12-09T11:10:12Z",
+ "dataset_version": "2026-12-09.1110",
+ "data_changed_at": "2026-12-09T11:10:12Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -451,6 +451,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "hugging-face": {
+   "name": "Hugging Face",
+   "transport": "on",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2026-12-09"
   },
   "hyperliquid": {
    "name": "Hyperliquid",
