@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
+- **[How to Check If Chrome’s P-256 Cutoff Will Break Your Site](https://www.cyberkendra.com/2026/12/check-chrome-p256-certificate-chain.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
+- **[iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE](https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
+- **[NemesIIS: Critical CVE-2026-142748 Lets Attackers Hijack Default IIS Servers With One HTTP Request](https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
 - **[Unpatched Windows PCs to Lose Windows Update Access in 2027](https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
-- **[Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs](https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
-- **[CapCut vs Alight Motion: Which Mobile Video Editor Fits Your Workflow?](https://www.cyberkendra.com/2026/12/capcut-vs-alight-motion-which-mobile-video-editor-fits-your-workflow.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
-- **[Telegram Voice Message RCE Lets Attackers Hijack Devices With One Tap on Play](https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 7, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
