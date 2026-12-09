@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T06:10:43Z",
+ "fetched_at": "2026-12-09T09:48:01Z",
  "posts": [
   {
    "title": "How to Check If Chrome’s P-256 Cutoff Will Break Your Site",
@@ -24,7 +24,7 @@
    "pq": false
   },
   {
-   "title": "NemesIIS: Critical CVE-2026-142748 Lets Attackers Hijack Default IIS Servers With One HTTP Request",
+   "title": "NemesIIS IIS Flaw CVE-2026-142748 Now Exploited as Full Exploit Chain Goes Public",
    "url": "https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html",
    "date": "2026-12-09",
    "categories": [
