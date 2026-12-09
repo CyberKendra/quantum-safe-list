@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-09T08:09:52Z",
+  "type": "added",
+  "slug": "canton-network",
+  "name": "Canton Network"
+ },
+ {
   "date": "2026-12-09T06:10:32Z",
   "type": "added",
   "slug": "warpgate",

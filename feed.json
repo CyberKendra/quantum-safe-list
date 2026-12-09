@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.0713",
- "generated_at": "2026-12-09T07:13:36Z",
+ "dataset_version": "2026-12-09.0809",
+ "generated_at": "2026-12-09T08:09:52Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1603,6 +1603,66 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added bunny.net: hybrid ML-KEM on by default across its CDN since Dec 4, 2026."
+  },
+  {
+   "slug": "canton-network",
+   "name": "Canton Network",
+   "vendor": "Canton Foundation",
+   "category": "crypto",
+   "website": "https://www.canton.network/",
+   "summary": "Coming Dec 19, 2026: the Canton Foundation will switch on ML-DSA-65 post-quantum signatures for node, wallet and party signing keys on MainNet that day, after DevNet on Dec 14 and TestNet on Dec 15. Node operators must be on Splice 0.10.6 or their nodes halt. Post-quantum encryption and more algorithms follow, with full support targeted for July 2027.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "TLS 1.3 by default; X-Wing (hybrid) and ML-KEM-1024 for asymmetric encryption",
+    "since": "",
+    "scope": "Network encryption and TLS",
+    "notes": "Canton Foundation, Dec 8, 2026: Q1 and Q2 2027 protocol releases add X-Wing and ML-KEM-1024, move symmetric encryption from AES-128 to AES-256 and make TLS 1.3 the default, with full MainNet algorithm support targeted for July 2027.",
+    "announced": "2026-12-08",
+    "target": "July 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-65 first; ML-DSA-87 and SLH-DSA-SHA2-128s later",
+    "since": "",
+    "scope": "Node, wallet and party signing keys",
+    "notes": "Canton Foundation, Dec 8, 2026: ML-DSA-65 activates through a Logical Synchronizer Upgrade on DevNet Dec 14, TestNet Dec 15 and MainNet Saturday Dec 19, 2026. Nodes not on Splice 0.10.6 at the upgrade halt until upgraded. Existing identities and parties can be migrated to the new algorithms; Canton will publish migration runbooks before each upgrade. ML-DSA had been available behind an experimental flag since 2026.",
+    "announced": "2026-12-08",
+    "target": "MainNet Dec 19, 2026"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Node operators: upgrade to Splice 0.10.6 before the Dec 19 MainNet upgrade, or your node will halt. Wallet providers, app developers and party operators: follow Canton's migration runbooks. End users: nothing announced yet.",
+   "min_version": "Splice 0.10.6",
+   "sources": [
+    {
+     "title": "Accelerating Canton Network's Post-Quantum Roadmap: ML-DSA Activation in December 2026",
+     "url": "https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/",
+     "publisher": "Canton Foundation",
+     "date": "2026-12-08",
+     "first_party": true
+    },
+    {
+     "title": "DA Position on Post-Quantum Cryptography",
+     "url": "https://forum.canton.network/t/da-position-on-post-quantum-cryptography/7877",
+     "publisher": "Canton Network Forum (Digital Asset)",
+     "date": "2026-08-26",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Foundation page title reconstructed from URL slug. Splice 0.10.6 not yet in docs.canton.network release notes when checked Dec 9 (latest 0.10.5). Flip auth to on after Dec 19 once confirmed.",
+   "verified": "2026-12-09",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Canton Network will activate ML-DSA-65 signatures on MainNet on Dec 19, 2026 (nodes need Splice 0.10.6); full post-quantum support targeted for July 2027."
   },
   {
    "slug": "cardano",
