@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.0514",
- "generated_at": "2026-12-10T05:14:40Z",
+ "dataset_version": "2026-12-10.0610",
+ "generated_at": "2026-12-10T06:10:11Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3236,24 +3236,24 @@
    "vendor": "Fireblocks",
    "category": "crypto",
    "website": "https://www.fireblocks.com",
-   "summary": "Unconfirmed: a Dec 5, 2026 news report says crypto custody firm Fireblocks has started a two-year move to post-quantum cryptography. Fireblocks' own posts describe planned work, like adding a second key exchange to internal connections, but give no dates.",
+   "summary": "Not yet: Fireblocks' Dec 9, 2026 roadmap moves API keys and other high-risk parts to post-quantum algorithms in Q1 2027, and all internal systems, communications and client software by the end of 2027. Post-quantum wallet signing comes chain by chain, with no dates. Customers will need to update the API Co-Signer and mobile app, make a new key backup and replace API secrets once Fireblocks sends instructions.",
    "transport": {
-    "status": "reported",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Post-quantum and hybrid algorithms (not named)",
     "since": "",
-    "scope": "",
-    "notes": "Dec 5, 2026: Coinfomania reported a two-year post-quantum migration focused on algorithm agility, hybrid encryption and long-lived secrets, citing a Fireblocks post on X that we couldn't read. Fireblocks' own Dec 1 blog says it plans to add a second, independent key exchange alongside today's on internal connections and to protect backup recovery packages with several encryption schemes combined, with no dates.",
-    "announced": "2026-12-05",
-    "target": "Two-year migration (reported, not confirmed by Fireblocks)"
+    "scope": "API keys and other high-risk components first; then all internal systems, communications and client software",
+    "notes": "Fireblocks' roadmap (CTO Pavel Berengoltz, Dec 9, 2026): API keys and high-risk components move first, in Q1 2027, because of harvest-now-decrypt-later risk; all internal systems, communications and client software by end of 2027. Platform updates have begun. Its Dec 1 post planned a second key exchange on internal connections and multi-scheme protection for backup recovery packages.",
+    "announced": "2026-12-09",
+    "target": "Q1 2027 for API keys and high-risk parts; end of 2027 for everything else"
    },
    "auth": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Hybrid classical plus post-quantum signatures (not named)",
     "since": "",
-    "scope": "",
-    "notes": "Oct 1, 2026: Fireblocks rotated one NEAR mainnet account from Ed25519 to ML-DSA-65 as a demonstration, not a product. Its Dec 1 post says it still plans to publish a threshold ML-DSA protocol.",
-    "announced": "",
-    "target": ""
+    "scope": "Wallet signing, chain by chain",
+    "notes": "Stage 1, per chain: HSMs via Key Link, a customer-side trusted dealer, or on-chain smart contract multisig. Stage 2: full post-quantum MPC after the new protocols pass academic and cryptographic review. No dates; chain roadmaps have moved into 2027. Fireblocks is shipping an exposure dashboard to track and sweep funds at risk. Oct 1, 2026: it rotated one NEAR mainnet account from Ed25519 to ML-DSA-65 as a demonstration.",
+    "announced": "2026-12-09",
+    "target": "Chain by chain; no dates"
    },
    "certs": {
     "status": "unknown",
@@ -3265,15 +3265,15 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing to switch on. Fireblocks hasn't announced customer-facing post-quantum features or dates.",
+   "steps": "Nothing to switch on yet. Fireblocks says customers will need to upgrade the API Co-Signer and mobile app, generate a new post-quantum key backup and replace API secrets when those updates ship, with step-by-step instructions sent first.",
    "min_version": "",
    "sources": [
     {
-     "title": "Fireblocks Begins Transitioning to Post-Quantum Cryptography",
-     "url": "https://coinfomania.com/fireblocks-begins-transitioning-to-post-quantum-cryptography/",
-     "publisher": "Coinfomania",
-     "date": "2026-12-05",
-     "first_party": false
+     "title": "Fireblocks' Post-Quantum Readiness",
+     "url": "https://www.fireblocks.com/blog/post-quantum-readiness-roadmap",
+     "publisher": "Fireblocks",
+     "date": "2026-12-09",
+     "first_party": true
     },
     {
      "title": "A New Quantum Result on Lattices: What It Means",
@@ -3290,12 +3290,12 @@
      "first_party": true
     }
    ],
-   "confidence": "low",
-   "internal_notes": "Coinfomania says its summary is AI-generated; the cited Fireblocks X post and official announcement weren't readable. Upgrade if Fireblocks confirms.",
-   "verified": "2026-12-05",
+   "confidence": "high",
+   "internal_notes": "Dec 10: roadmap read via WebFetch (stored copy, Dec 9). Algorithms aren't named in it. Dropped Coinfomania (first-party only).",
+   "verified": "2026-12-10",
    "logo_url": "",
    "lead": "transport",
-   "change_note": "Added Fireblocks as unconfirmed: a Dec 5 report says it began a two-year post-quantum move."
+   "change_note": "Fireblocks published dated plans: API keys and high-risk parts go post-quantum in Q1 2027, all internal systems and client software by end of 2027; wallet signing follows chain by chain."
   },
   {
    "slug": "fortinet",

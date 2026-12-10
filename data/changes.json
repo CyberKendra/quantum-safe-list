@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-10T06:10:11Z",
+  "type": "status",
+  "slug": "fireblocks",
+  "name": "Fireblocks",
+  "part": "auth",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-10T06:10:11Z",
+  "type": "status",
+  "slug": "fireblocks",
+  "name": "Fireblocks",
+  "part": "transport",
+  "from": "reported",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-10T05:14:40Z",
   "type": "added",
   "slug": "tangled",

@@ -1,8 +1,8 @@
 {
- "hash": "33725ba2b4ed415d23e3f84c8fb4e6951d210bb5184f58af5d0e78f7affbc1d5",
- "built_at": "2026-12-10T05:14:40Z",
- "dataset_version": "2026-12-10.0514",
- "data_changed_at": "2026-12-10T05:14:40Z",
+ "hash": "e2cb72bdf8ed45aa8b93a25bb77a3bf983d7ec487abd3c2ce72a626f42b0aa2f",
+ "built_at": "2026-12-10T06:10:11Z",
+ "dataset_version": "2026-12-10.0610",
+ "data_changed_at": "2026-12-10T06:10:11Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -356,10 +356,10 @@
   },
   "fireblocks": {
    "name": "Fireblocks",
-   "transport": "reported",
-   "auth": "unknown",
+   "transport": "announced",
+   "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-10"
   },
   "fortinet": {
    "name": "Fortinet FortiGate (FortiOS)",
