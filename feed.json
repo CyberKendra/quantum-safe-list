@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.1610",
- "generated_at": "2026-12-10T16:10:02Z",
+ "dataset_version": "2026-12-10.1909",
+ "generated_at": "2026-12-10T19:09:42Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7834,6 +7834,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "signthis",
+   "name": "SignThis",
+   "vendor": "SignThis",
+   "category": "cloud-apps",
+   "website": "https://signthis.pro/",
+   "summary": "Yes, by its own account: the SignThis e-signature app says every completed PDF and audit certificate now gets an ML-DSA-87 post-quantum seal beside its classical PAdES signature and timestamp, on every plan including free, with nothing to turn on. Its connections use hybrid ML-KEM key exchange via Cloudflare.",
+   "transport": {
+    "status": "on",
+    "algorithm": "X25519MLKEM768",
+    "since": "",
+    "scope": "Browser sessions, REST API, webhooks and remote MCP connections (TLS 1.3 via Cloudflare)",
+    "notes": "SignThis's post-quantum page (updated Dec 7, 2026).",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "on",
+    "algorithm": "ML-DSA-87 over SHA-512, alongside classical PAdES (RSA + SHA-512) and an RFC 3161 timestamp",
+    "since": "2026-12",
+    "scope": "Every completed PDF and standalone audit certificate, all plans",
+    "notes": "SignThis says the seal is live in production; its Dec 10, 2026 press release announced it. PDF readers such as Acrobat validate the classical signature; the post-quantum seal is checked in the browser at signthis.pro/verify against a published key, without uploading the file. These are the company's own claims; no independent review.",
+    "announced": "2026-12-10",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. To check a document's post-quantum seal, use SignThis's in-browser verifier.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-Quantum E-Signatures (NIST FIPS 204 ML-DSA-87)",
+     "url": "https://signthis.pro/post-quantum",
+     "publisher": "SignThis",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Company's own page and paid ACCESS Newswire release only; no outside report or test. Start date not given (page updated Dec 7, release Dec 10). Medium because unverified small vendor.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added SignThis: says every completed document gets an ML-DSA-87 post-quantum seal beside its classical signature, on all plans, plus hybrid ML-KEM connections."
   },
   {
    "slug": "slack",

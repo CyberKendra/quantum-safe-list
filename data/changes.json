@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T19:09:42Z",
+  "type": "added",
+  "slug": "signthis",
+  "name": "SignThis"
+ },
+ {
   "date": "2026-12-10T16:10:02Z",
   "type": "added",
   "slug": "fly-io",

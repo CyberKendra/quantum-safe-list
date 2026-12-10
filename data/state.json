@@ -1,8 +1,8 @@
 {
- "hash": "c053870fa1a033cc10484b420cf13ca40c156c79b4c77f4dae6f742d1ebcc279",
- "built_at": "2026-12-10T16:10:02Z",
- "dataset_version": "2026-12-10.1610",
- "data_changed_at": "2026-12-10T16:10:02Z",
+ "hash": "90b07eb866992e80a0054f0819a3ec2edf002cbaed8e2d54f16c6154f71c3e98",
+ "built_at": "2026-12-10T19:09:42Z",
+ "dataset_version": "2026-12-10.1909",
+ "data_changed_at": "2026-12-10T19:09:42Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -836,6 +836,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "signthis": {
+   "name": "SignThis",
+   "transport": "on",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2026-12-10"
   },
   "slack": {
    "name": "Slack",
