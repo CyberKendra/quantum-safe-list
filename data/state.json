@@ -1,8 +1,8 @@
 {
- "hash": "cf3b31385092c3c0d32654cb1b2502ae040f752676af59f04b5732d5d2668a3c",
- "built_at": "2026-12-09T18:15:31Z",
- "dataset_version": "2026-12-09.1815",
- "data_changed_at": "2026-12-09T18:15:31Z",
+ "hash": "549ed701674761d0a75832a1cff79c322af554d5a9b03ff4783f6a9301b01132",
+ "built_at": "2026-12-10T00:29:25Z",
+ "dataset_version": "2026-12-10.0029",
+ "data_changed_at": "2026-12-10T00:29:25Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -814,7 +814,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-10"
   },
   "starknet": {
    "name": "Starknet",

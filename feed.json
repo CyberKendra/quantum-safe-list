@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-09.1815",
- "generated_at": "2026-12-09T18:15:31Z",
+ "dataset_version": "2026-12-10.0029",
+ "generated_at": "2026-12-10T00:29:25Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7635,7 +7635,7 @@
    "vendor": "Solana Foundation",
    "category": "crypto",
    "website": "https://solana.com/",
-   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation has picked Falcon for post-quantum signatures, and reports say it set March 31, 2027 as the target for letting holders protect their assets on mainnet.",
+   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation picked Falcon for post-quantum signatures and on Dec 9, 2026 launched a 62-member Post-Quantum Working Group, including Coinbase, Mastercard, Stripe, Circle, Tether and Kraken, whose members have committed to upgrading their cryptography by March 31, 2027.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -7650,32 +7650,39 @@
     "algorithm": "Falcon (planned)",
     "since": "",
     "announced": "2026-04-27",
-    "target": "March 31, 2027 (reported)",
+    "target": "March 31, 2027 (working group members' cryptography upgrades)",
     "scope": "Wallet signatures that control funds. Planned in steps: post-quantum scheme for new wallets, then migration of existing wallets.",
-    "notes": "The Foundation's April 2026 roadmap gave no dates. A March 31, 2027 mainnet target was reported on 2026-12-03 from a post on Solana's X account, which we could not read directly. A third-party Winternitz Vault program has offered quantum-resistant storage on Solana for over two years."
+    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. When post-quantum wallets arrive, move funds only through your wallet's official upgrade, never through links sent to you.",
    "min_version": "",
    "sources": [
     {
+     "title": "Announcing Solana's Post-Quantum Working Group",
+     "url": "https://x.com/solana/status/2130665286491672655",
+     "publisher": "Solana (X)",
+     "date": "2026-12-09",
+     "first_party": true
+    },
+    {
+     "title": "PQ Working Group commits to the March 31, 2027 timeline",
+     "url": "https://x.com/solana/status/2130720198172745822",
+     "publisher": "Solana (X)",
+     "date": "2026-12-09",
+     "first_party": true
+    },
+    {
      "title": "Quantum readiness",
      "url": "https://solana.com/news/quantum-readiness",
      "publisher": "Solana Foundation",
      "date": "2026-04-27",
      "first_party": true
-    },
-    {
-     "title": "Solana Post-Quantum Cryptography Targets Mainnet by March 2027",
-     "url": "https://www.coingabbar.com/en/solana-post-quantum-cryptography-mainnet-2027",
-     "publisher": "Coin Gabbar",
-     "date": "2026-12-03",
-     "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Date is from press citing @solana on X (unreadable here). Promote target from 'reported' once solana.com or Anza publishes it.",
-   "verified": "2026-12-04",
+   "confidence": "high",
+   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only).",
+   "verified": "2026-12-10",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -7686,7 +7693,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "auth",
+   "change_note": "Solana launched a 62-member Post-Quantum Working Group (Coinbase, Mastercard, Stripe, Circle, Tether and others), whose members committed to upgrading their cryptography by March 31, 2027."
   },
   {
    "slug": "starknet",
