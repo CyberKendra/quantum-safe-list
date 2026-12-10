@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.0610",
- "generated_at": "2026-12-10T06:10:11Z",
+ "dataset_version": "2026-12-10.0731",
+ "generated_at": "2026-12-10T07:31:27Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -6152,6 +6152,59 @@
    ]
   },
   {
+   "slug": "oasis",
+   "name": "Oasis",
+   "vendor": "Oasis Protocol Foundation",
+   "category": "crypto",
+   "website": "https://oasis.net/",
+   "summary": "Not yet: Oasis says it is moving to post-quantum cryptography from now into 2027, with ML-DSA and/or leanSPHINCS for account signatures (with a migration path for existing accounts) and ML-KEM for all key exchange. No dates are set, and holders don't need to do anything now.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "ML-KEM",
+    "since": "",
+    "scope": "All components that handle key exchange for confidentiality",
+    "notes": "Oasis (Dec 8, 2026, on X): these will migrate to ML-KEM to counter store-now-decrypt-later attacks.",
+    "announced": "2026-12-08",
+    "target": "Into 2027; no date"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA and/or leanSPHINCS",
+    "since": "",
+    "scope": "Account authentication on the consensus and runtime layers",
+    "notes": "Oasis (Dec 8, 2026, on X): plans a migration path for existing accounts and will say when holders need to act. Some migrations depend on hardware vendors, including TEEs with ML-DSA remote attestation, expected in 2027.",
+    "announced": "2026-12-08",
+    "target": "Into 2027; no date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now. Oasis says it will announce when account migration needs action; never follow migration links sent to you.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Transitioning to a post-quantum future",
+     "url": "https://x.com/OasisProtocol/status/2130313628091859106",
+     "publisher": "Oasis (X)",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read the pinned Oasis X post in the browser (Dec 10). No blog post found. The watch said 'during 2027'; the post says 'starting now into 2027'.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Oasis: plans ML-DSA or leanSPHINCS account signatures and ML-KEM key exchange, from now into 2027, with no dates; holders need do nothing yet."
+  },
+  {
    "slug": "okta",
    "name": "Okta",
    "vendor": "Okta",
@@ -7927,7 +7980,7 @@
    "vendor": "Mysten Labs / Sui Foundation",
    "category": "crypto",
    "website": "https://sui.io/",
-   "summary": "Not yet on mainnet: Sui's ML-DSA-65 post-quantum account signatures are now enabled on testnet (protocol version 143), after running on devnet since October 2026. Mainnet is targeted for Q1 2027; upgrading will be opt-in and keep your address and seed phrase.",
+   "summary": "Opt-in: since Dec 9, 2026, Sui mainnet accepts ML-DSA-65 post-quantum account signatures. Upgrading is optional and keeps your address and recovery phrase. The Slush wallet gets it in Developer Mode in December and for everyone in January 2027; Ledger has early support.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -7938,18 +7991,25 @@
     "target": ""
    },
    "auth": {
-    "status": "announced",
+    "status": "optin",
     "algorithm": "ML-DSA-65 (accounts); SLH-DSA-SHA2-128s (Move smart-contract vaults)",
-    "since": "",
-    "scope": "Native account signatures (opt-in) and quantum-safe vaults in smart contracts.",
-    "notes": "Devnet v1.82.0 (2026-10-12) added ML-DSA-65 as an account signature type. Sui's release notes: ML-DSA-65 account signatures, standalone and as multisig members, are enabled on testnet in protocol version 143 (testnet v1.85.2). A Dec 6 Phemex report says a new build sets them for mainnet in the next protocol upgrade; no date. Sui says timelines depend on audits.",
+    "since": "2026-12-09",
+    "scope": "Native account signatures (opt-in) and quantum-safe vaults in smart contracts; zkLogin, consensus and checkpoints not yet",
+    "notes": "Sui Foundation (Dec 9, 2026): ML-DSA-65 is live on mainnet after devnet in October and testnet in November; post-quantum signatures are optional today. Address aliases let an account rotate its key without moving assets. Ledger has shipped initial ML-DSA support; Slush gets post-quantum address upgrades in Developer Mode (alpha) in December 2026 and publicly in January 2027. Signatures are about 3.3 KB. Next: zkLogin in Q1 2027; consensus block signatures and checkpoints move to ML-DSA-44 in February 2027; TLS in the coming months.",
     "announced": "2026-08-06",
-    "target": "Mainnet accounts Q1 2027 (pending audits)"
+    "target": "zkLogin Q1 2027; consensus and checkpoints (ML-DSA-44) February 2027"
    },
    "action_needed": false,
-   "steps": "Nothing to do now. Later you'll derive a quantum-safe key from your existing recovery phrase in your wallet; your address and assets stay where they are.",
+   "steps": "Optional for now. Wallet users: wait for your wallet's upgrade (Slush public release in January 2027) and follow its in-app steps; your address and assets stay where they are. Developers and self-custody teams can rotate to ML-DSA-65 with the latest Sui SDK.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Sui Releases Post-Quantum Plans and Signature Support on Sui Mainnet",
+     "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+     "publisher": "Sui Foundation",
+     "date": "2026-12-09",
+     "first_party": true
+    },
     {
      "title": "Sui release notes",
      "url": "https://www.docs.sui.io/references/release-notes",
@@ -7963,18 +8023,11 @@
      "publisher": "Sui",
      "date": "2026-08-06",
      "first_party": true
-    },
-    {
-     "title": "Mysten reports Sui's first native quantum-safe devnet transaction",
-     "url": "https://cryptobriefing.com/sui-first-quantum-safe-devnet-transaction/",
-     "publisher": "Crypto Briefing",
-     "date": "2026-10-13",
-     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-07",
+   "internal_notes": "Dec 10: mainnet launch read on the Sui blog via WebFetch (stored copy). Protocol version not named there (press says 145; not used). Dropped Crypto Briefing (first-party only).",
+   "verified": "2026-12-10",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -7985,8 +8038,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": "",
-   "change_note": "Sui ML-DSA-65 accounts now enabled on testnet (protocol 143); mainnet still targeted Q1 2027."
+   "lead": "auth",
+   "change_note": "Sui turned on optional ML-DSA-65 post-quantum account signatures on mainnet on Dec 9, 2026, ahead of its Q1 2027 target; Slush wallet support goes public in January."
   },
   {
    "slug": "surfshark",

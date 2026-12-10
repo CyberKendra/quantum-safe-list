@@ -1,8 +1,8 @@
 {
- "hash": "e2cb72bdf8ed45aa8b93a25bb77a3bf983d7ec487abd3c2ce72a626f42b0aa2f",
- "built_at": "2026-12-10T06:10:11Z",
- "dataset_version": "2026-12-10.0610",
- "data_changed_at": "2026-12-10T06:10:11Z",
+ "hash": "6da4ab25e69083f51728cc6a6c7daa4f4ef13e64ad7dbdd5d9bc213a61347a6e",
+ "built_at": "2026-12-10T07:31:27Z",
+ "dataset_version": "2026-12-10.0731",
+ "data_changed_at": "2026-12-10T07:31:27Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -655,6 +655,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "oasis": {
+   "name": "Oasis",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-10"
+  },
   "okta": {
    "name": "Okta",
    "transport": "announced",
@@ -847,9 +854,9 @@
   "sui": {
    "name": "Sui",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-07"
+   "verified": "2026-12-10"
   },
   "surfshark": {
    "name": "Surfshark",

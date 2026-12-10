@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-10T07:31:27Z",
+  "type": "status",
+  "slug": "sui",
+  "name": "Sui",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-10T07:31:27Z",
+  "type": "added",
+  "slug": "oasis",
+  "name": "Oasis"
+ },
+ {
   "date": "2026-12-10T06:10:11Z",
   "type": "status",
   "slug": "fireblocks",
