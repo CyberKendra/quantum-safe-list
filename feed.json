@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.0029",
- "generated_at": "2026-12-10T00:29:25Z",
+ "dataset_version": "2026-12-10.0514",
+ "generated_at": "2026-12-10T05:14:40Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -5174,6 +5174,59 @@
    "lead": ""
   },
   {
+   "slug": "masspay",
+   "name": "MassPay",
+   "vendor": "MassPay",
+   "category": "cloud-apps",
+   "website": "https://masspay.io/",
+   "summary": "Yes for connections: since Dec 8, 2026 the MassPay payouts platform uses hybrid ML-KEM key exchange for its client dashboard, public API, SFTP file transfers and internal traffic, automatically for clients with up-to-date software. Connections to banking and payout partners and signatures are not yet covered.",
+   "transport": {
+    "status": "on",
+    "algorithm": "X25519MLKEM768 (dashboard, API); mlkem768x25519-sha256 (SFTP)",
+    "since": "2026-12-08",
+    "scope": "Client dashboard, public API, SFTP and internal service traffic; not yet banking and payout partner connections",
+    "notes": "MassPay's press release (Dec 8, 2026): live now and used automatically by browsers, API libraries and SFTP clients that support these methods; existing API keys, webhooks and SFTP credentials keep working. Partner connections will follow as each partner adds support.",
+    "announced": "2026-12-08",
+    "target": ""
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "MassPay says it is tracking ML-DSA (FIPS 204) for signing tokens and files; no plan or date.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. Keep your browser, SFTP client and API libraries up to date so they use the post-quantum key exchange.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "MassPay Moves Client Connections to Post-Quantum Encryption",
+     "url": "https://www.prnewswire.com/news-releases/masspay-moves-client-connections-to-post-quantum-encryption-302960828.html",
+     "publisher": "MassPay (PR Newswire)",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Company press release read via WebFetch (stored copy, Dec 9). Not tested by handshake.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added MassPay: hybrid ML-KEM key exchange live for its dashboard, API and SFTP; partner connections and signatures not yet covered."
+  },
+  {
    "slug": "microsoft-365",
    "name": "Microsoft 365",
    "vendor": "Microsoft",
@@ -8103,6 +8156,59 @@
    "lead": ""
   },
   {
+   "slug": "tangled",
+   "name": "Tangled",
+   "vendor": "Tangled",
+   "category": "developer",
+   "website": "https://tangled.org/",
+   "summary": "Opt-in: since Dec 7, 2026 the Tangled git hosting service accepts hybrid post-quantum SSH keys (ML-DSA-44 + Ed25519, or ML-DSA-87 + P-384) for pushing, pulling and signing commits. You have to make a new key and add it to your account; Ed25519 and RSA keys still work.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ssh-mldsa44-ed25519 (recommended), ssh-mldsa87-p384",
+    "since": "2026-12-07",
+    "scope": "SSH keys for git push and pull and for commit signing",
+    "notes": "Tangled's blog (Dec 7, 2026): post-quantum SSH keys are supported; classical Ed25519 and RSA keys are not being deprecated yet. Self-hosted knots and spindles must run 1.20.2. The post doesn't say whether SSH key exchange is post-quantum.",
+    "announced": "2026-12-07",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Generate an ssh-mldsa44-ed25519 key with an SSH client that supports it, following Tangled's docs, and add it to your Tangled account. If you self-host knots or spindles, upgrade them to 1.20.2.",
+   "min_version": "Knots and spindles 1.20.2 (self-hosted)",
+   "sources": [
+    {
+     "title": "Post-quantum SSH keys are now supported",
+     "url": "https://tangled.org/blog/pq-ssh-keys/",
+     "publisher": "The Tangled Blog",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read via WebFetch (stored copy, Dec 9). Key exchange not covered by the post; transport left unknown.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Tangled: hybrid ML-DSA SSH keys (ssh-mldsa44-ed25519, ssh-mldsa87-p384) for push, pull and commit signing; opt-in, classical keys still work."
+  },
+  {
    "slug": "telegram",
    "name": "Telegram",
    "vendor": "Telegram Messenger Inc.",
@@ -8196,7 +8302,7 @@
     "algorithm": "ML-DSA (pqc-v1 and balanced-v2 signature suites)",
     "since": "",
     "scope": "Teleport-managed certificate authorities, standard and FIPS modes",
-    "notes": "Post-quantum web certificates for Teleport Cloud expected in 2027 with CA partners, no date.",
+    "notes": "Teleport's roadmap (updated Dec 9, 2026) lists 'PQC: Add a post quantum signature algorithm suite' as In Dev, Nov 2026 to Jan 2027, release TBD. Its Dec 3 post names the pqc-v1 (ML-DSA) and balanced-v2 suites for Q1 2027, with settings to enforce post-quantum algorithms. Post-quantum web certificates for Teleport Cloud expected in 2027 with CA partners, no date.",
     "announced": "2026-12-03",
     "target": "Q1 2027"
    },
@@ -8219,14 +8325,21 @@
      "publisher": "Teleport",
      "date": "2026-12-03",
      "first_party": true
+    },
+    {
+     "title": "Teleport roadmap",
+     "url": "https://goteleport.com/roadmap/",
+     "publisher": "Teleport",
+     "date": "2026-12-09",
+     "first_party": true
     }
    ],
    "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-07",
+   "internal_notes": "Dec 10: watch said the Dec 9 roadmap names tsh, Teleport Connect, tbot, passkeys and session recordings; neither the roadmap page nor the Dec 3 post says so, so not added.",
+   "verified": "2026-12-10",
    "logo_url": "",
    "lead": "transport",
-   "change_note": "Added Teleport: hybrid ML-KEM by default for TLS and SSH; ML-DSA signature suites due Q1 2027."
+   "change_note": "Teleport's roadmap now shows its post-quantum signature suite in development for Nov 2026 to Jan 2027; hybrid ML-KEM key exchange stays on by default."
   },
   {
    "slug": "thales",

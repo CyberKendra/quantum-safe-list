@@ -1,8 +1,8 @@
 {
- "hash": "549ed701674761d0a75832a1cff79c322af554d5a9b03ff4783f6a9301b01132",
- "built_at": "2026-12-10T00:29:25Z",
- "dataset_version": "2026-12-10.0029",
- "data_changed_at": "2026-12-10T00:29:25Z",
+ "hash": "33725ba2b4ed415d23e3f84c8fb4e6951d210bb5184f58af5d0e78f7affbc1d5",
+ "built_at": "2026-12-10T05:14:40Z",
+ "dataset_version": "2026-12-10.0514",
+ "data_changed_at": "2026-12-10T05:14:40Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -557,6 +557,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "masspay": {
+   "name": "MassPay",
+   "transport": "on",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-10"
+  },
   "microsoft-365": {
    "name": "Microsoft 365",
    "transport": "announced",
@@ -858,6 +865,13 @@
    "certs": "none",
    "verified": "2026-12-04"
   },
+  "tangled": {
+   "name": "Tangled",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-10"
+  },
   "telegram": {
    "name": "Telegram",
    "transport": "none",
@@ -870,7 +884,7 @@
    "transport": "on",
    "auth": "announced",
    "certs": "none",
-   "verified": "2026-12-07"
+   "verified": "2026-12-10"
   },
   "thales": {
    "name": "Thales Luna HSMs",

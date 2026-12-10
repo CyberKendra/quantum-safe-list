@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-10T05:14:40Z",
+  "type": "added",
+  "slug": "tangled",
+  "name": "Tangled"
+ },
+ {
+  "date": "2026-12-10T05:14:40Z",
+  "type": "added",
+  "slug": "masspay",
+  "name": "MassPay"
+ },
+ {
   "date": "2026-12-09T12:11:13Z",
   "type": "added",
   "slug": "conflux",
