@@ -1,8 +1,8 @@
 {
- "hash": "6da4ab25e69083f51728cc6a6c7daa4f4ef13e64ad7dbdd5d9bc213a61347a6e",
- "built_at": "2026-12-10T07:31:27Z",
- "dataset_version": "2026-12-10.0731",
- "data_changed_at": "2026-12-10T07:31:27Z",
+ "hash": "4c04a6302c8e29b960e0edc9d3118dc6127db990145f4c8d268d5aece2732ba6",
+ "built_at": "2026-12-10T13:32:02Z",
+ "dataset_version": "2026-12-10.1332",
+ "data_changed_at": "2026-12-10T13:32:02Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -357,6 +357,13 @@
   "fireblocks": {
    "name": "Fireblocks",
    "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-10"
+  },
+  "fordefi": {
+   "name": "Fordefi",
+   "transport": "partial",
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-10"
@@ -731,6 +738,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "paxos": {
+   "name": "Paxos",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-10"
   },
   "pera-wallet": {
    "name": "Pera Wallet (Algorand)",

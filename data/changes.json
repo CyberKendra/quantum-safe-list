@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-10T13:32:02Z",
+  "type": "added",
+  "slug": "paxos",
+  "name": "Paxos"
+ },
+ {
+  "date": "2026-12-10T13:32:02Z",
+  "type": "added",
+  "slug": "fordefi",
+  "name": "Fordefi"
+ },
+ {
   "date": "2026-12-10T07:31:27Z",
   "type": "status",
   "slug": "sui",

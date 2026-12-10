@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.0731",
- "generated_at": "2026-12-10T07:31:27Z",
+ "dataset_version": "2026-12-10.1332",
+ "generated_at": "2026-12-10T13:32:02Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3296,6 +3296,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Fireblocks published dated plans: API keys and high-risk parts go post-quantum in Q1 2027, all internal systems and client software by end of 2027; wallet signing follows chain by chain."
+  },
+  {
+   "slug": "fordefi",
+   "name": "Fordefi",
+   "vendor": "Fordefi (Paxos)",
+   "category": "crypto",
+   "website": "https://fordefi.com/",
+   "summary": "Partly: HTTPS connections to Fordefi, the Paxos-owned MPC wallet, already support quantum-safe key exchange. Encrypted backups are moving from RSA to a hybrid that adds ML-KEM, and post-quantum wallet signing will come chain by chain. The target is the first half of 2027, moved up from 2029.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Quantum-safe key exchange (algorithm not named); hybrid RSA + ML-KEM for backups (planned)",
+    "since": "",
+    "scope": "HTTPS connections today; encrypted key backups planned",
+    "notes": "Paxos and Fordefi blog (Dec 9, 2026, co-written by Fordefi's CTO): HTTPS connections already support quantum-safe key exchange. Fordefi is moving encrypted backups from RSA to hybrid encryption that adds ML-KEM and is working with backup providers on the new format; no date.",
+    "announced": "2026-12-09",
+    "target": "First half of 2027 (was 2029)"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Threshold ML-DSA or SLH-DSA (Fordefi's Aker two-party protocol) under evaluation",
+    "since": "",
+    "scope": "MPC wallet signing, decided per chain",
+    "notes": "Where no trusted threshold protocol exists, Fordefi is weighing a post-quantum key secret-shared at rest and reassembled in a secure enclave, or a post-quantum signature alongside the classical MPC signature on chains with two-signature accounts. It will say whether each account can be upgraded or funds must move, with advance notice.",
+    "announced": "2026-12-09",
+    "target": "Chain by chain; overall first half of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now. Fordefi will tell you whether your account can be upgraded or funds must move to a new address, with advance notice.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Accelerating the Move to Post-Quantum Cryptography",
+     "url": "https://www.paxos.com/blog/accelerating-the-move-to-post-quantum-cryptography",
+     "publisher": "Paxos",
+     "date": "2026-12-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Same joint Paxos/Fordefi post as Paxos entry. No separate Fordefi page found.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Fordefi: HTTPS already supports quantum-safe key exchange; backups move to hybrid ML-KEM and MPC signing goes post-quantum chain by chain, targeting the first half of 2027."
   },
   {
    "slug": "fortinet",
@@ -6868,6 +6921,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "paxos",
+   "name": "Paxos",
+   "vendor": "Paxos",
+   "category": "crypto",
+   "website": "https://www.paxos.com/",
+   "summary": "Partly: HTTPS connections to Paxos already support quantum-safe key exchange, and clients can already sign API requests with ML-DSA. Paxos moved its target for the rest of its systems from 2029 to the first half of 2027. Most clients don't need to change anything; Paxos will contact those using client-side signing.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Quantum-safe (hybrid) key exchange; algorithm not named",
+    "since": "",
+    "scope": "HTTPS connections today; remaining browser and API connections and stored encrypted data planned",
+    "notes": "Paxos and Fordefi blog (Dec 9, 2026): HTTPS connections already support quantum-safe key exchange; browser and API connections are moving to hybrid post-quantum key exchange and other public-key-encrypted data at rest to post-quantum algorithms.",
+    "announced": "2026-12-09",
+    "target": "First half of 2027 (was 2029)"
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA (API request signing)",
+    "since": "",
+    "scope": "Client signing of Paxos API requests today; login and transaction-approval signatures planned",
+    "notes": "Clients can already sign Paxos API requests with ML-DSA. Paxos signs with HSMs that already support ML-DSA. Login and approval signatures move to post-quantum with vendors including hardware security key makers. On-chain addresses follow each network's upgrade; clients will then need new deposit addresses.",
+    "announced": "2026-12-09",
+    "target": "First half of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Most clients need no change now. If you use API Request Signing, Authorization Keys or certificate-based FIX connectivity, Paxos will contact you to migrate. When a blockchain upgrades, expect new deposit addresses and update any reconciliation that relies on fixed addresses.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Accelerating the Move to Post-Quantum Cryptography",
+     "url": "https://www.paxos.com/blog/accelerating-the-move-to-post-quantum-cryptography",
+     "publisher": "Paxos",
+     "date": "2026-12-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read the Dec 9 post via WebFetch (stored copy). Key exchange algorithm and ML-DSA parameter set not named. Transport marked partial because the post lists remaining browser/API connections as still moving.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Paxos: HTTPS already supports quantum-safe key exchange and clients can sign API requests with ML-DSA; full migration moved up from 2029 to the first half of 2027."
   },
   {
    "slug": "pera-wallet",
