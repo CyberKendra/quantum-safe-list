@@ -1,8 +1,8 @@
 {
- "hash": "4c04a6302c8e29b960e0edc9d3118dc6127db990145f4c8d268d5aece2732ba6",
- "built_at": "2026-12-10T13:32:02Z",
- "dataset_version": "2026-12-10.1332",
- "data_changed_at": "2026-12-10T13:32:02Z",
+ "hash": "c053870fa1a033cc10484b420cf13ca40c156c79b4c77f4dae6f742d1ebcc279",
+ "built_at": "2026-12-10T16:10:02Z",
+ "dataset_version": "2026-12-10.1610",
+ "data_changed_at": "2026-12-10T16:10:02Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -358,6 +358,13 @@
    "name": "Fireblocks",
    "transport": "announced",
    "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-10"
+  },
+  "fly-io": {
+   "name": "Fly.io",
+   "transport": "on",
+   "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-10"
   },

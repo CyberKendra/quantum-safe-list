@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T16:10:02Z",
+  "type": "added",
+  "slug": "fly-io",
+  "name": "Fly.io"
+ },
+ {
   "date": "2026-12-10T13:32:02Z",
   "type": "added",
   "slug": "paxos",

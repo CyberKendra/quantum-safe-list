@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.1332",
- "generated_at": "2026-12-10T13:32:02Z",
+ "dataset_version": "2026-12-10.1610",
+ "generated_at": "2026-12-10T16:10:02Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3296,6 +3296,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Fireblocks published dated plans: API keys and high-risk parts go post-quantum in Q1 2027, all internal systems and client software by end of 2027; wallet signing follows chain by chain."
+  },
+  {
+   "slug": "fly-io",
+   "name": "Fly.io",
+   "vendor": "Fly.io",
+   "category": "web-infrastructure",
+   "website": "https://fly.io/",
+   "summary": "Yes for most connections: since Dec 7, 2026, Fly.io uses hybrid ML-KEM key exchange for TLS at its edge, traffic between regions, flyctl, fly ssh and API clients, with nothing to turn on. Its private WireGuard mesh between hosts isn't post-quantum yet, and hand-exported WireGuard configs must be recreated.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid classical + ML-KEM key exchange",
+    "since": "2026-12-07",
+    "scope": "Edge TLS, proxy traffic between regions, flyctl, API clients, fly ssh, WireGuard-over-WebSockets, Managed Postgres client connections; not the private WireGuard mesh between hosts",
+    "notes": "Fly.io's blog (Dec 2026): Go-based components got hybrid key exchange through Go's defaults; the Rust proxy gained a second crypto backend with ML-KEM. The WireGuard mesh has no post-quantum handshake; Fly plans an optional pre-shared key, no date. Tunnels managed by flyctl get the pre-shared key automatically.",
+    "announced": "2026-12-07",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Fly.io's post doesn't give a plan for post-quantum certificates or signatures. Its macaroon auth tokens don't use public-key cryptography.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Nothing to switch on; keep flyctl and your clients up to date. If you exported WireGuard configs by hand into your own WireGuard client, recreate them to get the new pre-shared key.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Blue Collar Security in the Quantum Age",
+     "url": "https://fly.io/blog/post-quantum-blue-collar-security/",
+     "publisher": "Fly.io",
+     "date": "2026-12",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read via WebFetch Dec 10. Post has no date line; Dec 7 is the go-live date it gives. Algorithm suite not named. Not handshake-tested.",
+   "verified": "2026-12-10",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Fly.io: hybrid ML-KEM key exchange live since Dec 7 for edge TLS, inter-region traffic, flyctl and API clients; private WireGuard mesh not yet covered."
   },
   {
    "slug": "fordefi",
