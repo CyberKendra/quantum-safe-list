@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
+- **[83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 10, 2026
 - **[Google Researchers Say 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://www.cyberkendra.com/2026/12/google-quantum-bitcoin-key-21-seconds.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
 - **[Is Cloudflare Hacked? What We Know About the Breach Claims](https://www.cyberkendra.com/2026/12/cloudflare-hack-rumors-fact-check.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
 - **[How to Check If Chrome’s P-256 Cutoff Will Break Your Site](https://www.cyberkendra.com/2026/12/check-chrome-p256-certificate-chain.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
-- **[iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE](https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 

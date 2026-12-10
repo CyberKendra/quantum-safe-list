@@ -1,6 +1,24 @@
 {
- "fetched_at": "2026-12-09T18:15:46Z",
+ "fetched_at": "2026-12-10T16:10:18Z",
  "posts": [
+  {
+   "title": "83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline",
+   "url": "https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html",
+   "date": "2026-12-10",
+   "categories": [
+    "Crypto Currency",
+    "Quantum Computing",
+    "Bitcoin",
+    "Blockchain Association",
+    "Coinbase",
+    "Cryptocurrency",
+    "Fireblocks",
+    "PayPal",
+    "Post-Quantum Cryptography",
+    "Ripple"
+   ],
+   "pq": true
+  },
   {
    "title": "Google Researchers Say 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
    "url": "https://www.cyberkendra.com/2026/12/google-quantum-bitcoin-key-21-seconds.html",
@@ -103,18 +121,6 @@
     "Telegram",
     "Vulnerability",
     "telegram"
-   ],
-   "pq": false
-  },
-  {
-   "title": "TeamViewer Patches CVSS 10.0 RCE Chain CVE-2026-125690, Blocks New Connections to Unpatched Clients",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-125690-teamviewer-rce.html",
-   "date": "2026-12-07",
-   "categories": [
-    "Security",
-    "Uncategorized",
-    "Vulnerability",
-    "Team Viewer"
    ],
    "pq": false
   }
