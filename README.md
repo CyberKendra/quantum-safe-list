@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-155-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2011%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-157-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2011%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
-Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **155 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
+Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **157 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 41 of 155 protect you by default today, 55 offer it partly or as an opt-in, 43 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 11, 2026.
+> **At a glance:** 41 of 157 protect you by default today, 57 offer it partly or as an opt-in, 43 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 11, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -48,6 +48,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **age (file encryption)** | 🟢 Protected | Connections | Developer tools | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/age?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://newreleases.io/project/github/FiloSottile/age/release/v1.4.0) |
 | **Akamai** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/akamai?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.akamai.com/blog/security/2026/dec/post-quantum-cryptography-move-calmly-with-urgency) |
 | **Amazon Web Services (AWS)** | 🟡 Partly | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/aws?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/) |
+| **Android** | 🟡 Partly | Signatures | Operating systems | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/android?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.google/security/post-quantum-security-on-android/) |
 | **Anthropic (Claude and API)** | 🔵 Planned | Connections | Cloud & productivity apps | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/anthropic?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://openai.com/index/joint-statement-recent-advances-cryptography/) |
 | **Apple iCloud** | ⚪ Unknown | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/icloud?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-au/guide/security/quantum-secure-cryptography-apple-devices-secc7c82e533/web) |
 | **Apple Safari** | 🟢 Protected | Connections | Web browsers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/safari?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-gb/122756) |
@@ -109,6 +110,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
+| **ElevenLabs** | 🟡 Partly | Connections | Cloud & productivity apps | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/elevenlabs?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://elevenlabs.io/blog/post-quantum) |
 | **Entrust** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/entrust?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.entrust.com/de/company/newsroom/entrust-introduces-first-commercially-available-post-quantum-ready-pki-platform) |
 | **Ethereum** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ethereum?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.ethereum.org/2026/12/08/pqai-2) |
 | **ExpressVPN** | 🟡 Partly | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/expressvpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.expressvpn.com/product-features/quantum-resistant-encryption) |
@@ -352,6 +354,8 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 11, 2026: Added ElevenLabs
+- Dec 11, 2026: Added Android
 - Dec 11, 2026: Upbit: Signatures ⚪ Unknown → 🔵 Planned
 - Dec 11, 2026: Added PlanetScale
 - Dec 11, 2026: Added Crossmint
@@ -360,8 +364,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 11, 2026: Added Perpetuals.com Kronos X
 - Dec 10, 2026: Added SignThis
 - Dec 10, 2026: Added Fly.io
-- Dec 10, 2026: Added Paxos
-- Dec 10, 2026: Added Fordefi
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -384,7 +386,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-11.1511). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-11.1613). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

@@ -1,8 +1,8 @@
 {
- "hash": "46ce623dcc88c92b271c58a263a4b4fd3705b9c08b5c9bc9c14217178e8e01d0",
- "built_at": "2026-12-11T15:11:05Z",
- "dataset_version": "2026-12-11.1511",
- "data_changed_at": "2026-12-11T15:11:05Z",
+ "hash": "6a83a1fd1c418a177e95fef03abadd1fedf495262aa2ebe7352e571531902e9b",
+ "built_at": "2026-12-11T16:13:47Z",
+ "dataset_version": "2026-12-11.1613",
+ "data_changed_at": "2026-12-11T16:13:47Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -38,6 +38,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "android": {
+   "name": "Android",
+   "transport": "announced",
+   "auth": "partial",
+   "certs": "announced",
+   "verified": "2026-12-11"
   },
   "anthropic": {
    "name": "Anthropic (Claude and API)",
@@ -325,6 +332,13 @@
    "auth": "unknown",
    "certs": "none",
    "verified": "2026-12-04"
+  },
+  "elevenlabs": {
+   "name": "ElevenLabs",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-11"
   },
   "entrust": {
    "name": "Entrust",

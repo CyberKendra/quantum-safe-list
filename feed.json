@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.1511",
- "generated_at": "2026-12-11T15:11:05Z",
+ "dataset_version": "2026-12-11.1613",
+ "generated_at": "2026-12-11T16:13:47Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -337,6 +337,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "android",
+   "name": "Android",
+   "vendor": "Google",
+   "category": "operating-systems",
+   "website": "https://www.android.com/",
+   "summary": "Partly: Android 17 uses ML-DSA post-quantum signatures in Verified Boot and Keystore, and Google Play signs new apps with a hybrid post-quantum scheme by default. Pixel 11's Tensor G6 and Titan M3 chips add post-quantum secure boot from ROM. Post-quantum TLS and ML-KEM in Keystore are still to come, with no dates.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "X25519MLKEM768 (recommended for app backends)",
+    "since": "",
+    "scope": "Platform TLS and Keystore key agreement",
+    "notes": "Google's Dec 10, 2026 post: Android is adding post-quantum TLS upgrades and ML-KEM in Keystore, plus Merkle Tree Certificates and post-quantum attestation chains. No dates. Google's overall migration timeline is 2029.",
+    "announced": "2026-12-10",
+    "target": "No date; Google's migration timeline 2029"
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA (Verified Boot, Keystore); hybrid ML-DSA app signing in Google Play",
+    "since": "2026-03",
+    "scope": "Android 17 devices: Verified Boot, hardware-backed Keystore keys, Google Play App Signing. Pixel 11 (Tensor G6, Titan M3): post-quantum secure boot from ROM.",
+    "notes": "Android 17 (March 2026) added ML-DSA to Verified Boot, hardware-backed ML-DSA keys in Keystore, and hybrid signing in Google Play App Signing. Hybrid signing is on by default for new apps; existing apps switch through key rotation in Play Console without breaking installs; apps outside Play can use apksigner in SDK Build-Tools. Google apps are moving to hybrid ML-DSA signatures. Hardware secure boot depends on the chipset; Google says it is working with other device makers. Older Android versions and devices don't get these.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates; moving off ECDSA P-256 CA keys",
+    "since": "",
+    "scope": "",
+    "notes": "Android is adding Merkle Tree Certificates and is working to follow Chrome's plan to stop trusting ECDSA P-256 CA keys on March 15, 2027.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Users: keep your phone on the latest Android version. Developers: adopt hybrid APK signing through Google Play App Signing (or apksigner outside Play), use ML-DSA Keystore keys on supported hardware, put X25519MLKEM768 first if your app sets key exchange, and don't pin root or intermediate certificates.",
+   "min_version": "Android 17",
+   "sources": [
+    {
+     "title": "Post-quantum security on Android: From hardware to applications",
+     "url": "https://blog.google/security/post-quantum-security-on-android/",
+     "publisher": "Google",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Google's own post via WebFetch (Dec 10 copy). Android 17 shipped March 2026 per the post. No dates for PQ TLS / ML-KEM Keystore.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Android: Android 17 has ML-DSA in Verified Boot and Keystore and hybrid post-quantum app signing in Google Play (default for new apps); Pixel 11 adds post-quantum secure boot. Post-quantum TLS and ML-KEM Keystore have no dates."
   },
   {
    "slug": "anthropic",
@@ -2923,6 +2976,59 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "elevenlabs",
+   "name": "ElevenLabs",
+   "vendor": "ElevenLabs",
+   "category": "cloud-apps",
+   "website": "https://elevenlabs.io/",
+   "summary": "Mostly: ElevenLabs says hybrid post-quantum key exchange now protects its API, web app, WebSocket agent calls and SIP-over-TLS phone audio, with nothing to switch on. WebRTC voice sessions are still classical, and post-quantum signatures wait on its providers.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (TLS 1.3)",
+    "since": "2026-12",
+    "scope": "Live: ElevenAPI, ElevenCreative web app, WebSocket sessions, ElevenAgents SIP-over-TLS call audio, internal network, core subprocessors in Zero Retention Mode. Still classical: WebRTC voice sessions.",
+    "notes": "ElevenLabs' Dec 11, 2026 post (no start date given). Engineer access to servers is due to move to post-quantum key exchange by Feb 1, 2027; TLS 1.2 to be retired where possible with notice. Older clients still connect classically.",
+    "announced": "",
+    "target": "WebRTC voice: planned; engineer server access: Feb 1, 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Signatures",
+    "notes": "ElevenLabs plans post-quantum signatures as its cloud, hardware and identity providers support them; no date.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing for most customers: current browsers and runtimes use it automatically. For phone integrations, use SIP over TLS with media encryption set to Required. To check, connect with OpenSSL 3.5+ using -groups X25519MLKEM768 and look for that group in the output.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Accelerating protection against post-quantum attacks",
+     "url": "https://elevenlabs.io/blog/post-quantum",
+     "publisher": "ElevenLabs",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read ElevenLabs' own post via WebFetch (Dec 11). Not independently tested.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added ElevenLabs: hybrid X25519MLKEM768 now protects its API, web app, WebSocket agent calls and SIP-over-TLS call audio; WebRTC voice is still classical, and engineer server access moves by Feb 1, 2027."
   },
   {
    "slug": "entrust",

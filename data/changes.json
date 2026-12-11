@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11T16:13:47Z",
+  "type": "added",
+  "slug": "elevenlabs",
+  "name": "ElevenLabs"
+ },
+ {
+  "date": "2026-12-11T16:13:47Z",
+  "type": "added",
+  "slug": "android",
+  "name": "Android"
+ },
+ {
   "date": "2026-12-11T15:11:05Z",
   "type": "status",
   "slug": "upbit",
