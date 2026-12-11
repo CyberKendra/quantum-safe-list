@@ -1,8 +1,8 @@
 {
- "hash": "a6b0e4ba1690f7f878b57d8a11531361389f423dcd46c8fe5cc0e83873ea198e",
- "built_at": "2026-12-11T01:52:37Z",
- "dataset_version": "2026-12-11.0152",
- "data_changed_at": "2026-12-11T01:52:37Z",
+ "hash": "dc0bbafa42a8592e2ea1ad8032ba6e2151db6973de2978640e03729bb7a58a97",
+ "built_at": "2026-12-11T02:23:32Z",
+ "dataset_version": "2026-12-11.0223",
+ "data_changed_at": "2026-12-11T02:23:32Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -136,6 +136,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "block": {
+   "name": "Block (Cash App, Square, Bitkey)",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-11"
   },
   "bnb-chain": {
    "name": "BNB Chain",

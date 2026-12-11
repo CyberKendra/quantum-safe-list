@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-11T02:23:32Z",
+  "type": "added",
+  "slug": "block",
+  "name": "Block (Cash App, Square, Bitkey)"
+ },
+ {
   "date": "2026-12-11T01:52:37Z",
   "type": "added",
   "slug": "securew2",

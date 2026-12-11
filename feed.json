@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.0152",
- "generated_at": "2026-12-11T01:52:37Z",
+ "dataset_version": "2026-12-11.0223",
+ "generated_at": "2026-12-11T02:23:32Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1220,6 +1220,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "block",
+   "name": "Block (Cash App, Square, Bitkey)",
+   "vendor": "Block, Inc.",
+   "category": "cloud-apps",
+   "website": "https://block.xyz/",
+   "summary": "Not yet, beyond one narrow piece: Block says it is speeding up post-quantum upgrades across Cash App, Square, Bitkey and Proto, starting with traffic that crosses the internet (its mobile apps, CDN and outbound connections). Only a Square hardware-provisioning path uses hybrid post-quantum key exchange so far, and no dates are given.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid post-quantum key exchange (algorithm not named)",
+    "since": "",
+    "scope": "Priority: mobile apps, CDN and outbound traffic; then everything else. Already in use: a Square hardware-provisioning path.",
+    "notes": "Block's Dec 11, 2026 post. It says some bounded implementations are in use, including a Square hardware-provisioning path with hybrid post-quantum key exchange, while other work is in staging, review or evaluation. It prioritizes harvest-now, decrypt-later protection and plans classical and post-quantum side by side. No timeline.",
+    "announced": "2026-12-11",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Bitcoin products (Bitkey, Proto) and bitcoin signatures",
+    "notes": "Block says it is evaluating, with the Bitcoin Security Consortium and open source developers, a published design for a Bitcoin cryptography upgrade with post-quantum signatures, including what it means for wallets, hardware, Lightning, fees and recovery. Nothing is decided; any change needs Bitcoin network adoption.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Block hasn't asked customers to change anything.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Preparing for post-quantum: Block's approach to long-term security",
+     "url": "https://block.xyz/inside/preparing-for-post-quantum-block-s-approach-to-long-term-security",
+     "publisher": "Block",
+     "date": "2026-12-11",
+     "first_party": true
+    },
+    {
+     "title": "Jack Dorsey on X",
+     "url": "https://x.com/jack/status/2131178449381511348",
+     "publisher": "Jack Dorsey (Block CEO), X",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Block's own post in the browser via Dorsey's X post (Dec 11). PANews report not cited. No dates or algorithm names given.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Block: it says it is accelerating post-quantum upgrades across Cash App, Square, Bitkey and Proto, starting with mobile apps, CDN and outbound traffic. Only a Square hardware-provisioning path uses hybrid post-quantum key exchange so far; no dates."
   },
   {
    "slug": "bnb-chain",
