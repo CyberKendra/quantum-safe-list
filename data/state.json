@@ -1,8 +1,8 @@
 {
- "hash": "6c38adcd2ba62efba7e0eaa7c7bb2f2b8941147311fd001c9b4bd8d3ce1aab12",
- "built_at": "2026-12-11T00:04:06Z",
- "dataset_version": "2026-12-11.0004",
- "data_changed_at": "2026-12-11T00:04:06Z",
+ "hash": "a6b0e4ba1690f7f878b57d8a11531361389f423dcd46c8fe5cc0e83873ea198e",
+ "built_at": "2026-12-11T01:52:37Z",
+ "dataset_version": "2026-12-11.0152",
+ "data_changed_at": "2026-12-11T01:52:37Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -760,6 +760,13 @@
    "certs": "unknown",
    "verified": "2026-12-06"
   },
+  "perpetuals-kronos-x": {
+   "name": "Perpetuals.com Kronos X",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-11"
+  },
   "photon": {
    "name": "Photon",
    "transport": "on",
@@ -829,6 +836,13 @@
    "auth": "unknown",
    "certs": "partial",
    "verified": "2026-12-04"
+  },
+  "securew2": {
+   "name": "SecureW2",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "optin",
+   "verified": "2026-12-11"
   },
   "signal": {
    "name": "Signal",

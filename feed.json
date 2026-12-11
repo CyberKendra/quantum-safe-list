@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.0004",
- "generated_at": "2026-12-11T00:04:06Z",
+ "dataset_version": "2026-12-11.0152",
+ "generated_at": "2026-12-11T01:52:37Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7089,6 +7089,59 @@
    "change_note": "Added Pera Wallet: optional Algorand Quantum Accounts with FALCON signatures (Dec 2026)."
   },
   {
+   "slug": "perpetuals-kronos-x",
+   "name": "Perpetuals.com Kronos X",
+   "vendor": "Perpetuals.com",
+   "category": "crypto",
+   "website": "https://www.perpetuals.com/",
+   "summary": "Partly, by its own account: Perpetuals.com says its Kronos X exchange platform now offers hybrid post-quantum key exchange, with classical fallback for clients that lack it. Its signatures are still classical (P-384, RSA-3072); post-quantum ML-DSA signatures come later through a key rotation, with no date given.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "SecP384r1MLKEM1024, then X25519MLKEM768 (TLS 1.3 only)",
+    "since": "2026-12-10",
+    "scope": "Connections to Kronos X that negotiate the hybrid exchange",
+    "notes": "Perpetuals.com's Dec 10, 2026 release. Clients without ML-KEM fall back to classical P-384, X25519 or P-256, so protection depends on the client. The venue is run by PM MTF Ltd; Perpetuals.com supplies the technology.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (planned); today ECDSA P-384 (ES384) and RSA-3072",
+    "since": "",
+    "scope": "",
+    "notes": "Signature formats are 'prepared for ML-DSA, activated by key rotation'; the company gives no date and lists the timing as uncertain. The current upgrade to P-384 and RSA-3072 is classical, not post-quantum.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Use a client or library that supports ML-KEM hybrid key exchange over TLS 1.3 to get the post-quantum protection; others connect classically.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Perpetuals.com Makes Kronos X Exchange Platform Quantum-Ready and Opens It to Agentic AI",
+     "url": "https://6ix.com/news/perpetualscom-makes-kronos-x-exchange-platform-quantum-ready-and-opens-it-to-agentic-ai",
+     "publisher": "Perpetuals.com (ACCESS Newswire)",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Only the company's own release (ACCESS Newswire copy on 6ix); not yet on perpetuals.com news page. No outside test. Company itself says 'quantum-ready' doesn't mean immune.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Perpetuals.com Kronos X: says it now offers hybrid ML-KEM post-quantum key exchange with classical fallback; post-quantum ML-DSA signatures will come with a later key rotation, no date."
+  },
+  {
    "slug": "photon",
    "name": "Photon",
    "vendor": "Photon",
@@ -7768,6 +7821,66 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "securew2",
+   "name": "SecureW2",
+   "vendor": "SecureW2",
+   "category": "network-security",
+   "website": "https://securew2.com/",
+   "summary": "Partly, by its own account: SecureW2 says its Cloud RADIUS service now protects the link between network equipment and the service (RadSec) with hybrid post-quantum key exchange, while post-quantum protection for device logins (EAP-TLS) is still in testing.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Hybrid X25519 + ML-KEM-768 key exchange, with ML-DSA signatures (TLS 1.3)",
+    "since": "2026-12",
+    "scope": "Live: RadSec traffic from network equipment to Cloud RADIUS. In testing (lab): EAP-TLS device logins.",
+    "notes": "SecureW2's Dec 10, 2026 release. It says RSA and ECC devices still get the key-exchange protection without new certificates, but full protection needs equipment and devices that support TLS 1.3 and post-quantum algorithms. The release is not fully consistent on how much is in production versus the lab.",
+    "announced": "2026-12-10",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "EAP-TLS device authentication",
+    "notes": "Post-quantum protection for device logins is available only in a SecureW2 lab environment for now; no general-availability date given.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "optin",
+    "algorithm": "Post-quantum certificates from SecureW2's PKI (no hybrid or dual-signature mode)",
+    "since": "",
+    "scope": "Managed PKI",
+    "notes": "SecureW2's post-quantum page (modified Dec 4, 2026) says most devices and servers other than Cloud RADIUS don't yet validate post-quantum signatures.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on for the RadSec protection, but it only helps where your network equipment supports TLS 1.3 RadSec. Ask SecureW2 about lab access for post-quantum EAP-TLS.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "SecureW2 Launches the First Commercial Post-Quantum-Ready Cloud RADIUS",
+     "url": "https://finance.yahoo.com/technology/ai/articles/securew2-launches-first-commercial-post-130000299.html",
+     "publisher": "SecureW2 (PR Newswire)",
+     "date": "2026-12-10",
+     "first_party": true
+    },
+    {
+     "title": "Post-Quantum Cryptography Solutions | PQC-Ready PKI & RADIUS",
+     "url": "https://securew2.com/post-quantum-cryptography",
+     "publisher": "SecureW2",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Company's own release (PR Newswire copy on Yahoo Finance) and product page only; no outside test. Product page gives no protocol details.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added SecureW2: says its Cloud RADIUS now uses hybrid ML-KEM post-quantum key exchange for RadSec traffic; post-quantum device logins (EAP-TLS) are still in lab testing."
   },
   {
    "slug": "signal",
