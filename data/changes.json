@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-11T15:11:05Z",
+  "type": "status",
+  "slug": "upbit",
+  "name": "Upbit",
+  "part": "auth",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-11T12:13:08Z",
   "type": "added",
   "slug": "planetscale",

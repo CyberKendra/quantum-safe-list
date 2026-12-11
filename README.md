@@ -6,7 +6,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 41 of 155 protect you by default today, 55 offer it partly or as an opt-in, 42 have announced plans, and 17 have no confirmed post-quantum protection yet. Data last changed Dec 11, 2026.
+> **At a glance:** 41 of 155 protect you by default today, 55 offer it partly or as an opt-in, 43 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 11, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -280,7 +280,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
-| **Upbit** | ⚪ Unknown | Signatures | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/upbit?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/) |
+| **Upbit** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/upbit?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cryptonews.net/news/security/33884836/) |
 
 ### V
 
@@ -352,6 +352,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 11, 2026: Upbit: Signatures ⚪ Unknown → 🔵 Planned
 - Dec 11, 2026: Added PlanetScale
 - Dec 11, 2026: Added Crossmint
 - Dec 11, 2026: Added Block (Cash App, Square, Bitkey)
@@ -361,7 +362,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 10, 2026: Added Fly.io
 - Dec 10, 2026: Added Paxos
 - Dec 10, 2026: Added Fordefi
-- Dec 10, 2026: Sui: Signatures 🔵 Planned → 🟡 Off by default
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -384,7 +384,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-11.1317). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-11.1511). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

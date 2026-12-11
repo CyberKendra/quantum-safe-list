@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.1317",
- "generated_at": "2026-12-11T13:17:54Z",
+ "dataset_version": "2026-12-11.1511",
+ "generated_at": "2026-12-11T15:11:05Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -9181,17 +9181,17 @@
     "algorithm": "",
     "since": "",
     "scope": "",
-    "notes": "crypto.news, citing a Dec 8, 2026 Yonhap report: Dunamu is evaluating several technical approaches to emerging cryptographic threats; no plan or timeline disclosed.",
+    "notes": "",
     "announced": "",
     "target": ""
    },
    "auth": {
-    "status": "unknown",
+    "status": "announced",
     "algorithm": "",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
+    "scope": "Custody of customer bitcoin (cold wallets)",
+    "notes": "Upbit's Dec 10, 2026 notice, as translated in a Blockchainreporter report: it completed an internal transfer of custodied BTC to new cold-wallet addresses it controls, calling it a pre-emptive security step for changes in the cryptographic environment. This hides public keys on chain; it is not post-quantum signing. Only bitcoin is named; amount and addresses not disclosed. Dec 8: Dunamu said (via Yonhap) it is evaluating several approaches, from reducing public-key exposure to automated weakness detection.",
+    "announced": "2026-12-10",
     "target": ""
    },
    "certs": {
@@ -9204,19 +9204,26 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing to do yet.",
+   "steps": "Nothing to do: Upbit says balances didn't change. Ignore anyone asking you to move coins to a 'quantum safe wallet', change a wallet address or share a verification code; Upbit says it never asks for that.",
    "min_version": "",
    "logo_url": "",
-   "verified": "2026-12-08",
-   "internal_notes": "Yonhap original blocked; only crypto.news read.",
-   "lead": "",
+   "verified": "2026-12-11",
+   "internal_notes": "Dec 11: Upbit's own notice page refused this browser (CloudFront 403), so relied on the Blockchainreporter report on cryptonews.net. Yonhap original blocked; Dec 8 item from crypto.news.",
+   "lead": "auth",
    "slug": "upbit",
    "name": "Upbit",
    "vendor": "Dunamu",
    "category": "crypto",
    "website": "https://upbit.com/",
-   "summary": "Unknown: Upbit's operator Dunamu is evaluating several approaches to quantum threats, from reducing public key exposure to automated weakness detection, according to a Dec 8, 2026 report. It hasn't announced a post-quantum rollout or dates.",
+   "summary": "Precautions only: on Dec 10, 2026, Upbit moved the bitcoin it holds for customers to new cold-wallet addresses as a pre-emptive step against changes in cryptography, which keeps public keys out of view; balances didn't change. Its operator Dunamu is still evaluating other approaches, and there are no post-quantum signatures or dates yet. Upbit warns that any request to move coins to a 'quantum safe wallet' is a scam.",
    "sources": [
+    {
+     "title": "Upbit Moved Its Bitcoin to New Cold Wallets, Then Warned About 'Quantum' Scams",
+     "url": "https://cryptonews.net/news/security/33884836/",
+     "publisher": "Blockchainreporter via cryptonews.net (translating Upbit's notice)",
+     "date": "2026-12-11",
+     "first_party": false
+    },
     {
      "title": "South Korean crypto exchanges race to adopt quantum-resistant security measures",
      "url": "https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/",
@@ -9225,8 +9232,8 @@
      "first_party": false
     }
    ],
-   "confidence": "low",
-   "change_note": "Upbit's operator Dunamu is evaluating approaches to quantum threats; no plan announced (reported Dec 8)."
+   "confidence": "medium",
+   "change_note": "Upbit moved customer bitcoin to new cold-wallet addresses on Dec 10 as a quantum precaution; balances unchanged, nothing for customers to do. It warns 'quantum safe wallet' move requests are scams. No post-quantum signatures yet."
   },
   {
    "slug": "vercel",

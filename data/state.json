@@ -1,8 +1,8 @@
 {
- "hash": "a6af9ef45de9811930b404a7db0ca5760bd6863a754d33363d9f62b05c691365",
- "built_at": "2026-12-11T13:17:54Z",
- "dataset_version": "2026-12-11.1317",
- "data_changed_at": "2026-12-11T13:17:54Z",
+ "hash": "46ce623dcc88c92b271c58a263a4b4fd3705b9c08b5c9bc9c14217178e8e01d0",
+ "built_at": "2026-12-11T15:11:05Z",
+ "dataset_version": "2026-12-11.1511",
+ "data_changed_at": "2026-12-11T15:11:05Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -994,9 +994,9 @@
   "upbit": {
    "name": "Upbit",
    "transport": "unknown",
-   "auth": "unknown",
+   "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-08"
+   "verified": "2026-12-11"
   },
   "vercel": {
    "name": "Vercel",
