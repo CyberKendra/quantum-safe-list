@@ -1,6 +1,16 @@
 {
- "fetched_at": "2026-12-11T12:13:20Z",
+ "fetched_at": "2026-12-11T15:11:23Z",
  "posts": [
+  {
+   "title": "Inspecting STL Files Safely: Privacy, Integrity and Print Checks Before You Upload or Slice",
+   "url": "https://www.cyberkendra.com/2026/12/inspecting-stl-files-safely-privacy-integrity-and-print-checks-before-you-upload-or-slice.html",
+   "date": "2026-12-11",
+   "categories": [
+    "Privacy",
+    "Tips"
+   ],
+   "pq": false
+  },
   {
    "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
    "url": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html",
@@ -128,15 +138,6 @@
     "Tips",
     "Chrome P-256",
     "P-256 certificate"
-   ],
-   "pq": false
-  },
-  {
-   "title": "iis2bleed: http.sys Flaw CVE-2026-145705 Can Leak IIS machineKey and Lead to RCE",
-   "url": "https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html",
-   "date": "2026-12-09",
-   "categories": [
-    "Uncategorized"
    ],
    "pq": false
   }
