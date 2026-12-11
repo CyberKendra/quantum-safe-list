@@ -1,8 +1,8 @@
 {
- "hash": "dc0bbafa42a8592e2ea1ad8032ba6e2151db6973de2978640e03729bb7a58a97",
- "built_at": "2026-12-11T02:23:32Z",
- "dataset_version": "2026-12-11.0223",
- "data_changed_at": "2026-12-11T02:23:32Z",
+ "hash": "512266d21e56c44aa03dd72df55e653b716a87c308d150ae8d9223fc9674bff0",
+ "built_at": "2026-12-11T12:13:08Z",
+ "dataset_version": "2026-12-11.1213",
+ "data_changed_at": "2026-12-11T12:13:08Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -276,6 +276,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "crossmint": {
+   "name": "Crossmint",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-11"
   },
   "dash": {
    "name": "Dash",
@@ -780,6 +787,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "planetscale": {
+   "name": "PlanetScale",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "announced",
+   "verified": "2026-12-11"
   },
   "polygon": {
    "name": "Polygon",

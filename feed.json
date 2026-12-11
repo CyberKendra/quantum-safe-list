@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.0223",
- "generated_at": "2026-12-11T02:23:32Z",
+ "dataset_version": "2026-12-11.1213",
+ "generated_at": "2026-12-11T12:13:08Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2507,6 +2507,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added crates.io: supports post-quantum key exchange; CDN set to prefer it (Rust Foundation, Dec 4)."
+  },
+  {
+   "slug": "crossmint",
+   "name": "Crossmint",
+   "vendor": "Crossmint",
+   "category": "crypto",
+   "website": "https://www.crossmint.com/",
+   "summary": "Not yet: Crossmint plans a safety switch that pauses wallet transactions if today's signing keys are at risk (late December to early January), then post-quantum signers for its smart-contract wallets: Stellar in December, Solana and EVM chains in January 2027. Wallet addresses won't change.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "First-party auth and API keys",
+    "notes": "Crossmint says first-party auth and API keys will use post-quantum encryption in transit by end of January 2027; third-party auth updates expected by January.",
+    "announced": "2026-12-08",
+    "target": "End of January 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Post-quantum signers (algorithms not named; chains offer ML-DSA and Falcon)",
+    "since": "",
+    "scope": "Crossmint smart-contract wallet signers, recovery and operation",
+    "notes": "Crossmint's Dec 8, 2026 plan. First a contract-level safety switch that pauses transactions until the wallet moves to a post-quantum signer (late December to early January). Then post-quantum signers chain by chain: Stellar December 2026, Solana and EVM chains January 2027, others when ready. Upgrading a signer is one onchain update; the address, balance and history stay the same. Classical signers retire per chain later. Nothing is live yet.",
+    "announced": "2026-12-08",
+    "target": "Stellar Dec 2026; Solana and EVM Jan 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Crossmint says no integration change is needed today and it will publish upgrade guidance and tooling; end users keep their wallet and address.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Crossmint Post-Quantum Readiness Plan and Recommendations",
+     "url": "https://crossmint.com/announcement/post-quantum-readiness-plan",
+     "publisher": "Crossmint",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Crossmint's own announcement via WebFetch (Dec 11). Plan only; nothing live.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Crossmint: plans a wallet safety switch for late December to early January, then post-quantum signers on Stellar in December and Solana and EVM chains in January 2027, with no address change. Nothing live yet."
   },
   {
    "slug": "dash",
@@ -7253,6 +7306,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Photon: hybrid ML-KEM on its public endpoints since Dec 3, 2026."
+  },
+  {
+   "slug": "planetscale",
+   "name": "PlanetScale",
+   "vendor": "PlanetScale",
+   "category": "developer",
+   "website": "https://planetscale.com/",
+   "summary": "Partly: PlanetScale's public database endpoints have offered hybrid post-quantum key exchange since September 2026, and clients on OpenSSL 3.5+ or Go 1.24+ use it automatically. Older MySQL clients still connect classically, and its certificates stay classical until post-quantum certificates exist.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (also SecP384r1MLKEM1024 for Postgres)",
+    "since": "2026-09",
+    "scope": "Public database endpoints (MySQL and Postgres), for clients that offer the hybrid",
+    "notes": "PlanetScale's Dec 10, 2026 post. Postgres clients via libpq on OpenSSL 3.5+ and Go 1.24+ clients negotiate it by default. MySQL libmysqlclient 8.0.34 to 9.1 can't; it gets P-256 today, moving to P-384 by default. Oracle plans hybrid support in MySQL 8.4.14, expected January 2027. P-256 will be retired from key exchange without breaking clients and with notice first; no date.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "P-384 now; post-quantum certificates (likely Merkle Tree Certificates) once available",
+    "since": "",
+    "scope": "Database endpoint and website certificates",
+    "notes": "Endpoint certificates move from P-256 to P-384 until post-quantum certificates are available; website certificates move to post-quantum ones as they arrive in 2027. No public CA issues them yet.",
+    "announced": "",
+    "target": "2027"
+   },
+   "action_needed": true,
+   "steps": "Use OpenSSL 3.5+ or Go 1.24+ in your database client to get the post-quantum key exchange. MySQL users need a client built with OpenSSL 3.5+ (or a driver that supports the hybrid); upgrading OpenSSL alone doesn't help libmysqlclient 8.0.34 to 9.1. Don't pin PlanetScale's keys or CAs; use the system root store.",
+   "min_version": "OpenSSL 3.5 / Go 1.24",
+   "sources": [
+    {
+     "title": "Retiring P-256 and moving to post-quantum TLS",
+     "url": "https://planetscale.com/blog/retiring-p-256-post-quantum-tls",
+     "publisher": "PlanetScale",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read PlanetScale's own post via WebFetch (stored copy, Dec 10). Disagrees with NSA's RSA-3072 minimum.",
+   "verified": "2026-12-11",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added PlanetScale: its public database endpoints have offered hybrid X25519MLKEM768 key exchange since September 2026 for clients on OpenSSL 3.5+ or Go 1.24+; it's moving off P-256 to P-384, with post-quantum certificates once they exist."
   },
   {
    "slug": "polygon",

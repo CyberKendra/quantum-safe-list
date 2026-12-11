@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11T12:13:08Z",
+  "type": "added",
+  "slug": "planetscale",
+  "name": "PlanetScale"
+ },
+ {
+  "date": "2026-12-11T12:13:08Z",
+  "type": "added",
+  "slug": "crossmint",
+  "name": "Crossmint"
+ },
+ {
   "date": "2026-12-11T02:23:32Z",
   "type": "added",
   "slug": "block",
