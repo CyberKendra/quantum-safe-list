@@ -1,6 +1,31 @@
 {
- "fetched_at": "2026-12-10T19:10:00Z",
+ "fetched_at": "2026-12-11T12:02:49Z",
  "posts": [
+  {
+   "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html",
+   "date": "2026-12-11",
+   "categories": [
+    "Uncategorized"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html",
+   "date": "2026-12-11",
+   "categories": [
+    "Security",
+    "Vulnerability",
+    "CVE-2026-0342",
+    "GlobalProtect",
+    "Palo Alto Networks",
+    "PAN-OS",
+    "SAML",
+    "Zero-Day"
+   ],
+   "pq": false
+  },
   {
    "title": "Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default",
    "url": "https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html",
@@ -98,28 +123,6 @@
     "Security",
     "Microsoft",
     "Vulnerability"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Unpatched Windows PCs to Lose Windows Update Access in 2027",
-   "url": "https://www.cyberkendra.com/2026/12/windows-update-certificate-rotation-2027.html",
-   "date": "2026-12-07",
-   "categories": [
-    "Uncategorized"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs",
-   "url": "https://www.cyberkendra.com/2026/12/linux-kernel-cve-2026-143522-critical-flaws.html",
-   "date": "2026-12-07",
-   "categories": [
-    "Linux",
-    "Security",
-    "Vulnerability",
-    "Debian",
-    "linux"
    ],
    "pq": false
   }
