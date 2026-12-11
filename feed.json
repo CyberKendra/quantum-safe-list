@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-10.1909",
- "generated_at": "2026-12-10T19:09:42Z",
+ "dataset_version": "2026-12-11.0004",
+ "generated_at": "2026-12-11T00:04:06Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2890,7 +2890,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. The Ethereum Foundation now favors shipping the Hegotá upgrade, which makes user transactions quantum-safe, on mainnet in Q1 2027, and is exploring quantum-safe validator signatures by the same date.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. The Ethereum Foundation favors shipping the Hegotá upgrade, which makes user transactions quantum-safe, in Q1 2027, and researchers have now proposed \"pq-orbit\" to move validators to hash-based leanXMSS signatures by the same date.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -2905,12 +2905,12 @@
     "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions, tested on the Daisugi devnet). Paths to a quantum-safe consensus layer by Q1 2027 are being explored (pq-devnet-1 replaced BLS with XMSS); a full proposal is due on All Core Devs. hegota-devnet-0 is running; leanSPHINCS and leanXMSS parameters are about to be frozen; ERC-4337 post-quantum smart accounts are in development. The post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet.",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet.",
     "announced": "2026-01",
-    "target": "Q1 2027 for Hegotá mainnet (user transactions); consensus layer by the same date being explored"
+    "target": "Q1 2027 for Hegotá (user transactions) and, under the pq-orbit proposal, validator signatures"
    },
    "action_needed": false,
-   "steps": "Nothing is required yet. The Ethereum Foundation says users who want protection now can use an optional 'Bunker mode' (see its Dec 8 post). Never follow migration links sent to you.",
+   "steps": "Nothing is required of ordinary users yet; the Ethereum Foundation says users who want protection now can use an optional 'Bunker mode' (see its Dec 8 post). Under the pq-orbit proposal, validators would later need to preregister a post-quantum key before the fork. Never follow migration links sent to you.",
    "min_version": "",
    "sources": [
     {
@@ -2918,6 +2918,13 @@
      "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
      "publisher": "Ethereum Foundation Blog",
      "date": "2026-12-08",
+     "first_party": true
+    },
+    {
+     "title": "The fastest path to pqai consensus: pq-orbit",
+     "url": "https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718",
+     "publisher": "Ethereum Magicians (Ethlabs researchers)",
+     "date": "2026-12-10",
      "first_party": true
     },
     {
@@ -2929,8 +2936,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only).",
-   "verified": "2026-12-09",
+   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet).",
+   "verified": "2026-12-11",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -2942,7 +2949,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "The Ethereum Foundation now favors a Q1 2027 mainnet release of Hegotá to make user transactions quantum-safe, two years ahead of its earlier 2029 target; validator signatures by the same date are being explored."
+   "change_note": "Ethereum researchers proposed pq-orbit, moving validators from BLS to hash-based leanXMSS signatures by Q1 2027 (devnet in weeks, testnet in about two months). It's a proposal; nothing is live and ordinary users need do nothing yet."
   },
   {
    "slug": "expressvpn",
