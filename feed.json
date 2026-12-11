@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.1213",
- "generated_at": "2026-12-11T12:13:08Z",
+ "dataset_version": "2026-12-11.1317",
+ "generated_at": "2026-12-11T13:17:54Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -9872,7 +9872,7 @@
    "vendor": "Zcash community (Zakura node)",
    "category": "crypto",
    "website": "https://z.cash/",
-   "summary": "Testnet only: since Dec 9, 2026, a public Zcash test network runs Bonsai, a hash-based post-quantum signature for transparent (public) addresses, which hold about 71% of all ZEC. A coin-weighted poll that closed Dec 8 backed adopting it as soon as possible. It's due in the NU8 network upgrade, with no mainnet date yet; shielded pools are covered by later steps.",
+   "summary": "Testnet only: on Dec 11, 2026, the NU8 network upgrade activated on Zcash's official public testnet, bringing Bonsai, a hash-based post-quantum signature for transparent (public) addresses, which hold about 71% of all ZEC. Mainnet has no date yet and waits on an outside security audit; shielded pools are covered by later steps.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -9887,14 +9887,21 @@
     "algorithm": "Bonsai: hash-based, SLH-DSA (FIPS 205) structure with Zcash-sized parameters (7,812-byte signatures)",
     "since": "",
     "scope": "Transparent (public) addresses only; shielded pools are covered by later stages.",
-    "notes": "Dec 9, 2026: Zakura lead Dev Ojha said on X that a Bonsai testnet is live, running every rule planned for NU8 so wallets, exchanges and node operators can start testing. A coin-weighted poll run by nine groups, including Zakura, Shielded Labs and Zcash Labs, closed Dec 8; Zcash Labs posted that more than 99.95% of about 1.6 million ZEC counted backed adopting the scheme for transparent transactions as soon as possible. ZODL supports the measure but said on Dec 6 it doesn't treat the poll as a mandate. The Bonsai draft ZIP (zcash/zips #1520) and the Post-Quantum Transparent Protocol draft (#1518) are open for review; node, wallet and infrastructure teams are agreeing NU8 testnet and mainnet windows (zcash/pqzcash #31). Dec 5: ZODL's three-stage plan adds new shielded encryption and then a new quantum-resistant shielded pool. Ironwood (NU6.3) already added quantum-recoverable notes to the Orchard pool as an exit route, not full protection.",
+    "notes": "Dec 11, 2026: NU8 activated on Zcash's official public testnet at block 4,726,000, the testnet height set in ZIP 280 (NU8 deployment); the mainnet height is still 'to be determined'. Zodl said on Dec 10 it was aiming for mainnet the week of Dec 14, but no date is set and the Bonsai deployment requires an external security audit first. Before this, a separate Bonsai test network (announced by Zakura lead Dev Ojha on X, Dec 9) ran the planned NU8 rules. A coin-weighted poll that closed Dec 8 backed adopting the scheme for transparent transactions as soon as possible (Zcash Labs: over 99.95% of about 1.6 million ZEC counted); ZODL supports the measure but doesn't treat the poll as a mandate. Drafts: Bonsai ZIP (zcash/zips #1520) and the Post-Quantum Transparent Protocol (#1518). Dec 5: ZODL's three-stage plan adds new shielded encryption and then a new quantum-resistant shielded pool. Ironwood (NU6.3) already added quantum-recoverable notes to Orchard as an exit route, not full protection.",
     "announced": "2026-12-05",
-    "target": "NU8 network upgrade; mainnet date not set yet"
+    "target": "NU8 on mainnet; height not set (testnet active since Dec 11, 2026)"
    },
    "action_needed": false,
-   "steps": "Nothing to do yet on mainnet. Wallet, exchange and node teams can test on the Bonsai testnet now; holders should keep wallets updated for NU8.",
+   "steps": "Nothing to do yet on mainnet. Wallet, exchange and node teams can test on the public testnet now; holders should keep wallets and nodes updated for NU8.",
    "min_version": "",
    "sources": [
+    {
+     "title": "ZIP 280: Deployment of the NU8 Network Upgrade",
+     "url": "https://zips.z.cash/zip-0280",
+     "publisher": "Zcash ZIPs",
+     "date": "2026-12-11",
+     "first_party": true
+    },
     {
      "title": "Add draft ZIP: Bonsai, a post-quantum transparent signature scheme",
      "url": "https://github.com/zcash/zips/pull/1520",
@@ -9910,13 +9917,6 @@
      "first_party": true
     },
     {
-     "title": "Agree on NU8 testnet and mainnet activation windows",
-     "url": "https://github.com/zcash/pqzcash/issues/31",
-     "publisher": "Zcash pqzcash (GitHub)",
-     "date": "2026-12-04",
-     "first_party": true
-    },
-    {
      "title": "ZODL's Position on the Independent Coinholder Poll",
      "url": "https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952",
      "publisher": "Zcash Community Forum",
@@ -9924,9 +9924,9 @@
      "first_party": true
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Testnet-live and poll result come from X posts by Dev Ojha and Zcash Labs, not readable here; confirmed via CoinDesk (Dec 9), not cited per the no-competitor-news-sources rule. PR #1518 title paraphrased. Old news sources (CoinGabbar, CMC, Unchained, Decrypt) replaced with primary links on Dec 9. Zakura's own P2P v2 handshake offers hybrid PQ key exchange (v1.9.0-rc2), not added.",
-   "verified": "2026-12-09",
+   "confidence": "high",
+   "internal_notes": "Testnet-live and poll result come from X posts by Dev Ojha and Zcash Labs, not readable here; confirmed via CoinDesk (Dec 9), not cited per the no-competitor-news-sources rule. PR #1518 title paraphrased. Old news sources (CoinGabbar, CMC, Unchained, Decrypt) replaced with primary links on Dec 9. Zakura's own P2P v2 handshake offers hybrid PQ key exchange (v1.9.0-rc2), not added. Dec 11: ZIP 280 on zcash/zips main now sets Testnet ACTIVATION_HEIGHT (NU8) = 4726000, Mainnet TBD (read raw file; zips.z.cash rendered copy was stale). Activation time 06:13 UTC and Zodl's week-of-Dec-14 aim come from Coin Insider (not cited); dropped pqzcash #31 (only asked for windows).",
+   "verified": "2026-12-11",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -9938,7 +9938,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Bonsai post-quantum signatures for transparent addresses are live on a Zcash testnet after a 99.95% coinholder vote (Dec 9); mainnet date not set."
+   "change_note": "NU8, with Bonsai post-quantum signatures for transparent addresses, activated on Zcash's official public testnet on Dec 11 at block 4,726,000. Mainnet has no date yet and waits on an outside security audit."
   },
   {
    "slug": "zoom",
