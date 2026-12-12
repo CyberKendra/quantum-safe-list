@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.1421",
- "generated_at": "2026-12-12T14:21:02Z",
+ "dataset_version": "2026-12-12.1511",
+ "generated_at": "2026-12-12T15:11:25Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2486,6 +2486,59 @@
    ]
   },
   {
+   "slug": "coinbase",
+   "name": "Coinbase",
+   "vendor": "Coinbase",
+   "category": "crypto",
+   "website": "https://www.coinbase.com/",
+   "summary": "Not yet, but under way: Coinbase is moving customer holdings to single-use addresses whose public keys have never been exposed, aiming for all Bitcoin it stores by Jan 19, 2027, 85% of assets by the end of February 2027 and nearly all by the end of 2027. Post-quantum signatures follow as each blockchain adopts them. Customers have nothing to do.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Enterprise encryption, authentication and secure Internet connections",
+    "notes": "Coinbase's Dec 10, 2026 post mentions post-quantum upgrade timelines for these but gives no details or dates.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Single-use addresses now; post-quantum signature schemes as chains adopt them (not named)",
+    "since": "",
+    "scope": "Customer assets in Coinbase custody: Bitcoin first, then UTXO coins (BCH, DASH, DOGE, LTC, ZEC), then ETH, USDC and other ERC-20 tokens, Base, XRP, Avalanche, Polygon and Arbitrum; staking later as each network is ready",
+    "notes": "Coinbase's Dec 10, 2026 post: BTC migration to single-use wallets began Dec 4, more rotations from Dec 16, done around Jan 19, 2027; UTXO coins from Dec 14 and ETH, ERC-20 and others from Jan 6, both targeting Feb 28, 2027; vaults being upgraded to support post-quantum signatures; 100% by end of 2027 depends on protocol readiness and Prime and institutional opt-outs. Single-use addresses limit exposure; they aren't post-quantum signatures. Large transfers between Coinbase wallets during the move are expected.",
+    "announced": "2026-12-10",
+    "target": "BTC Jan 19, 2027; 85% of assets Feb 28, 2027; nearly all end of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do; Coinbase says no customer action is required, and staking continues unchanged. Prime Vault clients are notified directly. Ignore anyone asking you to move funds for 'quantum safety'.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Coinbase's product readiness for post quantum and other cryptography updates",
+     "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+     "publisher": "Coinbase",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Coinbase's own Dec 10 post via WebFetch Dec 12. No PQ algorithm named. Base has its own entry. Recheck after Jan 19 and Feb 28, 2027; consider partial once BTC migration is complete.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Coinbase: moving custody to single-use addresses, with all Bitcoin it stores by Jan 19, 2027, 85% of assets by end of February and nearly all by end of 2027; post-quantum signatures follow each chain. No customer action."
+  },
+  {
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -2590,6 +2643,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Conflux sets a post-quantum roadmap: testnet comparing ML-DSA-44, Falcon-512 and SLH-DSA; PQ smart contract wallets mid-2027; hard forks in 2028; full migration by 2029."
+  },
+  {
+   "slug": "cosmos",
+   "name": "Cosmos (Cosmos SDK)",
+   "vendor": "Cosmos Labs",
+   "category": "crypto",
+   "website": "https://cosmos.network/",
+   "summary": "Opt-in, chain by chain: Cosmos SDK v0.55 lets accounts and validators use ML-DSA-65 post-quantum keys, but each chain has to switch it on, and Cosmos advises chains that use IBC not to enable it for validators yet. A Cosmos Labs working group with Celestia, Cronos Labs and others plans a phased migration from early 2027.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA-65",
+    "since": "",
+    "scope": "Cosmos SDK v0.55 / CometBFT v0.40: user accounts (new ML-DSA account, funds moved in; no in-place migration) and validator consensus keys (via key rotation, once a chain allows ml_dsa_65). EVM chains: validators only.",
+    "notes": "Cosmos SDK docs: off by default (set through consensus params); don't enable ML-DSA consensus keys on chains that use IBC, as relayers and some light clients can't handle them; signatures are about 3.3 KB. TokenPost (Dec 12, 2026): Cosmos Labs, Cronos Labs, Lombard Labs, Celestia, Common Prefix and Iqlusion formed a working group; a phased migration plan comes before migration starts in early 2027, extending to wallets, custodians and exchanges; no action needed now.",
+    "announced": "2026-12-12",
+    "target": "Phased ecosystem migration from early 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Users: nothing required. You can create an ML-DSA account and move funds into it on chains running SDK v0.55 that allow it. Chain teams: enable ml_dsa_65 through consensus params only after checking IBC compatibility.",
+   "min_version": "Cosmos SDK v0.55, CometBFT v0.40",
+   "sources": [
+    {
+     "title": "Post-quantum keys",
+     "url": "https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys.md",
+     "publisher": "Cosmos SDK docs",
+     "date": "2026-12-12",
+     "first_party": true
+    },
+    {
+     "title": "Cosmos Labs forms post-quantum working group",
+     "url": "https://tokenpost.com/news/technology/73810",
+     "publisher": "TokenPost",
+     "date": "2026-12-12",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "SDK docs read Dec 12 (no release date shown; July per watch, not confirmed). Working group from TokenPost only. Cosmos Hub enablement not checked.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Cosmos: SDK v0.55 offers optional ML-DSA-65 keys for accounts and validators, switched on chain by chain; a Cosmos Labs working group plans a phased migration from early 2027."
   },
   {
    "slug": "crates-io",

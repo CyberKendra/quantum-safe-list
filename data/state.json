@@ -1,8 +1,8 @@
 {
- "hash": "53849a486cd14fb500855ba994151df95024b5fdab1e7e93b07f562e222fff9b",
- "built_at": "2026-12-12T14:21:02Z",
- "dataset_version": "2026-12-12.1421",
- "data_changed_at": "2026-12-12T14:21:02Z",
+ "hash": "491540766788446ca0aa1dd7a15f13e1f7a0a572c057504771dbea26641283d0",
+ "built_at": "2026-12-12T15:11:25Z",
+ "dataset_version": "2026-12-12.1511",
+ "data_changed_at": "2026-12-12T15:11:25Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -270,6 +270,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "coinbase": {
+   "name": "Coinbase",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
   "coinone": {
    "name": "Coinone",
    "transport": "unknown",
@@ -283,6 +290,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-09"
+  },
+  "cosmos": {
+   "name": "Cosmos (Cosmos SDK)",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "crates-io": {
    "name": "crates.io",
