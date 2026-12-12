@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0955",
- "generated_at": "2026-12-12T09:55:04Z",
+ "dataset_version": "2026-12-12.1122",
+ "generated_at": "2026-12-12T11:22:24Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1088,7 +1088,7 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date.",
+    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date. Dec 11, 2026: developer James O'Beirne and others proposed Hashcover, a smaller opt-in alternative: P2MR (BIP 360) outputs plus SHRINCS hash-based signatures, keeping secp256k1, so wallets could require secp256k1, SHRINCS or both; it would also bring SHRINCS to Taproot script paths. It leaves out the Dec 7 design's P-521 paths and tripwire. Early: the SHRINCS draft BIP is unnumbered, no activation date, and holders would have to move coins to use it.",
     "announced": "2026-12-03",
     "target": "Draft BIPs by end of January 2027; possible 2028 rollout reported (no activation date)"
    },
@@ -1139,14 +1139,21 @@
      "publisher": "crypto.news",
      "date": "2026-12-08",
      "first_party": false
+    },
+    {
+     "title": "Hashcover Would Keep Bitcoin's Current Signature Curve",
+     "url": "https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve",
+     "publisher": "The Defiant",
+     "date": "2026-12-11",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement.",
-   "verified": "2026-12-08",
+   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement. Dec 12: Hashcover added from The Defiant's report; hashcover.org itself not opened (not in search results).",
+   "verified": "2026-12-12",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Developers posted a SHRINCS-based design with an optional P-521 path (Dec 7); drafts still due end of January 2027, no activation date."
+   "change_note": "A second, smaller opt-in plan, Hashcover (Dec 11), would add P2MR outputs and SHRINCS signatures while keeping today's curve; early draft, no activation date. Bitcoin still has no post-quantum signatures."
   },
   {
    "transport": {

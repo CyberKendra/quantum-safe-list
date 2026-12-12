@@ -65,7 +65,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **Base** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/base?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.base.org/blog/post-quantum-roadmap) |
 | **Binance** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/binance?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a) |
-| **Bitcoin** | ⚪ Not yet | Signatures | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitcoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) |
+| **Bitcoin** | ⚪ Not yet | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitcoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) |
 | **Bithumb** | 🔵 Planned | Connections | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bithumb?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.cio.com/article/4135044/빗썸-양자내성암호-도입해-보안-강화국내-거래.html) |
 | **Bittensor (TAO)** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bittensor?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://x.com/opentensor/status/2131169502431965373) |
 | **Bitwarden** | 🟡 Partly | Connections | Password managers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitwarden?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://bitwarden.com/en-gb/help/what-encryption-is-used/) |
@@ -397,7 +397,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-12.0955). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-12.1122). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

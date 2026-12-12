@@ -1,8 +1,8 @@
 {
- "hash": "ade2dc2218b7feeb743e6a123360fdce1d9e12087b810173546f681fc98686c8",
- "built_at": "2026-12-12T09:55:04Z",
- "dataset_version": "2026-12-12.0955",
- "data_changed_at": "2026-12-12T09:55:04Z",
+ "hash": "c027892f4fbc7a9d988ca9fcda082296f5fc340ee3237b086a2c2719ed73d0a9",
+ "built_at": "2026-12-12T11:22:24Z",
+ "dataset_version": "2026-12-12.1122",
+ "data_changed_at": "2026-12-12T11:22:24Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -128,7 +128,7 @@
    "transport": "unknown",
    "auth": "none",
    "certs": "unknown",
-   "verified": "2026-12-08"
+   "verified": "2026-12-12"
   },
   "bithumb": {
    "name": "Bithumb",
