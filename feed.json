@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0727",
- "generated_at": "2026-12-12T07:27:35Z",
+ "dataset_version": "2026-12-12.0810",
+ "generated_at": "2026-12-12T08:10:03Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7715,6 +7715,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Perpetuals.com Kronos X: says it now offers hybrid ML-KEM post-quantum key exchange with classical fallback; post-quantum ML-DSA signatures will come with a later key rotation, no date."
+  },
+  {
+   "slug": "phantom",
+   "name": "Phantom",
+   "vendor": "Phantom",
+   "category": "crypto",
+   "website": "https://phantom.com/",
+   "summary": "Partly: about 90% of requests to Phantom's own services already use post-quantum key exchange, and it's moving the rest along with its sign-in and key protection. Wallet signatures follow each chain's upgrade, starting with Solana's post-quantum backup keys for existing addresses, targeted for March 31, 2027 and added in the app in a few taps.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Not named",
+    "since": "",
+    "scope": "About 90% of requests to Phantom's services; remaining gap being closed",
+    "notes": "Phantom's Dec 9, 2026 post: protects against record-now, decrypt-later attacks; sign-in and key-protection systems are also moving to post-quantum standards. No algorithm or dates given.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Follows each chain (Solana post-quantum backup keys first)",
+    "since": "",
+    "scope": "Wallet signatures, chain by chain: Solana backup keys on the existing address, derived from the existing recovery phrase; Ethereum and Bitcoin as their upgrades land",
+    "notes": "Phantom says adding Solana backup keys will take a few taps, only inside the app; Solana targets the end of 2027 for the full network upgrade. Phantom is an initial member of the Solana Post-Quantum Working Group.",
+    "announced": "2026-12-09",
+    "target": "Solana backup keys Mar 31, 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now: no need to move funds, make a new wallet or change your recovery phrase. Keep the app updated; when Solana backup keys arrive, add them in the Phantom app only. Phantom never asks for your recovery phrase, so ignore 'quantum-safe' migration messages.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Phantom's plan for post-quantum security",
+     "url": "https://phantom.com/learn/blog/phantoms-plan-for-post-quantum-security",
+     "publisher": "Phantom",
+     "date": "2026-12-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Read Phantom's own post (Clement Chen, Head of Security) via WebFetch Dec 12. No algorithm named; 90% figure is Phantom's own. Recheck around Mar 31, 2027.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Phantom: about 90% of requests to its services already use post-quantum key exchange; wallet signatures follow Solana's post-quantum backup keys, targeted for March 31, 2027 and added in the app."
   },
   {
    "slug": "photon",
