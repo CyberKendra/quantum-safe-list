@@ -89,7 +89,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Cisco** | 🟡 Partly | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cisco?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Campus/Quantum-Ready-Migration-Guide.html) |
 | **Cisco Webex** | 🔵 Planned | Connections | Video calls | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/webex?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.cisco.com/c/dam/en_us/training-events/events/engage-tech-days/2026/los-angeles/securing-the-new-era-of-ai-powered-collaboration.pdf) |
 | **Citrix NetScaler ADC** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/netscaler?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.netscaler.com/us/en/citrix-adc/13-1/ssl/hybrid-pqc.html) |
-| **Cloudflare** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.cloudflare.com/project-quantum-leap/) |
+| **Cloudflare** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.cloudflare.com/pq-your-domain/) |
 | **Cloudflare One (WARP client / Zero Trust)** | 🟢 Protected | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cloudflare-zero-trust?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-and-zero-trust) |
 | **Coinone** | ⚪ Unknown | Signatures | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/coinone?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/) |
 | **Conflux** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/conflux?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://x.com/Conflux_Network/status/2130603422613372983) |
@@ -392,7 +392,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-12.0029). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-12.0439). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

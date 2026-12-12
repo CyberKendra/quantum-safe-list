@@ -1,8 +1,8 @@
 {
- "hash": "347a89dedabed6377358773c384001b51e833906b4e2477d825acd52135eb3e6",
- "built_at": "2026-12-12T00:29:26Z",
- "dataset_version": "2026-12-12.0029",
- "data_changed_at": "2026-12-12T00:29:26Z",
+ "hash": "71984a5e8bd48c13e53e7eff6baf13d95986d53bef2dfef96274066f51b61d4e",
+ "built_at": "2026-12-12T04:39:07Z",
+ "dataset_version": "2026-12-12.0439",
+ "data_changed_at": "2026-12-12T04:39:07Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -261,7 +261,7 @@
    "transport": "on",
    "auth": "announced",
    "certs": "announced",
-   "verified": "2026-12-04"
+   "verified": "2026-12-12"
   },
   "cloudflare-zero-trust": {
    "name": "Cloudflare One (WARP client / Zero Trust)",

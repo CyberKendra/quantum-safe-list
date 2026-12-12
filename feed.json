@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0029",
- "generated_at": "2026-12-12T00:29:26Z",
+ "dataset_version": "2026-12-12.0439",
+ "generated_at": "2026-12-12T04:39:07Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2309,13 +2309,13 @@
    "vendor": "Cloudflare",
    "category": "web-infrastructure",
    "website": "https://www.cloudflare.com/",
-   "summary": "Partly: every site behind Cloudflare has offered quantum-resistant hybrid key exchange to visitors by default since 2022 (about 73% of human traffic now uses it), but visitor-facing certificates are still classical, with post-quantum Merkle Tree Certificates planned for early 2027.",
+   "summary": "Partly: every site behind Cloudflare has offered hybrid post-quantum key exchange to visitors by default since 2022, and a setting to require it comes to all plans before the end of December 2026. Certificates are still classical: Cloudflare moves managed ones from P-256 to P-384 by Jan 15, 2027, and custom P-256 chains must be replaced before Feb 23, 2027.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768 (hybrid ML-KEM) key agreement",
     "since": "2022",
     "scope": "Visitor-to-Cloudflare TLS for all websites and APIs on Cloudflare, free, no configuration needed; Cloudflare-to-origin connections also support PQ encryption, and Cloudflare Tunnel offers PQ encryption for origins that lack it.",
-    "notes": "Cloudflare reports 73% of human connections are post-quantum encrypted (Dec 2026); the rest come from clients that don't support it. Per-domain PQ share is visible in HTTP Analytics/Logs (Sept 2026). On 2026-12-03 Cloudflare (Project Quantum Leap) moved its full post-quantum target from 2029 to 2027.",
+    "notes": "Cloudflare reports 73% of human connections are post-quantum encrypted (Dec 2026); the rest come from clients that don't support it. Per-domain PQ share is visible in HTTP Analytics/Logs (Sept 2026). On 2026-12-03 Cloudflare (Project Quantum Leap) moved its full post-quantum target from 2029 to 2027. Dec 11, 2026: over 70% of browser traffic and more than 30% of Cloudflare-to-origin traffic is post-quantum protected. A rule to require post-quantum key exchange from visitors (clients without TLS 1.3 + PQ can't connect) is due for all plans, free included, before the end of December 2026; per-path rules in Rulesets and Workers the week of Dec 13.",
     "announced": "",
     "target": ""
    },
@@ -2328,10 +2328,17 @@
     "announced": "2026-12-03",
     "target": "Q2 2027"
    },
-   "action_needed": false,
-   "steps": "Site owners need do nothing for visitor-side post-quantum encryption; to cover the origin leg, enable Cloudflare's PQ origin support or put the origin behind Cloudflare Tunnel. Visitors need an up-to-date browser that supports ML-KEM.",
+   "action_needed": true,
+   "steps": "Managed and Universal SSL certificates: nothing to do; Cloudflare reissues them on P-384 by Jan 15, 2027. Uploaded custom certificates: check each chain for P-256 CAs and reissue, or switch to a Cloudflare-managed certificate, before Feb 23, 2027. Make sure TLS 1.3 is on; once the require-post-quantum setting arrives (before end of December), check logs for clients it would block before turning it on. For the origin leg, enable TLS 1.3 with X25519MLKEM768 on your server or use Cloudflare Tunnel.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Post-quantum for your domain",
+     "url": "https://blog.cloudflare.com/pq-your-domain/",
+     "publisher": "Cloudflare Blog",
+     "date": "2026-12-11",
+     "first_party": true
+    },
     {
      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
      "url": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -2383,8 +2390,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Project Quantum Leap (2026-12-03) superseded the April 2026 roadmap (2029 target; mid-2026 ML-DSA origin auth, mid-2027 MTC visitor auth). The Dec 2026 post does not mention ML-DSA by name. Algorithm name X25519MLKEM768 for visitor traffic taken from Cloudflare docs browser table context, not from the Quantum Leap post.",
-   "verified": "2026-12-04",
+   "internal_notes": "Project Quantum Leap (2026-12-03) superseded the April 2026 roadmap (2029 target; mid-2026 ML-DSA origin auth, mid-2027 MTC visitor auth). The Dec 2026 post does not mention ML-DSA by name. Algorithm name X25519MLKEM768 for visitor traffic taken from Cloudflare docs browser table context, not from the Quantum Leap post. Dec 12: added Dec 11 'pq-your-domain' dates (read via WebFetch, stored copy retrieved Dec 11). Setting name not given in the post.",
+   "verified": "2026-12-12",
    "logo_url": "",
    "certs": {
     "status": "announced",
@@ -2393,9 +2400,10 @@
     "announced": "2026-09-29",
     "target": "Q1 2027 (first free MTCs)",
     "scope": "Certificates for proxied hostnames. Cloudflare is launching a public post-quantum certificate authority and says its MTCs will be free.",
-    "notes": "Browsers must trust MTCs before visitors benefit; Chrome runs that root-store programme. An MTC experiment with Chrome Beta ran earlier in 2026 and wound down in August."
+    "notes": "Browsers must trust MTCs before visitors benefit; Chrome runs that root-store programme. An MTC experiment with Chrome Beta ran earlier in 2026 and wound down in August. Dec 11, 2026: ahead of browsers rejecting P-256 CA chains (Windows Feb 23, 2027; Chrome, Apple and Edge Mar 15, 2027), Cloudflare is reissuing all managed and Universal SSL certificates on P-384 CA and leaf keys by Jan 15, 2027 (P-384 is not post-quantum; an interim step). Custom certificates on a P-256 chain must be reissued by the customer, or moved to a Cloudflare-managed certificate, before Feb 23, 2027. Origin CA will issue private ML-DSA certificates from January 2027."
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Cloudflare set dates: managed certificates move from P-256 to P-384 by Jan 15, 2027; custom P-256 chains must be replaced before Feb 23, 2027, when Windows stops trusting them; a setting to require post-quantum key exchange comes to all plans before end of December."
   },
   {
    "slug": "cloudflare-zero-trust",
