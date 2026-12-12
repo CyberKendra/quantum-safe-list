@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0810",
- "generated_at": "2026-12-12T08:10:03Z",
+ "dataset_version": "2026-12-12.0955",
+ "generated_at": "2026-12-12T09:55:04Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -8562,6 +8562,66 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added SecureW2: says its Cloud RADIUS now uses hybrid ML-KEM post-quantum key exchange for RadSec traffic; post-quantum device logins (EAP-TLS) are still in lab testing."
+  },
+  {
+   "slug": "sei",
+   "name": "Sei",
+   "vendor": "Sei Labs",
+   "category": "crypto",
+   "website": "https://www.sei.io/",
+   "summary": "Not yet: Sei's draft proposal SIP-5 would let existing accounts add a post-quantum key while keeping the same address and balance, with wallets and node software supporting it first and exchanges and custodians after. No date is set, and a later governance decision would set when accounts without one can no longer send.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (SLH-DSA possibly later), per TokenPost",
+    "since": "",
+    "scope": "Existing user accounts (opt-in key registration, same address); ecosystem rollout to wallets, clients and RPC, then exchanges, custodians and apps",
+    "notes": "Sei's July 28, 2026 post: SIP-5 is a proposal, not yet adopted; address, balance, history and approvals stay the same; after a future governance-set cutoff, accounts without a post-quantum key could still receive but not send. TokenPost (Dec 10, 2026) adds ML-DSA as the scheme and the rollout order; no implementation date.",
+    "announced": "2026-07-28",
+    "target": "No date set"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet; SIP-5 is a draft. If adopted, add a post-quantum key to your existing account when your wallet supports it, before any governance cutoff.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Keeping the Sei Network safe from quantum computers",
+     "url": "https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/",
+     "publisher": "Sei",
+     "date": "2026-07-28",
+     "first_party": true
+    },
+    {
+     "title": "Sei's post-quantum plan (SIP-5)",
+     "url": "https://tokenpost.com/news/technology/72006",
+     "publisher": "TokenPost",
+     "date": "2026-12-10",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Sei's own post read Dec 12; it names no algorithm (ML-DSA from TokenPost). SIP-5 spec at github.com/sei-protocol/sips not read. Recheck for adoption and dates.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Sei: draft proposal SIP-5 would let accounts add a post-quantum (ML-DSA) key and keep their address and balance, wallets first, then exchanges and custodians. No date set."
   },
   {
    "slug": "signal",

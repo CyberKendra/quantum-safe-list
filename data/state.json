@@ -1,8 +1,8 @@
 {
- "hash": "1a001e2e96007225cae317b0623ffeccc2a45831ba8bdaa2963ddac813c5ab9f",
- "built_at": "2026-12-12T08:10:03Z",
- "dataset_version": "2026-12-12.0810",
- "data_changed_at": "2026-12-12T08:10:03Z",
+ "hash": "ade2dc2218b7feeb743e6a123360fdce1d9e12087b810173546f681fc98686c8",
+ "built_at": "2026-12-12T09:55:04Z",
+ "dataset_version": "2026-12-12.0955",
+ "data_changed_at": "2026-12-12T09:55:04Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -927,6 +927,13 @@
    "auth": "announced",
    "certs": "optin",
    "verified": "2026-12-11"
+  },
+  "sei": {
+   "name": "Sei",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "signal": {
    "name": "Signal",
