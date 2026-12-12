@@ -1,6 +1,24 @@
 {
- "fetched_at": "2026-12-11T15:11:23Z",
+ "fetched_at": "2026-12-12T04:39:26Z",
  "posts": [
+  {
+   "title": "Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date",
+   "url": "https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html",
+   "date": "2026-12-11",
+   "categories": [
+    "Android",
+    "Encryption",
+    "Android 17",
+    "Google Pixel",
+    "Google Play",
+    "ML-DSA",
+    "ML-KEM",
+    "Pixel 11",
+    "Quantum Computing",
+    "Quantum Cryptography"
+   ],
+   "pq": true
+  },
   {
    "title": "Inspecting STL Files Safely: Privacy, Integrity and Print Checks Before You Upload or Slice",
    "url": "https://www.cyberkendra.com/2026/12/inspecting-stl-files-safely-privacy-integrity-and-print-checks-before-you-upload-or-slice.html",
@@ -125,19 +143,6 @@
    "date": "2026-12-09",
    "categories": [
     "CloudFlare"
-   ],
-   "pq": false
-  },
-  {
-   "title": "How to Check If Chrome’s P-256 Cutoff Will Break Your Site",
-   "url": "https://www.cyberkendra.com/2026/12/check-chrome-p256-certificate-chain.html",
-   "date": "2026-12-09",
-   "categories": [
-    "Security",
-    "Google",
-    "Tips",
-    "Chrome P-256",
-    "P-256 certificate"
    ],
    "pq": false
   }
