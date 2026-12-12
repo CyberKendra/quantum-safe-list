@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-12T06:17:09Z",
+  "type": "added",
+  "slug": "near-protocol",
+  "name": "NEAR Protocol"
+ },
+ {
   "date": "2026-12-12T05:20:25Z",
   "type": "added",
   "slug": "filecoin",

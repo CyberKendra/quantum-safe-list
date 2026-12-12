@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0520",
- "generated_at": "2026-12-12T05:20:25Z",
+ "dataset_version": "2026-12-12.0617",
+ "generated_at": "2026-12-12T06:17:09Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -6380,6 +6380,66 @@
    },
    "lead": "transport",
    "change_note": "Mullvad's apps now pair ML-KEM-1024 with HQC-256 for post-quantum tunnels, on by default everywhere; Mullvad Browser and mullvad.net also use post-quantum key exchange."
+  },
+  {
+   "slug": "near-protocol",
+   "name": "NEAR Protocol",
+   "vendor": "NEAR Foundation",
+   "category": "crypto",
+   "website": "https://near.org/",
+   "summary": "Not yet for the network: NEAR plans hybrid post-quantum consensus, with validators adding an ML-DSA key in nearcore 2.16 (mainnet expected early February 2027) and hybrid signing required from 2.18 around March. Fully post-quantum consensus is set for late 2027. Reports say users can already choose ML-DSA account keys.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA alongside existing elliptic-curve keys (hybrid); ML-DSA-65 account keys",
+    "since": "",
+    "scope": "Validator consensus signatures (hybrid from Q1 2027, fully post-quantum late 2027); optional post-quantum account keys for users",
+    "notes": "NEAR's Dec 8, 2026 announcement as reported by BlockTempo (Dec 9) and Bitcoin.com News (Dec 10): nearcore 2.16 adds hardened hybrid consensus, with validators registering an ML-DSA key alongside their current key; mainnet expected early February 2027 (an estimate). Post-quantum signatures collected about every 1,000 blocks (about 10 minutes) at first. nearcore 2.18 (around March 2027) makes hybrid signing mandatory. Both reports say opt-in ML-DSA account signatures have been live since July 2026; not confirmed on a NEAR page here.",
+    "announced": "2026-12-08",
+    "target": "Hybrid consensus Q1 2027; full post-quantum consensus late 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Validators: upgrade to nearcore 2.16 when released and register an ML-DSA key alongside your existing key, before 2.18 makes hybrid signing mandatory (around March 2027). Holders: nothing required; post-quantum account keys are reported to be optional today.",
+   "min_version": "nearcore 2.16 (validators)",
+   "sources": [
+    {
+     "title": "NEAR accelerates hybrid consensus to Q1 2027 with ML-DSA",
+     "url": "https://blocktempo.com/near-accelerates-hybrid-consensus-q1-2027-ml-dsa/",
+     "publisher": "BlockTempo (reporting NEAR's X post)",
+     "date": "2026-12-09",
+     "first_party": false
+    },
+    {
+     "title": "NEAR Offers One-Click Quantum Defense, Fast-Tracks 2027 Upgrade",
+     "url": "https://news.bitcoin.com/blockchain/near-offers-one-click-quantum-defense-fast-tracks-2027-upgrade/",
+     "publisher": "Bitcoin.com News",
+     "date": "2026-12-10",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "NEAR's own X post and near.org roadmap blog not opened (links only in press). Account ML-DSA live since July 2026 per two reports; if confirmed first-party, switch auth to optin. Recheck when nearcore 2.16 ships.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added NEAR: validators add an ML-DSA key in nearcore 2.16 (mainnet expected early February 2027), hybrid signing becomes mandatory in 2.18 around March, and fully post-quantum consensus is set for late 2027."
   },
   {
    "slug": "neo",

@@ -1,8 +1,8 @@
 {
- "hash": "7b014675292e2f2c74dc8b87b2edb6630f4e60d73d9268c2df00333511689cf3",
- "built_at": "2026-12-12T05:20:25Z",
- "dataset_version": "2026-12-12.0520",
- "data_changed_at": "2026-12-12T05:20:25Z",
+ "hash": "d541d1f57994af00e0f34ef7ec6731d2ce73ea0727737919492b3be0e384fe1e",
+ "built_at": "2026-12-12T06:17:09Z",
+ "dataset_version": "2026-12-12.0617",
+ "data_changed_at": "2026-12-12T06:17:09Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -687,6 +687,13 @@
    "name": "Mullvad VPN",
    "transport": "on",
    "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
+  "near-protocol": {
+   "name": "NEAR Protocol",
+   "transport": "unknown",
+   "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-12"
   },
