@@ -1,8 +1,8 @@
 {
- "hash": "c027892f4fbc7a9d988ca9fcda082296f5fc340ee3237b086a2c2719ed73d0a9",
- "built_at": "2026-12-12T11:22:24Z",
- "dataset_version": "2026-12-12.1122",
- "data_changed_at": "2026-12-12T11:22:24Z",
+ "hash": "d468e13e155a5d6284673896e42776e121bb30825b66595ab81dfde9739793a2",
+ "built_at": "2026-12-12T14:04:59Z",
+ "dataset_version": "2026-12-12.1404",
+ "data_changed_at": "2026-12-12T14:04:59Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -669,6 +669,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "monad": {
+   "name": "Monad",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
   "monero": {
    "name": "Monero (XMR)",
    "transport": "unknown",
@@ -962,6 +969,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-10"
+  },
+  "sonic": {
+   "name": "Sonic",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "starknet": {
    "name": "Starknet",

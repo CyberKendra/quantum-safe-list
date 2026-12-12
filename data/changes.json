@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-12T14:04:59Z",
+  "type": "added",
+  "slug": "sonic",
+  "name": "Sonic"
+ },
+ {
+  "date": "2026-12-12T14:04:59Z",
+  "type": "added",
+  "slug": "monad",
+  "name": "Monad"
+ },
+ {
   "date": "2026-12-12T09:55:04Z",
   "type": "added",
   "slug": "sei",

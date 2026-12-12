@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.1122",
- "generated_at": "2026-12-12T11:22:24Z",
+ "dataset_version": "2026-12-12.1404",
+ "generated_at": "2026-12-12T14:04:59Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -6154,6 +6154,59 @@
    ]
   },
   {
+   "slug": "monad",
+   "name": "Monad",
+   "vendor": "Category Labs / Monad Foundation",
+   "category": "crypto",
+   "website": "https://www.monad.xyz/",
+   "summary": "Not yet: Monad plans to let existing accounts add ML-DSA or SLH-DSA post-quantum keys in Q1 2027, keeping the same address, balance and DeFi positions, and to move consensus to a quantum-resistant design in the first half of 2027. Nothing is live, and users have nothing to do now.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA and SLH-DSA account keys; consensus algorithm not named",
+    "since": "",
+    "scope": "User accounts ('Flexible Account Authentication', Q1 2027); consensus ('Quantum Cadence', H1 2027)",
+    "notes": "Reported by Crypto Briefing (Dec 10, 2026), citing The Block: a proposal, MIP-24, slated for January 2027, would add a precompile to verify these signatures; simulations with 200 validators suggest about 200 ms finality. Research and proposal stage, no live implementation. No Monad post found.",
+    "announced": "2026-12-10",
+    "target": "Accounts Q1 2027; consensus H1 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Once account upgrades ship, you'd add a post-quantum key to your existing address in a supporting wallet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Monad plans post-quantum accounts and consensus upgrades for 2027",
+     "url": "https://cryptobriefing.com/monad-post-quantum-accounts-consensus-2027/",
+     "publisher": "Crypto Briefing (citing The Block)",
+     "date": "2026-12-10",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "No first-party Monad or Category Labs post found by search Dec 12. Aug 2026 key-rotation MIP (Upgradeable Account Authentication) is the precursor. Recheck for MIP-24 in January 2027.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Monad: plans ML-DSA and SLH-DSA keys for existing accounts in Q1 2027, keeping addresses, and quantum-resistant consensus in the first half of 2027. Reported, not yet confirmed by Monad; nothing live."
+  },
+  {
    "slug": "monero",
    "name": "Monero (XMR)",
    "vendor": "Monero project",
@@ -8881,6 +8934,59 @@
    },
    "lead": "auth",
    "change_note": "Solana launched a 62-member Post-Quantum Working Group (Coinbase, Mastercard, Stripe, Circle, Tether and others), whose members committed to upgrading their cryptography by March 31, 2027."
+  },
+  {
+   "slug": "sonic",
+   "name": "Sonic",
+   "vendor": "Sonic Labs",
+   "category": "crypto",
+   "website": "https://www.soniclabs.com/",
+   "summary": "Not yet: Sonic plans a network upgrade in Q1 2027 that gives validators post-quantum keys, with a grace period accepting both kinds of signature before old ones stop counting for consensus. User accounts come later with no date, upgrading to smart accounts that keep the same address. Users have nothing to do now.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named (post-quantum signatures plus a fallback on a different cryptographic approach)",
+    "since": "",
+    "scope": "Validator consensus signatures (Q1 2027 target); user accounts via smart-account upgrade (later, no date)",
+    "notes": "Sonic Labs' Dec 10, 2026 roadmap: validators switch keys without re-registering or moving stake; a grace period accepts both signature types, then old signatures are no longer accepted for consensus. A benchmark testnet is also targeted for Q1 2027. Users will be able to revoke their original key after upgrading. Apps that check signatures themselves may need contract updates. Designs and dates may change.",
+    "announced": "2026-12-10",
+    "target": "Validators Q1 2027; accounts later (no date)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Users: nothing to do now; no account migration is required. Validators: prepare to add post-quantum keys at the Q1 2027 upgrade, before the grace period ends. Developers whose contracts verify signatures should plan updates.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Sonic's Post-Quantum Roadmap: What Changes and When",
+     "url": "https://www.soniclabs.com/blog/sonics-post-quantum-roadmap-what-changes-and-when",
+     "publisher": "Sonic Labs",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Sonic Labs' own Dec 10 roadmap via WebFetch Dec 12. No algorithm named; grace-period length not stated. Earlier Apr 20 post on signature swaps not cited.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Sonic: a Q1 2027 upgrade gives validators post-quantum keys, with a grace period before old signatures stop counting; user accounts upgrade later, keeping their address. No algorithm named yet."
   },
   {
    "slug": "starknet",
