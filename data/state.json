@@ -1,8 +1,8 @@
 {
- "hash": "d468e13e155a5d6284673896e42776e121bb30825b66595ab81dfde9739793a2",
- "built_at": "2026-12-12T14:04:59Z",
- "dataset_version": "2026-12-12.1404",
- "data_changed_at": "2026-12-12T14:04:59Z",
+ "hash": "53849a486cd14fb500855ba994151df95024b5fdab1e7e93b07f562e222fff9b",
+ "built_at": "2026-12-12T14:21:02Z",
+ "dataset_version": "2026-12-12.1421",
+ "data_changed_at": "2026-12-12T14:21:02Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -711,6 +711,13 @@
    "certs": "unknown",
    "verified": "2026-12-08"
   },
+  "neon": {
+   "name": "Neon",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "none",
+   "verified": "2026-12-12"
+  },
   "netlify": {
    "name": "Netlify",
    "transport": "on",
@@ -1088,6 +1095,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "ubuntu": {
+   "name": "Ubuntu",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "upbit": {
    "name": "Upbit",

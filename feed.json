@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.1404",
- "generated_at": "2026-12-12T14:04:59Z",
+ "dataset_version": "2026-12-12.1421",
+ "generated_at": "2026-12-12T14:21:02Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -6569,6 +6569,59 @@
    "change_note": "Neo set out a post-quantum Smart Account plan, UOV preferred with ML-DSA-65 backup; first consensus changes open for review (Dec 8), no mainnet date."
   },
   {
+   "slug": "neon",
+   "name": "Neon",
+   "vendor": "Neon (Databricks)",
+   "category": "developer",
+   "website": "https://neon.com/",
+   "summary": "Partly: every public Neon endpoint, including Postgres on every version, now prefers hybrid post-quantum key exchange with no setup. You only get it if your database client supports it (for example libpq on OpenSSL 3.5+, Go 1.24+ or Node 24.5+); older clients fall back to classical encryption, and certificates are still classical ECDSA P-384.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (TLS 1.3)",
+    "since": "2026-12",
+    "scope": "All public endpoints: Postgres (every version, via Neon's proxy), serverless driver over HTTP and WebSocket, Data API, Managed Better Auth, Functions, AI Gateway, Object Storage, telemetry; S3 connections in every region",
+    "notes": "Neon's Dec 10, 2026 post. Client support: libpq/psycopg need OpenSSL 3.5+; Go pgx 1.24+ (default); Node pg 24.5+; Java JDK 27 or Oracle JDK 25.0.5+; Rust tokio-postgres with rustls + aws-lc-rs; .NET Npgsql follows the OS (OpenSSL 3.5 on Linux, off by default on Windows). Older clients use classical X25519; TLS 1.2 is still accepted.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "ECDSA P-384",
+    "since": "",
+    "scope": "Server certificates",
+    "notes": "Short-lived ECDSA P-384 certificates; Neon notes public CAs don't offer post-quantum certificates yet.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update your client so it can negotiate X25519MLKEM768 (for example OpenSSL 3.5+ for libpq, Go 1.24+, Node 24.5+). Neon recommends sslmode=verify-full, sslrootcert=system, channel_binding=require and ssl_min_protocol_version=TLSv1.3; check the key exchange group in your TLS library's debug output, since pg_stat_ssl shows only the proxy-to-database leg.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum TLS for Postgres",
+     "url": "https://neon.com/blog/post-quantum-tls-for-postgres",
+     "publisher": "Neon",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Neon's own post via WebFetch Dec 12. Start date not stated (since set to post month).",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Neon: every public endpoint, Postgres included on all versions, now prefers hybrid X25519MLKEM768 with no setup; clients need support (e.g. OpenSSL 3.5+, Go 1.24+, Node 24.5+), and certificates stay ECDSA P-384."
+  },
+  {
    "slug": "netlify",
    "name": "Netlify",
    "vendor": "Netlify",
@@ -9968,6 +10021,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "ubuntu",
+   "name": "Ubuntu",
+   "vendor": "Canonical",
+   "category": "operating-systems",
+   "website": "https://ubuntu.com/",
+   "summary": "Partly: Canonical says Ubuntu 26.04 LTS already ships post-quantum support. For Ubuntu 24.04 LTS, a test-only package archive (opened Dec 11, 2026) brings OpenSSL 3.5, which adds ML-KEM, ML-DSA and SLH-DSA and prefers hybrid X25519MLKEM768 for TLS 1.3; it isn't meant for production yet. OpenSSH 10 and GnuTLS are planned within six months.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 by default in OpenSSL 3.5 (also SecP256r1MLKEM768, SecP384r1MLKEM1024)",
+    "since": "",
+    "scope": "Ubuntu 26.04 LTS: ships post-quantum support. Ubuntu 24.04 LTS: opt-in early test PPA ppa:canonical-foundations/noble-pq with OpenSSL 3.5. 22.04 LTS: similar PPA planned.",
+    "notes": "Canonical Foundations Team, Ubuntu Discourse, Dec 11, 2026: early open testing preview, non-production systems only. Over the next six months it plans OpenSSH 10 and GnuTLS (with leancrypto) in the PPA, then general availability on 24.04 first via noble-backports and later the main archive via an SRU.",
+    "announced": "2026-12-11",
+    "target": "24.04: noble-backports, then main archive (no date)"
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA, SLH-DSA (OpenSSL 3.5)",
+    "since": "",
+    "scope": "Available to applications through OpenSSL 3.5 (26.04, or the 24.04 test PPA); not used by default for package or boot signing",
+    "notes": "Library support only; Canonical's post doesn't describe post-quantum signatures for APT repositories or secure boot.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Ubuntu 26.04 LTS: keep updated. Ubuntu 24.04 LTS, test machines only: sudo add-apt-repository ppa:canonical-foundations/noble-pq, then sudo apt update and sudo apt upgrade. Don't use the PPA on production systems yet.",
+   "min_version": "Ubuntu 26.04 LTS (or 24.04 with the test PPA)",
+   "sources": [
+    {
+     "title": "Early preview: Post-quantum cryptography PPA for Ubuntu 24.04 LTS (Noble)",
+     "url": "https://discourse.ubuntu.com/t/early-preview-post-quantum-cryptography-ppa-for-ubuntu-24-04-lts-noble/93084",
+     "publisher": "Ubuntu Discourse (Canonical Foundations Team)",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Read the Dec 11 Discourse announcement via WebFetch Dec 12. 26.04 details (default groups, OpenSSL version) not checked separately; only 'already ships post-quantum support' from the post.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Ubuntu: 26.04 LTS ships post-quantum support, and a test-only PPA brings OpenSSL 3.5 (ML-KEM, ML-DSA, SLH-DSA, hybrid X25519MLKEM768 by default) to 24.04 LTS; OpenSSH 10 and GnuTLS planned within six months."
   },
   {
    "transport": {
