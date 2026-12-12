@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "tezos",
+  "name": "Tezos"
+ },
+ {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "tangem",
+  "name": "Tangem"
+ },
+ {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "lastpass",
+  "name": "LastPass"
+ },
+ {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "hostinger",
+  "name": "Hostinger"
+ },
+ {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "geotab",
+  "name": "Geotab"
+ },
+ {
+  "date": "2026-12-12T00:29:26Z",
+  "type": "added",
+  "slug": "bittensor",
+  "name": "Bittensor (TAO)"
+ },
+ {
   "date": "2026-12-11T16:13:47Z",
   "type": "added",
   "slug": "elevenlabs",

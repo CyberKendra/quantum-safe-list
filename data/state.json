@@ -1,8 +1,8 @@
 {
- "hash": "6a83a1fd1c418a177e95fef03abadd1fedf495262aa2ebe7352e571531902e9b",
- "built_at": "2026-12-11T16:13:47Z",
- "dataset_version": "2026-12-11.1613",
- "data_changed_at": "2026-12-11T16:13:47Z",
+ "hash": "347a89dedabed6377358773c384001b51e833906b4e2477d825acd52135eb3e6",
+ "built_at": "2026-12-12T00:29:26Z",
+ "dataset_version": "2026-12-12.0029",
+ "data_changed_at": "2026-12-12T00:29:26Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -137,6 +137,13 @@
    "certs": "unknown",
    "verified": "2026-12-08"
   },
+  "bittensor": {
+   "name": "Bittensor (TAO)",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
   "bitwarden": {
    "name": "Bitwarden",
    "transport": "partial",
@@ -156,7 +163,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-12"
   },
   "boringssl": {
    "name": "BoringSSL",
@@ -410,6 +417,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "geotab": {
+   "name": "Geotab",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
   "github": {
    "name": "GitHub",
    "transport": "on",
@@ -501,6 +515,13 @@
    "certs": "unknown",
    "verified": "2026-12-05"
   },
+  "hostinger": {
+   "name": "Hostinger",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "announced",
+   "verified": "2026-12-12"
+  },
   "hugging-face": {
    "name": "Hugging Face",
    "transport": "on",
@@ -570,6 +591,13 @@
    "auth": "optin",
    "certs": "optin",
    "verified": "2026-12-04"
+  },
+  "lastpass": {
+   "name": "LastPass",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "le-vpn": {
    "name": "Le VPN",
@@ -653,7 +681,7 @@
    "transport": "on",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-12"
   },
   "neo": {
    "name": "Neo",
@@ -949,6 +977,13 @@
    "certs": "none",
    "verified": "2026-12-04"
   },
+  "tangem": {
+   "name": "Tangem",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
+  },
   "tangled": {
    "name": "Tangled",
    "transport": "unknown",
@@ -969,6 +1004,13 @@
    "auth": "announced",
    "certs": "none",
    "verified": "2026-12-10"
+  },
+  "tezos": {
+   "name": "Tezos",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-12"
   },
   "thales": {
    "name": "Thales Luna HSMs",

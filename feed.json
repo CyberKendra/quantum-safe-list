@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-11.1613",
- "generated_at": "2026-12-11T16:13:47Z",
+ "dataset_version": "2026-12-12.0029",
+ "generated_at": "2026-12-12T00:29:26Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1209,6 +1209,66 @@
    "change_note": "Bithumb plans a phased ML-KEM and ML-DSA rollout with Aton across its exchange; no dates (reported Dec 8)."
   },
   {
+   "slug": "bittensor",
+   "name": "Bittensor (TAO)",
+   "vendor": "Opentensor Foundation",
+   "category": "crypto",
+   "website": "https://bittensor.com/",
+   "summary": "Partly: TAO holders can already use post-quantum wallet signatures if they choose, and on Dec 17, 2026 all the keys that produce and finalize Bittensor's blocks move to post-quantum cryptography. Ordinary accounts stay classical unless the holder switches.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "Wallets: ML-DSA-65, Falcon-512/1024. Consensus authorities: ML-DSA-44/65/87 or SLH-DSA-SHAKE-128s supported",
+    "since": "2026-11",
+    "scope": "Holder wallets (opt-in, no address change); block production and finality keys from Dec 17, 2026",
+    "notes": "Opentensor Foundation on X, Dec 10, 2026: the V500 upgrade has been live on mainnet since Dec 10, and on Dec 17 all block-producing and finalizing keys move to post-quantum cryptography; node operators must run v501 before Dec 17, 22:00 UTC; no action for holders. Post-quantum wallet signatures launched Nov 11, 2026 (per Blockonomi). Per Blockonomi, an emergency mechanism can restrict classical-signature transfers if they become vulnerable. Which algorithm the Dec 17 switch uses isn't stated.",
+    "announced": "2026-12-10",
+    "target": "Consensus keys switch Dec 17, 2026"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Holders: nothing required, but you can move to a post-quantum wallet signature (ML-DSA-65 or Falcon) without changing address. Node operators: update to v501 before Dec 17, 22:00 UTC.",
+   "min_version": "Subtensor v501 (nodes)",
+   "sources": [
+    {
+     "title": "Opentensor Foundation on X: chain-level post-quantum switch on Dec 17",
+     "url": "https://x.com/opentensor/status/2131169502431965373",
+     "publisher": "Opentensor Foundation (X)",
+     "date": "2026-12-10",
+     "first_party": true
+    },
+    {
+     "title": "The V500 Upgrade: Post-Quantum Key Migration, PQ Consensus",
+     "url": "https://www.bittensor.com/releases/v500-upgrade",
+     "publisher": "Bittensor",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "X post and reply read in browser Dec 12. V500 page body not readable (metadata only). Wallet launch date and algorithms from Blockonomi Dec 11 (not cited). Recheck after Dec 17; consider auth 'partial'.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Bittensor: holders can opt into post-quantum wallet signatures now, and all block-producing and finalizing keys move to post-quantum cryptography on Dec 17; node operators need v501 by Dec 17, 22:00 UTC."
+  },
+  {
    "slug": "bitwarden",
    "name": "Bitwarden",
    "vendor": "Bitwarden Inc.",
@@ -1357,7 +1417,7 @@
     "announced": "2026-12-03",
     "target": "Testnet tools around January 2027; no mainnet date",
     "scope": "Phase 0: verification tools for post-quantum smart accounts (ERC-4337). Phase 2: opt-in post-quantum keys for existing accounts, keeping the same address (needs a hard fork). Phase 3: validator votes and other verification (research).",
-    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions."
+    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions. Dec 11, 2026 (Blockchain.News; BNB Chain's own post not found): BNB Chain demonstrated an ERC-4337 smart-contract wallet that sent BNB with ML-DSA-44 or SLH-DSA-SHA-128s signatures, checked by built-in BSC verifiers (precompiles 0x71 and 0x72), without a hard fork or new address format. Whether it ran on mainnet or testnet isn't stated."
    },
    "action_needed": false,
    "steps": "Nothing to do now. BNB Chain says you don't need to move funds or change wallets; post-quantum protection will be opt-in once supported wallets are available.",
@@ -1376,11 +1436,18 @@
      "publisher": "BNB Chain",
      "date": "2026-05-14",
      "first_party": true
+    },
+    {
+     "title": "BNB Chain post-quantum wallet demo",
+     "url": "https://blockchain.news/news/bnb-chain-post-quantum-wallet-demo",
+     "publisher": "Blockchain.News",
+     "date": "2026-12-11",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report.",
-   "verified": "2026-12-04",
+   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found).",
+   "verified": "2026-12-12",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -1391,7 +1458,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "auth",
+   "change_note": "BNB Chain demonstrated a post-quantum ERC-4337 wallet sending BNB with ML-DSA-44 or SLH-DSA signatures via built-in verifiers, no hard fork (reported Dec 11; network not stated). Users still have nothing to turn on."
   },
   {
    "slug": "boringssl",
@@ -3710,6 +3778,59 @@
    ]
   },
   {
+   "slug": "geotab",
+   "name": "Geotab",
+   "vendor": "Geotab",
+   "category": "cloud-apps",
+   "website": "https://www.geotab.com/",
+   "summary": "Partly, by its own account: Geotab says its MyGeotab web portals and sign-in services support hybrid post-quantum key exchange today, with nothing to turn on. Its GO9 and GO10 trackers' link to the cloud isn't stated as post-quantum; it plans all cloud and gateway connections through 2027.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768",
+    "since": "",
+    "scope": "MyGeotab web portals and authentication services. Not stated: GO9/GO10 device-to-cloud links, cameras, asset trackers, Keyless.",
+    "notes": "Geotab's Dec 11, 2026 readiness notice: expanding hybrid post-quantum encryption to all cloud and gateway endpoints through 2027; devices are built for over-the-air cryptographic upgrades, no dates. GO9/GO10 use per-device AES-256.",
+    "announced": "",
+    "target": "All cloud and gateway endpoints through 2027"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Geotab says its *.geotab.com portals don't chain to ECDSA P-256 CAs, so Chrome's March 15, 2027 change doesn't affect them; it is tracking Merkle Tree Certificates.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing urgent. Geotab asks customers to keep automatic over-the-air updates on for browsers, mobile apps and devices.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Geotab Details Post-Quantum Readiness Across Its Fleet Platform and Connected Devices",
+     "url": "https://www.prnewswire.com/news-releases/geotab-details-post-quantum-readiness-across-its-fleet-platform-and-connected-devices-302963984.html",
+     "publisher": "Geotab (PR Newswire)",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Company's own release only; full notice at geotab.com/security not read. Not independently tested.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Geotab: says its MyGeotab portals and sign-in support hybrid X25519MLKEM768 today; GO9/GO10 tracker cloud links aren't stated as post-quantum, and all connections are planned through 2027."
+  },
+  {
    "slug": "github",
    "name": "GitHub",
    "vendor": "GitHub (Microsoft)",
@@ -4697,6 +4818,59 @@
    "change_note": "Added Grok: xAI launched a post-quantum migration template in Grok Build (Dec 4); its own services' status is not stated."
   },
   {
+   "slug": "hostinger",
+   "name": "Hostinger",
+   "vendor": "Hostinger",
+   "category": "web-infrastructure",
+   "website": "https://www.hostinger.com/",
+   "summary": "Partly: sites on Hostinger CDN have used hybrid post-quantum key exchange since November 2025, and the CDN-to-server link and hostinger.com login, dashboard and webmail now do too. Email, SSH, FTP and sites not on the CDN don't yet; Hostinger plans the rest by the end of 2027.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (TLS 1.3)",
+    "since": "2025-11",
+    "scope": "Live: visitor-to-CDN (since Nov 2025), CDN-to-hosting server (Dec 2026), hostinger.com, dashboard, login and webmail. Not yet: email, SSH, FTP, sites served directly without the CDN.",
+    "notes": "Hostinger's Dec 4, 2026 post (updated Dec 7). Plan: hosting and internal connections, single sign-on and stored-data keys by June 30, 2027; all remaining systems by Dec 31, 2027. Older browsers fall back to classical TLS 1.3.",
+    "announced": "",
+    "target": "Hosting by Jun 30, 2027; everything by Dec 31, 2027"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "SSH keys, certificates, email signing",
+    "notes": "Planned by Sep 30, 2027 where post-quantum options exist; Hostinger notes no post-quantum option exists yet for public certificates, DNSSEC or email signing.",
+    "announced": "",
+    "target": "Sep 30, 2027"
+   },
+   "action_needed": true,
+   "steps": "Turn on Hostinger CDN to give visitors post-quantum key exchange now; check for X25519MLKEM768 in your browser's developer tools security panel. VPS users manage their own software: use OpenSSL 3.5+ for TLS and OpenSSH 9.9+ for SSH.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Where Hostinger stands on post-quantum encryption",
+     "url": "https://www.hostinger.com/blog/post-quantum-encryption/",
+     "publisher": "Hostinger",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Hostinger's own post (Dec 4, updated Dec 7) via WebFetch.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Hostinger: hybrid X25519MLKEM768 on its CDN since November 2025, now also CDN-to-server and hostinger.com login and webmail; email, SSH, FTP and non-CDN sites follow, with everything due by Dec 31, 2027."
+  },
+  {
    "slug": "hugging-face",
    "name": "Hugging Face",
    "vendor": "Hugging Face",
@@ -5287,6 +5461,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "lastpass",
+   "name": "LastPass",
+   "vendor": "LastPass",
+   "category": "password-managers",
+   "website": "https://www.lastpass.com/",
+   "summary": "Partly: LastPass says connections to its websites already use post-quantum cryptography alongside classical encryption, with nothing to turn on. It doesn't name the algorithm or give dates for the rest; vaults are encrypted with AES-256.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Not named (post-quantum alongside classical)",
+    "since": "",
+    "scope": "Connections to LastPass websites",
+    "notes": "LastPass's Dec 4, 2026 post. It says it is accelerating its plans, inventorying products and asking vendors for their plans; no dates. Apps and other connections not stated.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Keep apps and browsers updated, and ignore unsolicited messages about 'quantum-safe' products; LastPass never asks for your master password.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Embracing Post-Quantum Security",
+     "url": "https://blog.lastpass.com/posts/embracing-post-quantum-security",
+     "publisher": "LastPass",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Read LastPass's own post via WebFetch. Algorithm not named; not independently tested.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added LastPass: says connections to its websites already use post-quantum cryptography alongside classical encryption; no algorithm named and no dates for the rest."
   },
   {
    "slug": "le-vpn",
@@ -6011,13 +6238,13 @@
    "vendor": "Mullvad VPN AB",
    "category": "vpn",
    "website": "https://mullvad.net",
-   "summary": "Yes for the tunnel: Mullvad's apps use quantum-resistant WireGuard tunnels by default on all platforms, so you only need to keep the app updated.",
+   "summary": "Yes: Mullvad's apps use quantum-resistant WireGuard tunnels by default on all platforms, now combining ML-KEM-1024 with HQC-256 so an attacker would have to break both. Mullvad Browser and the mullvad.net website also use post-quantum key exchange. Just keep the app updated.",
    "transport": {
     "status": "on",
-    "algorithm": "ML-KEM combined with a second KEM (Classic McEliece on desktop as of 2025.2; Android replaced Classic McEliece with HQC in 2025) to negotiate a WireGuard preshared key on top of the normal key exchange",
+    "algorithm": "ML-KEM-1024 combined with HQC-256 to negotiate a WireGuard preshared key on top of the normal key exchange (earlier desktop versions paired ML-KEM with Classic McEliece)",
     "since": "2025-01-09",
-    "scope": "WireGuard in the Mullvad apps on Windows, macOS, Linux, Android and iOS. Desktop default since 2025.2 (Windows was the last desktop platform); Android default from 2025.8 (beta 2025-09-15); Mullvad says all apps on all platforms default to it as of its 2025 review. OpenVPN removed from desktop on 2026-01-15. Manual WireGuard configs need the separate mullvad-upgrade-tunnel tool.",
-    "notes": "Available opt-in on all platforms since 2023-2024 (iOS 2024-08-30); Kyber replaced by ML-KEM (FIPS 203) in 2024-2025. Exact date it became default on iOS not found.",
+    "scope": "WireGuard in the Mullvad apps on Windows, macOS, Linux, Android and iOS. Desktop default since 2025.2 (Windows was the last desktop platform); Android default from 2025.8 (beta 2025-09-15); Mullvad says all apps on all platforms default to it as of its 2025 review. OpenVPN removed from desktop on 2026-01-15. Manual WireGuard configs need the separate mullvad-upgrade-tunnel tool. Also: Mullvad Browser uses post-quantum key exchange by default with servers that offer it, and mullvad.net's web servers offer it to modern browsers (algorithm not named).",
+    "notes": "Available opt-in on all platforms since 2023-2024 (iOS 2024-08-30); Kyber replaced by ML-KEM (FIPS 203) in 2024-2025. Exact date it became default on iOS not found. Mullvad's Dec 7, 2026 post names ML-KEM-1024 + HQC-256 for the apps and doesn't mention Classic McEliece.",
     "announced": "",
     "target": ""
    },
@@ -6031,9 +6258,16 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Update to a current app (desktop 2025.2 or later, Android 2025.8 or later) and check Settings > VPN settings > WireGuard settings > Quantum-resistant tunnel is On.",
+   "steps": "Keep the app updated and check Settings > VPN settings > WireGuard settings > Quantum-resistant tunnel is On (it's on by default). Static WireGuard configs need Mullvad's separate guide.",
    "min_version": "Desktop 2025.2; Android 2025.8",
    "sources": [
+    {
+     "title": "The new post-quantum guidance",
+     "url": "https://mullvad.net/en/blog/the-new-post-quantum-guidance",
+     "publisher": "Mullvad VPN",
+     "date": "2026-12-07",
+     "first_party": true
+    },
     {
      "title": "Quantum-resistant tunnels are now the default on desktop",
      "url": "https://mullvad.net/blog/2025/1/9/quantum-resistant-tunnels-are-now-the-default-on-desktop",
@@ -6071,8 +6305,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Default-on across all platforms is stated in Mullvad's 2025 review; iOS default release date not individually confirmed. Algorithm pairing differs by platform/version (Classic McEliece vs HQC alongside ML-KEM); desktop HQC switch not verified.",
-   "verified": "2026-12-04",
+   "internal_notes": "Default-on across all platforms is stated in Mullvad's 2025 review; iOS default release date not individually confirmed. Algorithm pairing differs by platform/version (Classic McEliece vs HQC alongside ML-KEM); desktop HQC switch not verified. Dec 12: Dec 7 post says ML-KEM-1024 + HQC-256; Classic McEliece removal on desktop not confirmed.",
+   "verified": "2026-12-12",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -6083,7 +6317,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "transport",
+   "change_note": "Mullvad's apps now pair ML-KEM-1024 with HQC-256 for post-quantum tunnels, on by default everywhere; Mullvad Browser and mullvad.net also use post-quantum key exchange."
   },
   {
    "slug": "neo",
@@ -8813,6 +9048,59 @@
    "lead": ""
   },
   {
+   "slug": "tangem",
+   "name": "Tangem",
+   "vendor": "Tangem",
+   "category": "crypto",
+   "website": "https://tangem.com/",
+   "summary": "Not yet for users: Tangem says it tested an Ethereum smart contract that needs two signatures per transfer, one from the Tangem card and one post-quantum signature made on the phone, with a 1 USDC mainnet test on Dec 10, 2026. It will reach all card generations in an app update with no date.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Classical card signature plus a post-quantum phone signature ('Quantum Bridge'; algorithm not named)",
+    "since": "",
+    "scope": "Ethereum first, other networks later; all Tangem card generations via app update",
+    "notes": "Tangem's Dec 11, 2026 press release as reported by crypto.news: a smart contract checks both signatures, so a stolen classical key alone can't move funds. A 1 USDC transfer on Ethereum mainnet on Dec 10 tested it. No app update date; algorithm not disclosed.",
+    "announced": "2026-12-11",
+    "target": "Upcoming app update; no date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet; wait for Tangem's app update. No new card is needed, Tangem says.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Tangem post-quantum Ethereum wallet protection",
+     "url": "https://crypto.news/tangem-ethereum-post-quantum-wallet-protection/",
+     "publisher": "crypto.news (reporting Tangem's press release)",
+     "date": "2026-12-11",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Tangem's own release not found online; crypto.news only. Algorithm not named.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Tangem: it tested a two-signature Ethereum contract (card plus post-quantum phone signature) with a 1 USDC mainnet transfer on Dec 10; an app update for all cards has no date."
+  },
+  {
    "slug": "tangled",
    "name": "Tangled",
    "vendor": "Tangled",
@@ -8997,6 +9285,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Teleport's roadmap now shows its post-quantum signature suite in development for Nov 2026 to Jan 2027; hybrid ML-KEM key exchange stays on by default."
+  },
+  {
+   "slug": "tezos",
+   "name": "Tezos",
+   "vendor": "Tezos community",
+   "category": "crypto",
+   "website": "https://tezos.com/",
+   "summary": "Not yet: a Dec 7, 2026 draft proposal would let existing Tezos accounts add post-quantum keys (ML-DSA, FAEST or SLH-DSA) plus an emergency hash-based rescue key, and create new post-quantum 'tza' accounts. It comes with a future protocol amendment; nothing is live.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA, FAEST or SLH-DSA account keys; LMS hash-based rescue key",
+    "since": "",
+    "scope": "User accounts (stateful accounts / keyrings); later Tezos X, consensus and the DAL",
+    "notes": "Draft TZIP (MR 228) previewed on the Tezos Agora forum, Dec 7, 2026: existing accounts can upgrade to a keyring holding post-quantum keys; a seed-derived LMS rescue key lets owners move funds if a scheme is deprecated; new 'tza' accounts are post-quantum from creation (new addresses). L1 protocol proposal V brings it to mainnet; no date in the draft. Early draft, subject to change.",
+    "announced": "2026-12-07",
+    "target": "Protocol proposal V; no date given"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet; it's a draft proposal. Once adopted, upgrading an account will be up to the owner.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Stateful accounts and the post-quantum (PQAI) rollout",
+     "url": "https://forum.tezosagora.org/t/stateful-accounts-andf-the-post-quantum-pqai-rollout/7287",
+     "publisher": "Tezos Agora forum",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Draft by murbard on Agora (read via WebFetch). Reported early-2027 target (crypto.news Dec 11) not independently read; not cited. Draft doesn't say if keyring upgrade keeps the address.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Tezos: a Dec 7 draft proposal lets accounts add ML-DSA, FAEST or SLH-DSA keys plus an LMS rescue key, arriving with a future protocol amendment. Nothing live yet."
   },
   {
    "slug": "thales",
