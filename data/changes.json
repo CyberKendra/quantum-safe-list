@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-12T07:27:35Z",
+  "type": "added",
+  "slug": "x-layer",
+  "name": "X Layer (OKX)"
+ },
+ {
   "date": "2026-12-12T06:17:09Z",
   "type": "added",
   "slug": "near-protocol",

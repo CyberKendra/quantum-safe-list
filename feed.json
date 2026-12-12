@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0617",
- "generated_at": "2026-12-12T06:17:09Z",
+ "dataset_version": "2026-12-12.0727",
+ "generated_at": "2026-12-12T07:27:35Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -10201,6 +10201,66 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "x-layer",
+   "name": "X Layer (OKX)",
+   "vendor": "OKX",
+   "category": "crypto",
+   "website": "https://www.okx.com/xlayer",
+   "summary": "Not yet on mainnet: X Layer, OKX's blockchain, now verifies ML-DSA-65 and SLH-DSA post-quantum signatures on its test network, with a developer kit and a test page for trying post-quantum wallets. Mainnet funds are unaffected and nobody has anything to do; upgrades for existing accounts and post-quantum keys in OKX Wallet are planned with no dates.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-65 and SLH-DSA (precompiled contracts)",
+    "since": "",
+    "scope": "Testnet only: signature verification, SDK and a test page for post-quantum test wallets. Planned: phased upgrades for existing accounts, native post-quantum keys in OKX Wallet, dApp support.",
+    "notes": "Reported by TokenPost (Dec 11, 2026) and Crypto Briefing (Dec 12, 2026); neither links an X Layer or OKX post, and none was found. Mainnet users and assets are not affected. SLH-DSA variant not stated.",
+    "announced": "2026-12-11",
+    "target": "Mainnet and OKX Wallet: no dates given"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Developers can try the testnet SDK and test page; mainnet wallets and funds are unchanged.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "X Layer Opens Testnet Verification for Post-Quantum Signatures",
+     "url": "https://www.tokenpost.com/news/technology/73611",
+     "publisher": "TokenPost",
+     "date": "2026-12-11",
+     "first_party": false
+    },
+    {
+     "title": "X Layer enables post-quantum signature verification on testnet",
+     "url": "https://cryptobriefing.com/x-layer-post-quantum-signature-testnet/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-12",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "No first-party X Layer/OKX post found by search Dec 12. Crypto Briefing cites a Spark Finance X post as its source. Recheck for an official post, mainnet date and OKX Wallet support.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added X Layer (OKX): ML-DSA-65 and SLH-DSA signature checks are live on its testnet with a developer kit and test page; mainnet is unaffected, and account upgrades and OKX Wallet support have no dates."
   },
   {
    "slug": "x-money",
