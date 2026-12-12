@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-12T05:20:25Z",
+  "type": "added",
+  "slug": "filecoin",
+  "name": "Filecoin"
+ },
+ {
   "date": "2026-12-12T00:29:26Z",
   "type": "added",
   "slug": "tezos",

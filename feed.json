@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.0439",
- "generated_at": "2026-12-12T04:39:07Z",
+ "dataset_version": "2026-12-12.0520",
+ "generated_at": "2026-12-12T05:20:25Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3531,6 +3531,59 @@
    },
    "lead": "",
    "change_note": "Fastly: post-quantum key exchange now reaches customers' origin servers (Dec 3)."
+  },
+  {
+   "slug": "filecoin",
+   "name": "Filecoin",
+   "vendor": "Filecoin",
+   "category": "crypto",
+   "website": "https://filecoin.io/",
+   "summary": "Not yet: Filecoin plans to be fully quantum-safe by the end of 2027, starting with post-quantum accounts and signatures in early 2027, then consensus and storage proofs in late 2027, with old signatures retired by year end. No algorithm is named yet, and holders have nothing to do now.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named yet",
+    "since": "",
+    "scope": "User accounts and signatures (early 2027); consensus and storage proofs (late 2027); legacy signatures retired (end of 2027)",
+    "notes": "Filecoin's own X post, Dec 12, 2026: three steps to a fully quantum-safe network by the end of 2027; a more detailed roadmap comes in January; no action needed today and no known practical quantum attack on the network.",
+    "announced": "2026-12-12",
+    "target": "Accounts early 2027; full network end of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Watch for Filecoin's detailed roadmap in January 2027 and its guidance on moving to post-quantum accounts.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Filecoin on X: the plan to be fully quantum safe by the end of 2027",
+     "url": "https://x.com/Filecoin/status/2131557195594539170",
+     "publisher": "Filecoin (X)",
+     "date": "2026-12-12",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "X post read in browser Dec 12; it links a filecoin.io post 'Filecoin's Plan for Quantum Safety' that wasn't found by search (not opened). Algorithm not named. Recheck when the January roadmap lands.",
+   "verified": "2026-12-12",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Filecoin: plans post-quantum accounts and signatures in early 2027, consensus and storage proofs in late 2027, and retiring old signatures by the end of 2027. No algorithm named yet; details due in January."
   },
   {
    "slug": "fireblocks",
