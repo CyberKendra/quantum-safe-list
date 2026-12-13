@@ -1,8 +1,8 @@
 {
- "hash": "02d7bb3aeb8ff59ec180810fec4cb61c2eab9694962984fcb1b9be7319f83789",
- "built_at": "2026-12-13T04:33:28Z",
- "dataset_version": "2026-12-13.0433",
- "data_changed_at": "2026-12-13T04:33:28Z",
+ "hash": "b0c3b42c2454375ed65826a66cf32471475ad8a4b4c7c4f6afe0b8932a117cee",
+ "built_at": "2026-12-13T05:19:20Z",
+ "dataset_version": "2026-12-13.0519",
+ "data_changed_at": "2026-12-13T05:19:20Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -342,10 +342,10 @@
   },
   "digicert": {
    "name": "DigiCert",
-   "transport": "partial",
+   "transport": "on",
    "auth": "optin",
    "certs": "partial",
-   "verified": "2026-12-04"
+   "verified": "2026-12-13"
   },
   "digital-x": {
    "name": "Digital X (Korbit)",

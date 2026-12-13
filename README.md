@@ -106,7 +106,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
 | **Dash** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/dash?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://github.com/dashpay/platform/issues/6394) |
-| **DigiCert** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/digicert?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.digicert.com/blog/digicert-post-quantum-infrastructure-migration-plan) |
+| **DigiCert** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/digicert?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.digicert.com/news/nsa-call-to-accelerate-post-quantum-migration) |
 | **Digital X (Korbit)** | 🟡 Partly | Connections | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/digital-x?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://crypto.news/south-korea-crypto-exchanges-post-quantum-security/) |
 | **DigitalOcean** | 🟡 Partly | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/digitalocean?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.digitalocean.com/blog/post-quantum-cryptography-at-digitalocean) |
 | **Discord** | ⚪ Unknown | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/discord?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://daveprotocol.com/) |
@@ -379,6 +379,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 13, 2026: DigiCert: Connections 🟡 Partly → 🟢 Protected
 - Dec 13, 2026: Added Tempo
 - Dec 13, 2026: Added Oracle (Database, Java, Linux)
 - Dec 13, 2026: Added Mozilla Thunderbird
@@ -388,7 +389,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 13, 2026: Added Bybit
 - Dec 13, 2026: Added Azure Front Door
 - Dec 13, 2026: Added Azure App Service and Azure Functions
-- Dec 12, 2026: Added Cosmos (Cosmos SDK)
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -411,7 +411,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-13.0433). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-13.0519). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

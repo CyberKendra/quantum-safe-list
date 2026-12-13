@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-13T05:19:20Z",
+  "type": "status",
+  "slug": "digicert",
+  "name": "DigiCert",
+  "part": "transport",
+  "from": "partial",
+  "to": "on"
+ },
+ {
   "date": "2026-12-13T04:33:28Z",
   "type": "added",
   "slug": "tempo",
