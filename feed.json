@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-13.1203",
- "generated_at": "2026-12-13T12:03:13Z",
+ "dataset_version": "2026-12-13.1224",
+ "generated_at": "2026-12-13T12:24:30Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7531,6 +7531,66 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "nymvpn",
+   "name": "NymVPN",
+   "vendor": "Nym Technologies",
+   "category": "vpn",
+   "website": "https://nym.com/",
+   "summary": "Only if you switch it on: NymVPN's Fast mode can add a post-quantum layer (the Lewes Protocol) to its key exchange on every platform, but for now it's a toggle in Settings; Nym says it will become the default later. Anonymous (mixnet) mode isn't covered yet.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "Lewes Protocol: Noise-based post-quantum pre-shared key mixed into WireGuard-style key exchange (algorithm not named)",
+    "since": "2026-04-20",
+    "scope": "Fast mode (2-hop) on Android, iOS, Linux, macOS and Windows, from NymVPN v2026.7; not Anonymous (mixnet) mode",
+    "notes": "Nym's Apr 20, 2026 post: 'currently optional and must be toggled on'; to become the default 'following a short period in production' (no date). Mix-node links and the Sphinx packet format get post-quantum key exchange in later roadmap phases. Nym's 2025 roadmap names ML-KEM generally but the Lewes post doesn't say it uses it.",
+    "announced": "",
+    "target": "Default in Fast mode later (no date); mixnet in later phases"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update NymVPN to v2026.7 or later, use Fast mode, and turn on the post-quantum (Lewes Protocol) option in Settings. Anonymous mode isn't covered yet.",
+   "min_version": "v2026.7",
+   "sources": [
+    {
+     "title": "Introducing post-quantum keys for NymVPN",
+     "url": "https://nym.com/blog/lewes-protocol-post-quantum",
+     "publisher": "Nym",
+     "date": "2026-04-20",
+     "first_party": true
+    },
+    {
+     "title": "Future-proofing privacy: Nym's roadmap to post-quantum security",
+     "url": "https://nym.com/blog/nym-post-quantum-roadmap",
+     "publisher": "Nym",
+     "date": "2025-04-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read both Nym posts Dec 13. Watch suggested 'partial'; listed as optin because the only covered mode is off by default. v2026.10 notes (Jun 12) don't mention PQ; later default switch not found. Recheck for default.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added NymVPN: Fast mode can add post-quantum key exchange (Lewes Protocol) on all platforms from v2026.7, but users must switch it on in Settings; Anonymous (mixnet) mode isn't covered yet."
   },
   {
    "slug": "oasis",

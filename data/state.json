@@ -1,8 +1,8 @@
 {
- "hash": "e6908d30f33d43615bbe1a983350c98683136641ab9ef617d3944fcd7655d922",
- "built_at": "2026-12-13T12:03:13Z",
- "dataset_version": "2026-12-13.1203",
- "data_changed_at": "2026-12-13T12:03:13Z",
+ "hash": "3afee66b72a1651c08bfbe49ff5a9782dcca626f331532ad9e79aaa8ef3d1bec",
+ "built_at": "2026-12-13T12:24:30Z",
+ "dataset_version": "2026-12-13.1224",
+ "data_changed_at": "2026-12-13T12:24:30Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -822,6 +822,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "nymvpn": {
+   "name": "NymVPN",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-13"
   },
   "oasis": {
    "name": "Oasis",
