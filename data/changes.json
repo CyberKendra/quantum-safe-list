@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-13T04:33:28Z",
+  "type": "added",
+  "slug": "tempo",
+  "name": "Tempo"
+ },
+ {
+  "date": "2026-12-13T04:33:28Z",
+  "type": "added",
+  "slug": "oracle",
+  "name": "Oracle (Database, Java, Linux)"
+ },
+ {
+  "date": "2026-12-13T04:33:28Z",
+  "type": "added",
+  "slug": "thunderbird",
+  "name": "Mozilla Thunderbird"
+ },
+ {
   "date": "2026-12-13T02:12:16Z",
   "type": "status",
   "slug": "windows",

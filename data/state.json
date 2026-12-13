@@ -1,8 +1,8 @@
 {
- "hash": "800d76523a11c50958b2089ad2b9ccc638229c5def2ac4d36400d670cd5a9b46",
- "built_at": "2026-12-13T02:12:16Z",
- "dataset_version": "2026-12-13.0212",
- "data_changed_at": "2026-12-13T02:12:16Z",
+ "hash": "02d7bb3aeb8ff59ec180810fec4cb61c2eab9694962984fcb1b9be7319f83789",
+ "built_at": "2026-12-13T04:33:28Z",
+ "dataset_version": "2026-12-13.0433",
+ "data_changed_at": "2026-12-13T04:33:28Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -732,6 +732,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "thunderbird": {
+   "name": "Mozilla Thunderbird",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-13"
+  },
   "mullvad-vpn": {
    "name": "Mullvad VPN",
    "transport": "on",
@@ -843,6 +850,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "oracle": {
+   "name": "Oracle (Database, Java, Linux)",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-13"
   },
   "oraichain": {
    "name": "Oraichain",
@@ -1102,6 +1116,13 @@
    "auth": "announced",
    "certs": "none",
    "verified": "2026-12-10"
+  },
+  "tempo": {
+   "name": "Tempo",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-13"
   },
   "tezos": {
    "name": "Tezos",
