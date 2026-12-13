@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-13T09:13:38Z",
+  "type": "added",
+  "slug": "aiven",
+  "name": "Aiven"
+ },
+ {
   "date": "2026-12-13T07:10:03Z",
   "type": "added",
   "slug": "ctera",

@@ -1,8 +1,8 @@
 {
- "hash": "a107c420bc71b35e58d7f3fff16da013ede9fed445f79ea1eeaffaf8a3899b7a",
- "built_at": "2026-12-13T07:10:03Z",
- "dataset_version": "2026-12-13.0710",
- "data_changed_at": "2026-12-13T07:10:03Z",
+ "hash": "b91930a199ac501e560a59e318b150d3d0286c8e179390689d0f5738e3bbbaf5",
+ "built_at": "2026-12-13T09:13:38Z",
+ "dataset_version": "2026-12-13.0913",
+ "data_changed_at": "2026-12-13T09:13:38Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -24,6 +24,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-06"
+  },
+  "aiven": {
+   "name": "Aiven",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "none",
+   "verified": "2026-12-13"
   },
   "akamai": {
    "name": "Akamai",
@@ -282,7 +289,7 @@
    "transport": "on",
    "auth": "announced",
    "certs": "announced",
-   "verified": "2026-12-12"
+   "verified": "2026-12-13"
   },
   "cloudflare-zero-trust": {
    "name": "Cloudflare One (WARP client / Zero Trust)",

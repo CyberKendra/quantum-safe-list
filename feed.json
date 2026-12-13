@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-13.0710",
- "generated_at": "2026-12-13T07:10:03Z",
+ "dataset_version": "2026-12-13.0913",
+ "generated_at": "2026-12-13T09:13:38Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -230,7 +230,7 @@
    "transport": {
     "status": "partial",
     "algorithm": "Hybrid ML-KEM with P-384, P-256 or Curve25519 (TLS); hybrid ML-KEM + DH21 P-384 (IKEv2/IPsec between nodes)",
-    "since": "2026-Q3",
+    "since": "2026",
     "scope": "Client TLS to Aiven for Apache Kafka, Valkey, OpenSearch, ClickHouse and PostgreSQL; MySQL rolling out Dec 2026 to Jan 2027; node-to-node IPsec on new and maintained nodes since Dec 4, 2026",
     "notes": "Aiven's Dec 11, 2026 post: rollout began Q3 2026; 'Aiven still accepts classical algorithms, so your existing connections keep working'; clients should enable the strongest option they support. Older nodes with maintenance disabled still allow classical ffDH between nodes.",
     "announced": "",
