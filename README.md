@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-182-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2013%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-184-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2013%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
-Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **182 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
+Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **184 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 41 of 182 protect you by default today, 69 offer it partly or as an opt-in, 56 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 13, 2026.
+> **At a glance:** 41 of 184 protect you by default today, 71 offer it partly or as an opt-in, 56 have announced plans, and 16 have no confirmed post-quantum protection yet. Data last changed Dec 13, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -222,6 +222,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Netskope One (Next Gen SWG)** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/netskope?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.netskope.com/en/post-quantum-cryptography-support) |
 | **Node.js** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/nodejs?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://nodejs.org/en/blog/release/v24.5.0) |
 | **NordVPN** | 🟡 Off by default | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/nordvpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.nordvpn.com/hc/en-us/articles/30046321712529) |
+| **Norton VPN** | 🟡 Partly | Connections | VPNs | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/norton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://us.norton.com/blog/vpn/norton-vpn-july-2026-release-updates) |
 | **Notion** | ⚪ Unknown | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/notion?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.notion.com/Security) |
 
 ### O
@@ -321,6 +322,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Warpgate** | 🟢 Protected | Connections | Certificates, identity & keys | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/warpgate?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://github.com/warp-tech/warpgate/releases/tag/v0.32.0) |
 | **WhatsApp** | 🔵 Planned | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/whatsapp?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you) |
 | **Windows 11 and Windows Server** | 🟡 Off by default | Connections | Operating systems | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/windows?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389) |
+| **Windscribe** | 🟡 Off by default | Connections | VPNs | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/windscribe?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://windscribe.com/blog/post-quantum-vpn/) |
 | **WireGuard** | 🟡 Off by default | Connections | VPNs | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/wireguard?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.wireguard.com/protocol/) |
 | **wolfSSL** | 🟡 Off by default | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/wolfssl?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.wolfssl.com/hybrid-post-quantum-key-exchange-in-wolfssl-5-8-0/) |
 
@@ -379,6 +381,8 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 13, 2026: Added Windscribe
+- Dec 13, 2026: Added Norton VPN
 - Dec 13, 2026: DigiCert: Connections 🟡 Partly → 🟢 Protected
 - Dec 13, 2026: Added Tempo
 - Dec 13, 2026: Added Oracle (Database, Java, Linux)
@@ -387,8 +391,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 13, 2026: Added Pega Cloud (Pega Infinity)
 - Dec 13, 2026: Added Hedera
 - Dec 13, 2026: Added Bybit
-- Dec 13, 2026: Added Azure Front Door
-- Dec 13, 2026: Added Azure App Service and Azure Functions
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -411,7 +413,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-13.0519). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-13.0610). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

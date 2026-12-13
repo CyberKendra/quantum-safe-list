@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-13T06:10:39Z",
+  "type": "added",
+  "slug": "windscribe",
+  "name": "Windscribe"
+ },
+ {
+  "date": "2026-12-13T06:10:39Z",
+  "type": "added",
+  "slug": "norton-vpn",
+  "name": "Norton VPN"
+ },
+ {
   "date": "2026-12-13T05:19:20Z",
   "type": "status",
   "slug": "digicert",
