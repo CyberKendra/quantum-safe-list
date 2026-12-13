@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-13.0610",
- "generated_at": "2026-12-13T06:10:39Z",
+ "dataset_version": "2026-12-13.0710",
+ "generated_at": "2026-12-13T07:10:03Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2989,6 +2989,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Crossmint: plans a wallet safety switch for late December to early January, then post-quantum signers on Stellar in December and Solana and EVM chains in January 2027, with no address change. Nothing live yet."
+  },
+  {
+   "slug": "ctera",
+   "name": "CTERA",
+   "vendor": "CTERA Networks",
+   "category": "cloud-apps",
+   "website": "https://www.ctera.com/",
+   "summary": "Partly: CTERA says hybrid post-quantum (ML-KEM) key exchange is available now for file data moving over TLS between CTERA Portal and CTERA Edge Filer, FIPS mode included. It hasn't said whether it's on by default, and other parts of the platform aren't mentioned.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Hybrid ECDH + ML-KEM (parameter set not named)",
+    "since": "2026-12-09",
+    "scope": "TLS connections for CTERA Portal and CTERA Edge Filer (file data in transit)",
+    "notes": "CTERA's Dec 9, 2026 announcement, as published by VMblog: 'available now', works in FIPS mode; the PQC-enabled module is in NIST FIPS 140-3 validation, not yet validated. No versions given and no word on whether customers must enable it.",
+    "announced": "2026-12-09",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Ask CTERA support which Portal and Edge Filer versions include hybrid post-quantum TLS and whether it needs to be enabled, then update.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "CTERA Brings Hybrid PQC Protection to Enterprise File Data in Transit As NSA Urges Immediate Post-Quantum Transition",
+     "url": "https://vmblog.com/news/ctera-brings-hybrid-pqc-protection-to-enterprise-file-data-in-transit-as-nsa-urges-immediate-post-quantum-transition/",
+     "publisher": "VMblog",
+     "date": "2026-12-09",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "CTERA's own release not found by search Dec 13; VMblog article quotes CTO Aron Brand. Blocks & Files redirected to a bot paywall, not read. Default state unknown; status partial because only Portal/Edge Filer are named. Recheck for CTERA docs and versions.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added CTERA: hybrid ML-KEM key exchange is available now for file data in transit over TLS in CTERA Portal and Edge Filer, FIPS mode included; whether it is on by default is unclear."
   },
   {
    "slug": "dash",

@@ -1,8 +1,8 @@
 {
- "hash": "f62aae34d24ad0e2b09790b646baebc130a03e082f2c382f9e9d3e7dcd400b3e",
- "built_at": "2026-12-13T06:10:39Z",
- "dataset_version": "2026-12-13.0610",
- "data_changed_at": "2026-12-13T06:10:39Z",
+ "hash": "a107c420bc71b35e58d7f3fff16da013ede9fed445f79ea1eeaffaf8a3899b7a",
+ "built_at": "2026-12-13T07:10:03Z",
+ "dataset_version": "2026-12-13.0710",
+ "data_changed_at": "2026-12-13T07:10:03Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -332,6 +332,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-11"
+  },
+  "ctera": {
+   "name": "CTERA",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-13"
   },
   "dash": {
    "name": "Dash",
