@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-13.0913",
- "generated_at": "2026-12-13T09:13:38Z",
+ "dataset_version": "2026-12-13.1203",
+ "generated_at": "2026-12-13T12:03:13Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1633,7 +1633,7 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found).",
+   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12.",
    "verified": "2026-12-12",
    "logo_url": "",
    "certs": {
@@ -10947,6 +10947,59 @@
    },
    "lead": "transport",
    "change_note": "Vercel, Dec 3, 2026: certificates move to ECDSA P-384 on renewal, OIDC tokens to ML-DSA (no date); Node.js 20 or older needs an upgrade."
+  },
+  {
+   "slug": "verge",
+   "name": "Verge (XVG)",
+   "vendor": "Verge Currency",
+   "category": "crypto",
+   "website": "https://vergecurrency.com/",
+   "summary": "Not yet, but scheduled: Verge's v27.1.0 wallet adds post-quantum addresses and signatures that switch on at a set mainnet block (9,759,120), with staking moving to post-quantum proof of stake from block 9,780,000. Upgrading alone doesn't protect your coins: you then have to use 'Move legacy balance to PQ'.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Post-quantum digital signatures (scheme not named in the release notes)",
+    "since": "",
+    "scope": "PQ addresses, payments, balance migration and PQ bonding from block 9,759,120 (Phase II); PQ proof-of-stake consensus from block 9,780,000 (Phase III)",
+    "notes": "Verge v27.1.0 release notes (binaries updated Dec 8, 2026): 'Existing coins do not automatically receive post-quantum protection simply by upgrading the wallet'; users back up the new keys and move funds with 'Move legacy balance to PQ'. Proof-of-work mining continues in Phase II. Whether legacy payments work after Phase II isn't stated.",
+    "announced": "2026-12-08",
+    "target": "Activates at mainnet block 9,759,120; PQ staking from 9,780,000"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Upgrade to Verge v27.1.0 before block 9,759,120 and back up the new keys. Once the feature activates, use 'Move legacy balance to PQ' in the wallet to move coins to a post-quantum address.",
+   "min_version": "v27.1.0",
+   "sources": [
+    {
+     "title": "vergecurrency/verge v27.1.0 release notes (mirror of the GitHub release)",
+     "url": "https://newreleases.io/project/github/vergecurrency/verge/release/v27.1.0",
+     "publisher": "NewReleases.io",
+     "date": "2026-12-08",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Verge's own GitHub release page not in search results Dec 13; repo page showed no releases (stored copy from Oct). Read the newreleases.io mirror. Signature scheme not named; current block height not checked. Switch auth to optin once block 9,759,120 passes.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Verge: wallet v27.1.0 brings post-quantum addresses at block 9,759,120 and post-quantum staking from block 9,780,000; users must upgrade, then use 'Move legacy balance to PQ'."
   },
   {
    "slug": "warpgate",

@@ -1,8 +1,8 @@
 {
- "hash": "b91930a199ac501e560a59e318b150d3d0286c8e179390689d0f5738e3bbbaf5",
- "built_at": "2026-12-13T09:13:38Z",
- "dataset_version": "2026-12-13.0913",
- "data_changed_at": "2026-12-13T09:13:38Z",
+ "hash": "e6908d30f33d43615bbe1a983350c98683136641ab9ef617d3944fcd7655d922",
+ "built_at": "2026-12-13T12:03:13Z",
+ "dataset_version": "2026-12-13.1203",
+ "data_changed_at": "2026-12-13T12:03:13Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1207,6 +1207,13 @@
    "auth": "announced",
    "certs": "none",
    "verified": "2026-12-06"
+  },
+  "verge": {
+   "name": "Verge (XVG)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-13"
   },
   "warpgate": {
    "name": "Warpgate",
