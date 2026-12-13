@@ -221,6 +221,59 @@
    "change_note": "Added age: 1.4.0 makes post-quantum keys by default and warns on old keys; users must re-encrypt (Dec 2026)."
   },
   {
+   "slug": "aiven",
+   "name": "Aiven",
+   "vendor": "Aiven",
+   "category": "developer",
+   "website": "https://aiven.io/",
+   "summary": "Partly: Aiven's managed Kafka, Valkey, OpenSearch, ClickHouse and PostgreSQL accept hybrid post-quantum (ML-KEM) TLS, with MySQL following in December and January, but your client has to support and choose it because classical connections still work. Links between Aiven's own nodes move to hybrid ML-KEM during maintenance.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Hybrid ML-KEM with P-384, P-256 or Curve25519 (TLS); hybrid ML-KEM + DH21 P-384 (IKEv2/IPsec between nodes)",
+    "since": "2026-Q3",
+    "scope": "Client TLS to Aiven for Apache Kafka, Valkey, OpenSearch, ClickHouse and PostgreSQL; MySQL rolling out Dec 2026 to Jan 2027; node-to-node IPsec on new and maintained nodes since Dec 4, 2026",
+    "notes": "Aiven's Dec 11, 2026 post: rollout began Q3 2026; 'Aiven still accepts classical algorithms, so your existing connections keep working'; clients should enable the strongest option they support. Older nodes with maintenance disabled still allow classical ffDH between nodes.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ECDSA P-384 now; hybrid ML-DSA SSH keys expected Q1 2027",
+    "since": "",
+    "scope": "Node SSH keys and certificates",
+    "notes": "Certificates are moving from ECDSA P-256 to P-384 during maintenance; post-quantum X.509 certificates wait for standards; hybrid ML-DSA SSH keys are expected in Q1 2027.",
+    "announced": "2026-12-11",
+    "target": "Hybrid ML-DSA SSH keys Q1 2027"
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "RSA-4096 / ECDSA P-256 roots; ECDSA P-384 leaf",
+    "since": "",
+    "scope": "Service and REST API certificates",
+    "notes": "No post-quantum certificates yet; Aiven is waiting for industry and government standards.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Configure your database and Kafka clients to offer a hybrid ML-KEM TLS group (for example with OpenSSL 3.5 or later), and keep maintenance enabled on your Aiven services so nodes get the post-quantum updates.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography at Aiven",
+     "url": "https://aiven.io/blog/post-quantum-cryptography",
+     "publisher": "Aiven",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Aiven's own post Dec 13. Exact TLS group names not given; OpenSSL 3.5 in steps is a general example, not from the post. Recheck MySQL in January and SSH ML-DSA in Q1 2027.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Aiven: hybrid ML-KEM TLS is live on managed Kafka, Valkey, OpenSearch, ClickHouse and PostgreSQL, with MySQL in December to January; clients must choose it, and node links move over during maintenance."
+  },
+  {
    "slug": "akamai",
    "name": "Akamai",
    "vendor": "Akamai Technologies",
@@ -2502,7 +2555,7 @@
     "algorithm": "X25519MLKEM768 (hybrid ML-KEM) key agreement",
     "since": "2022",
     "scope": "Visitor-to-Cloudflare TLS for all websites and APIs on Cloudflare, free, no configuration needed; Cloudflare-to-origin connections also support PQ encryption, and Cloudflare Tunnel offers PQ encryption for origins that lack it.",
-    "notes": "Cloudflare reports 73% of human connections are post-quantum encrypted (Dec 2026); the rest come from clients that don't support it. Per-domain PQ share is visible in HTTP Analytics/Logs (Sept 2026). On 2026-12-03 Cloudflare (Project Quantum Leap) moved its full post-quantum target from 2029 to 2027. Dec 11, 2026: over 70% of browser traffic and more than 30% of Cloudflare-to-origin traffic is post-quantum protected. A rule to require post-quantum key exchange from visitors (clients without TLS 1.3 + PQ can't connect) is due for all plans, free included, before the end of December 2026; per-path rules in Rulesets and Workers the week of Dec 13.",
+    "notes": "Cloudflare reports 73% of human connections are post-quantum encrypted (Dec 2026); the rest come from clients that don't support it. Per-domain PQ share is visible in HTTP Analytics/Logs (Sept 2026). On 2026-12-03 Cloudflare (Project Quantum Leap) moved its full post-quantum target from 2029 to 2027. Dec 11, 2026: over 70% of browser traffic and more than 30% of Cloudflare-to-origin traffic is post-quantum protected. A rule to require post-quantum key exchange from visitors (clients without TLS 1.3 + PQ can't connect) is due for all plans, free included, before the end of December 2026. Dec 11, 2026 changelog: new Rulesets field cf.tls_client_key_exchange_group reports the visitor's key exchange (X25519MLKEM768, X25519 or P-256), usable in WAF custom rules to block classical connections on chosen paths such as /login, or in a request header transform to log it at the origin; it describes only the connection to Cloudflare. Plans and Workers access not stated.",
     "announced": "",
     "target": ""
    },
@@ -2516,13 +2569,20 @@
     "target": "Q2 2027"
    },
    "action_needed": true,
-   "steps": "Managed and Universal SSL certificates: nothing to do; Cloudflare reissues them on P-384 by Jan 15, 2027. Uploaded custom certificates: check each chain for P-256 CAs and reissue, or switch to a Cloudflare-managed certificate, before Feb 23, 2027. Make sure TLS 1.3 is on; once the require-post-quantum setting arrives (before end of December), check logs for clients it would block before turning it on. For the origin leg, enable TLS 1.3 with X25519MLKEM768 on your server or use Cloudflare Tunnel.",
+   "steps": "Managed and Universal SSL certificates: nothing to do; Cloudflare reissues them on P-384 by Jan 15, 2027. Uploaded custom certificates: check each chain for P-256 CAs and reissue, or switch to a Cloudflare-managed certificate, before Feb 23, 2027. Make sure TLS 1.3 is on; once the require-post-quantum setting arrives (before end of December), check logs for clients it would block before turning it on. To protect only some paths now, add a WAF custom rule on cf.tls_client_key_exchange_group (for example blocking X25519 and P-256 on /login). For the origin leg, enable TLS 1.3 with X25519MLKEM768 on your server or use Cloudflare Tunnel.",
    "min_version": "",
    "sources": [
     {
      "title": "Post-quantum for your domain",
      "url": "https://blog.cloudflare.com/pq-your-domain/",
      "publisher": "Cloudflare Blog",
+     "date": "2026-12-11",
+     "first_party": true
+    },
+    {
+     "title": "Client TLS key exchange group now available in Rulesets",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-tls-client-key-exchange-group/",
+     "publisher": "Cloudflare Changelog",
      "date": "2026-12-11",
      "first_party": true
     },
@@ -2577,8 +2637,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Project Quantum Leap (2026-12-03) superseded the April 2026 roadmap (2029 target; mid-2026 ML-DSA origin auth, mid-2027 MTC visitor auth). The Dec 2026 post does not mention ML-DSA by name. Algorithm name X25519MLKEM768 for visitor traffic taken from Cloudflare docs browser table context, not from the Quantum Leap post. Dec 12: added Dec 11 'pq-your-domain' dates (read via WebFetch, stored copy retrieved Dec 11). Setting name not given in the post.",
-   "verified": "2026-12-12",
+   "internal_notes": "Project Quantum Leap (2026-12-03) superseded the April 2026 roadmap (2029 target; mid-2026 ML-DSA origin auth, mid-2027 MTC visitor auth). The Dec 2026 post does not mention ML-DSA by name. Algorithm name X25519MLKEM768 for visitor traffic taken from Cloudflare docs browser table context, not from the Quantum Leap post. Dec 12: added Dec 11 'pq-your-domain' dates (read via WebFetch, stored copy retrieved Dec 11). Setting name not given in the post. Dec 13: per-path field confirmed via Cloudflare's network-security changelog index (entry Dec 11).",
+   "verified": "2026-12-13",
    "logo_url": "",
    "certs": {
     "status": "announced",
@@ -2590,7 +2650,7 @@
     "notes": "Browsers must trust MTCs before visitors benefit; Chrome runs that root-store programme. An MTC experiment with Chrome Beta ran earlier in 2026 and wound down in August. Dec 11, 2026: ahead of browsers rejecting P-256 CA chains (Windows Feb 23, 2027; Chrome, Apple and Edge Mar 15, 2027), Cloudflare is reissuing all managed and Universal SSL certificates on P-384 CA and leaf keys by Jan 15, 2027 (P-384 is not post-quantum; an interim step). Custom certificates on a P-256 chain must be reissued by the customer, or moved to a Cloudflare-managed certificate, before Feb 23, 2027. Origin CA will issue private ML-DSA certificates from January 2027."
    },
    "lead": "",
-   "change_note": "Cloudflare set dates: managed certificates move from P-256 to P-384 by Jan 15, 2027; custom P-256 chains must be replaced before Feb 23, 2027, when Windows stops trusting them; a setting to require post-quantum key exchange comes to all plans before end of December."
+   "change_note": "Updated Cloudflare: a new rules field (Dec 11) shows each visitor's key exchange, so WAF custom rules can block classical connections on chosen paths like /login, or pass it to your server to log first. Status unchanged."
   },
   {
    "slug": "cloudflare-zero-trust",
