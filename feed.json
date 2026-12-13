@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-12.1511",
- "generated_at": "2026-12-12T15:11:25Z",
+ "dataset_version": "2026-12-13.0212",
+ "generated_at": "2026-12-13T02:12:16Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -656,7 +656,7 @@
    "vendor": "Aptos Foundation",
    "category": "crypto",
    "website": "https://aptosnetwork.com/",
-   "summary": "Not yet on mainnet: Aptos accepted an optional post-quantum signature scheme (SLH-DSA) in April 2026, and a Petra-built USDC Vault announced Dec 4 can switch to it without changing its address. It runs on devnet only; mainnet needs a governance vote with no date.",
+   "summary": "Not yet on mainnet: Aptos accepted an optional post-quantum signature scheme (SLH-DSA, AIP-137), and it went live on testnet on Dec 10, 2026. A Petra-built USDC Vault can switch to it without changing its address. Mainnet needs a governance vote with no date.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -671,7 +671,7 @@
     "algorithm": "SLH-DSA-SHA2-128s (optional, AIP-137)",
     "since": "",
     "scope": "Account signatures; Ed25519 stays the default",
-    "notes": "Devnet only as of Dec 6, 2026, per Crypto Briefing.",
+    "notes": "Live on testnet since Dec 10, 2026 (Aptos post on X, per CoinMarketCap Academy); mainnet activation goes to an on-chain governance vote next.",
     "announced": "2026-12-04",
     "target": "Mainnet after a governance vote (no date)"
    },
@@ -694,14 +694,21 @@
      "publisher": "Crypto Briefing",
      "date": "2026-12-06",
      "first_party": false
+    },
+    {
+     "title": "Aptos Puts Post-Quantum Signatures on Testnet, Names New CTO",
+     "url": "https://coinmarketcap.com/academy/article/aptos-post-quantum-signatures-testnet-cto",
+     "publisher": "CoinMarketCap Academy",
+     "date": "2026-12-10",
+     "first_party": false
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Only a news report read; AIP-137 not opened.",
-   "verified": "2026-12-07",
+   "internal_notes": "News reports only; AIP-137 and Aptos's own post not opened. Recheck for the mainnet governance vote.",
+   "verified": "2026-12-13",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Aptos: optional SLH-DSA signatures on devnet; mainnet needs a governance vote."
+   "change_note": "Updated Aptos: optional SLH-DSA post-quantum signatures moved from devnet to testnet on Dec 10, 2026; mainnet still needs a governance vote."
   },
   {
    "slug": "atlassian",
@@ -953,6 +960,126 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "azure-app-service",
+   "name": "Azure App Service and Azure Functions",
+   "vendor": "Microsoft",
+   "category": "cloud-apps",
+   "website": "https://azure.microsoft.com/products/app-service",
+   "summary": "Mostly, with no setup: incoming TLS 1.3 connections to App Service web apps and Functions apps now use hybrid post-quantum key exchange (X25519MLKEM768) by default when the client supports it. It's still reaching some regions, and Functions on Azure Container Apps aren't included.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768",
+    "since": "2026-11",
+    "scope": "Inbound client TLS 1.3 connections to Windows and Linux Web Apps and Functions apps on App Service infrastructure in public Azure",
+    "notes": "Microsoft (Nov 9 blog; notice AZ582748, Dec 7): generally available, on by default, no setting to enable or require it; clients without support fall back. Availability may vary by region and front end during rollout. Not included: Functions on Azure Container Apps, the front-end-to-worker hop under end-to-end TLS, and outbound calls from apps.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do on the service. Use up-to-date TLS 1.3 clients to get the hybrid group. Functions on Container Apps aren't covered yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography",
+     "url": "https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html",
+     "publisher": "Azure App Service team blog",
+     "date": "2026-11-09",
+     "first_party": true
+    },
+    {
+     "title": "AZ582748 - Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+     "url": "https://mc.merill.net/message/AZ582748",
+     "publisher": "Microsoft Azure update (via mc.merill.net)",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read both Dec 13. Partial because of region rollout and exclusions; move to on once Microsoft says rollout is complete.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Azure App Service and Functions: hybrid X25519MLKEM768 on incoming TLS 1.3 by default, generally available; still rolling out by region, and Functions on Container Apps aren't included."
+  },
+  {
+   "slug": "azure-front-door",
+   "name": "Azure Front Door",
+   "vendor": "Microsoft",
+   "category": "web-infrastructure",
+   "website": "https://azure.microsoft.com/products/frontdoor",
+   "summary": "Only if you switch it on: since November 2026, Azure Front Door customers can pick a TLS key exchange policy that includes hybrid post-quantum groups for visitor connections. It covers visitor-to-edge traffic only, not Front Door to your origin.",
+   "transport": {
+    "status": "optin",
+    "algorithm": "Hybrid post-quantum key exchange groups (TLS 1.3 only; not named in the notice)",
+    "since": "2026-11",
+    "scope": "Client-to-edge connections, per custom domain; not Front Door-to-origin",
+    "notes": "Notice AZ577668 (Nov 5, 2026): customers choose a predefined Standard or Enhanced policy, or a Custom policy picking classical and hybrid groups. Microsoft Learn: the key exchange policy is set per domain, separate from the TLS policy; hybrid groups need TLS 1.3, and a policy allowing TLS 1.2 needs a classical group too.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "For each custom domain, set a TLS key exchange policy that includes the hybrid post-quantum groups, with TLS 1.3 enabled. Origin connections are not covered.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "AZ577668 - Generally Available: Azure Front Door TLS key exchange policy with post-quantum support",
+     "url": "https://mc.merill.net/message/AZ577668",
+     "publisher": "Microsoft Azure update (via mc.merill.net)",
+     "date": "2026-11-05",
+     "first_party": true
+    },
+    {
+     "title": "Azure Front Door TLS policy",
+     "url": "https://learn.microsoft.com/en-gb/azure/frontdoor/standard-premium/tls-policy",
+     "publisher": "Microsoft Learn",
+     "date": "2026-11-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read both Dec 13. Notice doesn't say which predefined policy includes the hybrid groups or name the algorithm; the TLS key exchange policy page on Learn wasn't in search results. A windowsmode.com headline claimed 'by default'; not supported by Microsoft's text.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Azure Front Door: a TLS key exchange policy with hybrid post-quantum groups is generally available since November 2026, but customers must choose it per domain; edge only, not to the origin."
   },
   {
    "slug": "base",
@@ -1791,6 +1918,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added bunny.net: hybrid ML-KEM on by default across its CDN since Dec 4, 2026."
+  },
+  {
+   "slug": "bybit",
+   "name": "Bybit",
+   "vendor": "Bybit",
+   "category": "crypto",
+   "website": "https://www.bybit.com/",
+   "summary": "Not yet, but planned: Bybit says it will start using post-quantum protection on critical internal links in early 2027 and finish its own platform by the end of Q3 2027. Cold wallets are only shielded for now by exposing fewer public keys, which Bybit says is not full post-quantum protection.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Critical internal communication links, then the platform side",
+    "notes": "Bybit's Dec 10, 2026 release: deployment on critical links starts in Q1 (year not stated; 2027 implied); platform-side migration targeted for end of Q3 2027.",
+    "announced": "2026-12-10",
+    "target": "Platform side by end of Q3 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (internal interoperability testing)",
+    "since": "",
+    "scope": "Internal services and cold wallets; on-chain upgrades depend on each blockchain",
+    "notes": "Bybit says it is cutting unnecessary public-key exposure for cold wallets and tightening asset-migration procedures, and that these safeguards 'do not constitute full post-quantum protection'. Initial cryptographic inventory finished.",
+    "announced": "2026-12-10",
+    "target": "Depends on each network's readiness"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Ignore anyone asking you to move funds for 'quantum safety'.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Bybit Outlines Initial Post-Quantum Security Actions, Prioritizing Cold Wallet Protection and Transparency",
+     "url": "https://www.bybit.com/press/post/bybit-outlines-initial-post-quantum-security-actions-prioritizing-cold-wallet-protection-and-transparency-bb4a3b8fca21454cf58",
+     "publisher": "Bybit",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Bybit's own press release Dec 13. Claims are Bybit's own. Recheck in Q1 2027.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Bybit: post-quantum protection on critical internal links from Q1 2027 and the whole platform by end of Q3 2027; cold wallets only shielded by fewer exposed keys for now."
   },
   {
    "slug": "canton-network",
@@ -4999,6 +5179,66 @@
    "change_note": "Added Grok: xAI launched a post-quantum migration template in Grok Build (Dec 4); its own services' status is not stated."
   },
   {
+   "slug": "hedera",
+   "name": "Hedera",
+   "vendor": "Hedera",
+   "category": "crypto",
+   "website": "https://hedera.com/",
+   "summary": "Not yet, but planned: Hedera plans optional ML-DSA-87 account keys on testnet in Q1 2027, which users can switch to at their own pace, with post-quantum TLS between nodes and then for clients during 2027. No mainnet date has been given.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Node-to-node TLS first, then client connections",
+    "notes": "Hedera's blog (updated Dec 9, 2026): nodes can enable post-quantum key exchange once its TLS libraries support it; consensus security doesn't rely on TLS.",
+    "announced": "",
+    "target": "2027 (no date)"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-87 (optional account key type); FN-DSA also discussed",
+    "since": "",
+    "scope": "Account keys; users, contracts and apps opt in and rotate keys at their own pace",
+    "notes": "Hedera's blog (updated Dec 9, 2026) says it is 'targeting ML-DSA in Q1 2027', with ML-DSA-87 account keys on testnet first. TechFlow reported the same Q1 2027 testnet plan.",
+    "announced": "2026-12-09",
+    "target": "Testnet Q1 2027; no mainnet date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. When the new key type reaches mainnet, rotate your account key to it.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-Quantum Cryptography and Blockchain: Where the Industry Stands",
+     "url": "https://hedera.com/blog/post-quantum-cryptography-and-blockchain/",
+     "publisher": "Hedera",
+     "date": "2026-12-09",
+     "first_party": true
+    },
+    {
+     "title": "Hedera post-quantum upgrade: Q1 2027 testnet with ML-DSA-87 signatures",
+     "url": "https://techflowpost.com/en-US/newsletter/149269/hedera-post-quantum-upgrade-q1-2027-testnet-ml-dsa-87-signature",
+     "publisher": "TechFlow",
+     "date": "2026-12-10",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Read Hedera's own article (orig Apr 10, 2026, modified Dec 9) Dec 13; the separate Dec 10 roadmap post wasn't found by search. Recheck in Q1 2027 for testnet launch.",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Added Hedera: optional ML-DSA-87 account keys planned on testnet in Q1 2027, with post-quantum TLS for nodes and clients during 2027; no mainnet date."
+  },
+  {
    "slug": "hostinger",
    "name": "Hostinger",
    "vendor": "Hostinger",
@@ -7837,6 +8077,59 @@
    "change_note": "Added Paxos: HTTPS already supports quantum-safe key exchange and clients can sign API requests with ML-DSA; full migration moved up from 2029 to the first half of 2027."
   },
   {
+   "slug": "pega-cloud",
+   "name": "Pega Cloud (Pega Infinity)",
+   "vendor": "Pegasystems",
+   "category": "cloud-apps",
+   "website": "https://www.pega.com/",
+   "summary": "Partly, and rolling out: from December 2026, connections into Pega Cloud use hybrid post-quantum (ML-KEM) key exchange automatically when the client supports it, such as current Chrome, Edge, Firefox, Go, Node.js and OpenSSL 3.5. Older clients keep classical encryption.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024 (AWS and FedRAMP); X25519MLKEM768 only on GCP",
+    "since": "2026-12",
+    "scope": "Inbound TLS 1.3 connections to Pega Cloud endpoints",
+    "notes": "Pega's Dec 8, 2026 support article: on by default for supporting clients with no configuration; clients without support fall back to classical encryption; symmetric ciphers unchanged. Rolling out from December 2026. Outbound connections aren't covered in that article.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do on Pega Cloud. Keep browsers and integration clients current (Chrome or Edge 131+, Firefox 132+, Go 1.24+, Node.js 22.20+/24.9+, OpenSSL 3.5+) so they negotiate the hybrid group.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Hybrid post-quantum encryption on Pega Cloud, available from December 2026",
+     "url": "https://support.pega.com/node/660591",
+     "publisher": "Pega Support",
+     "date": "2026-12-08",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Read Pega's support article Dec 13. Watch claim about outbound opt-in from Infinity 26.1.2 not in that article; not added. Recheck when rollout completes (consider on).",
+   "verified": "2026-12-13",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Added Pega Cloud: hybrid ML-KEM key exchange on inbound connections, on by default for supporting clients, rolling out from December 2026."
+  },
+  {
    "slug": "pera-wallet",
    "name": "Pera Wallet (Algorand)",
    "vendor": "Pera",
@@ -10490,22 +10783,30 @@
      "publisher": "Tech Times",
      "date": "2026-07-15",
      "first_party": false
+    },
+    {
+     "title": "PQC Requirements for UEFI Secure Boot on Windows 11 27H2 Devices (copy of Microsoft Learn text)",
+     "url": "https://www.elevenforum.com/t/pqc-requirements-for-uefi-secure-boot-on-windows-11-27h2-devices.51254/",
+     "publisher": "Eleven Forum",
+     "date": "2026-11-30",
+     "first_party": false
     }
    ],
    "confidence": "medium",
-   "internal_notes": "KB numbers from Tech Times; its FAQ cites KB5101650, which does not match. Microsoft's own blog not read directly yet.",
-   "verified": "2026-12-04",
+   "internal_notes": "KB numbers from Tech Times; its FAQ cites KB5101650, which does not match. Microsoft's own blog not read directly yet. Secure Boot: Microsoft Learn page not reachable from search Dec 13; used Eleven Forum's copy.",
+   "verified": "2026-12-13",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Composite MLDSA87-ECDSA-P384-SHA512 (UEFI Secure Boot)",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "UEFI Secure Boot signing on new Windows devices",
+    "notes": "Microsoft Learn's 'PQC UEFI Secure Boot Requirements for Windows Devices' (as reproduced on Eleven Forum): in Windows 27H2 PQC Secure Boot is an optional OEM configuration and stays off by default; Microsoft targets the Windows 2028 release cycle to make it the default trust path for all new systems. Standalone ML-DSA isn't accepted as a substitute.",
+    "announced": "2026-11-30",
+    "target": "Default on new systems in the Windows 2028 release cycle"
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Updated Windows: post-quantum UEFI Secure Boot (ML-DSA-87 + ECDSA P-384) is optional and off by default in Windows 27H2, with default-on for new devices targeted in the Windows 2028 cycle."
   },
   {
    "slug": "wireguard",

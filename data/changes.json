@@ -1,5 +1,44 @@
 [
  {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "status",
+  "slug": "windows",
+  "name": "Windows 11 and Windows Server",
+  "part": "certs",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "added",
+  "slug": "pega-cloud",
+  "name": "Pega Cloud (Pega Infinity)"
+ },
+ {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "added",
+  "slug": "hedera",
+  "name": "Hedera"
+ },
+ {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "added",
+  "slug": "bybit",
+  "name": "Bybit"
+ },
+ {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "added",
+  "slug": "azure-front-door",
+  "name": "Azure Front Door"
+ },
+ {
+  "date": "2026-12-13T02:12:16Z",
+  "type": "added",
+  "slug": "azure-app-service",
+  "name": "Azure App Service and Azure Functions"
+ },
+ {
   "date": "2026-12-12T15:11:25Z",
   "type": "added",
   "slug": "cosmos",
