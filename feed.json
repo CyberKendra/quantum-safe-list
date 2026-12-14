@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-14.1427",
- "generated_at": "2026-12-14T14:27:54Z",
+ "dataset_version": "2026-12-14.1509",
+ "generated_at": "2026-12-14T15:09:56Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -9238,6 +9238,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Pushin.eu: opt-in post-quantum SSH keys on port 2222 (Dec 4, 2026)."
+  },
+  {
+   "slug": "q-proof",
+   "name": "Q-Proof (Bitcoin shadow keys)",
+   "vendor": "David Chaum",
+   "category": "crypto",
+   "website": "",
+   "summary": "Opt-in, with limits: Q-Proof is a free iPhone and Android app that ties your bitcoin to a post-quantum SLH-DSA 'shadow key' and timestamps that link on Bitcoin. It doesn't change Bitcoin itself, so a theft signed with the old key still goes through; it only helps if wallets and buyers check for the shadow signature.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "SLH-DSA-SHA2-128f (FIPS 205)",
+    "since": "2026-12-13",
+    "scope": "Bitcoin coins you register in the app: legacy (1...), P2SH (3...) and native SegWit (bc1q) addresses; Taproot (bc1p) not yet.",
+    "notes": "You sign a message with your existing wallet to link a coin to a shadow key kept in the app; a fingerprint is timestamped in a Bitcoin block and marked protected after six confirmations. It only counts if registered before the address's public key is exposed by a spend. A market convention, not a consensus rule. MIT-licensed and not independently audited.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Optional. If you try it, register coins before you ever spend from that address, keep it on test amounts until it has been independently reviewed, and know that it does not block a theft on its own.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "David Chaum Releases Q-Proof, a No-Fork Quantum Shield for Bitcoin",
+     "url": "https://www.tftc.io/q-proof-david-chaum-quantum-bitcoin-no-fork",
+     "publisher": "TFTC",
+     "date": "2026-12-14",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 14 on Vivek's yes. No official site found; GitHub repo (timechainimmortality/q-proof) out of scope for gh api and not read directly. TFTC reports a GitHub triage issue noting no signature tying the code to Chaum and a self-signed APK. Upgrade source when an official page appears.",
+   "verified": "2026-12-14",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 14, 2026: added. David Chaum's opt-in app links bitcoin to SLH-DSA shadow keys without a fork; it only protects coins if wallets and buyers check for the shadow signature."
   },
   {
    "slug": "resend",

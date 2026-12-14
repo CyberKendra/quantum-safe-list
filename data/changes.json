@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T15:09:56Z",
+  "type": "added",
+  "slug": "q-proof",
+  "name": "Q-Proof (Bitcoin shadow keys)"
+ },
+ {
   "date": "2026-12-14T14:27:54Z",
   "type": "added",
   "slug": "bitget",

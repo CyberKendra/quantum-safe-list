@@ -1,8 +1,8 @@
 {
- "hash": "dc894e32548f4e032e31541652ff6866d583afbc474e55985245dab793633ba2",
- "built_at": "2026-12-14T14:27:54Z",
- "dataset_version": "2026-12-14.1427",
- "data_changed_at": "2026-12-14T14:27:54Z",
+ "hash": "c9809bff6cd67a4acf6840df3decc624096194bc87a3772e2c0892e10cbe7125",
+ "built_at": "2026-12-14T15:09:56Z",
+ "dataset_version": "2026-12-14.1509",
+ "data_changed_at": "2026-12-14T15:09:56Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1011,6 +1011,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "q-proof": {
+   "name": "Q-Proof (Bitcoin shadow keys)",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-14"
   },
   "resend": {
    "name": "Resend",
