@@ -1,6 +1,32 @@
 {
- "fetched_at": "2026-12-12T04:39:26Z",
+ "fetched_at": "2026-12-14T14:28:15Z",
  "posts": [
+  {
+   "title": "Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws",
+   "url": "https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html",
+   "date": "2026-12-14",
+   "categories": [
+    "Security",
+    "Data Breached"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Microsoft Azure Outage: IndiGo Cancels 269 Flights",
+   "url": "https://www.cyberkendra.com/2026/12/microsoft-azure-outage-indigo-flights-cancelled.html",
+   "date": "2026-12-14",
+   "categories": [
+    "Outage",
+    "Microsoft",
+    "Azure Outage",
+    "Cloud Outage",
+    "Flight Cancellation",
+    "IndiGo",
+    "Microsoft Azure",
+    "Microsoft Outage"
+   ],
+   "pq": false
+  },
   {
    "title": "Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date",
    "url": "https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html",
@@ -117,34 +143,6 @@
     "Ripple"
    ],
    "pq": true
-  },
-  {
-   "title": "Google Researchers Say 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-   "url": "https://www.cyberkendra.com/2026/12/google-quantum-bitcoin-key-21-seconds.html",
-   "date": "2026-12-09",
-   "categories": [
-    "Quantum Computing",
-    "Encryption",
-    "Google",
-    "Bitcoin",
-    "Craig Gidney",
-    "Cryptocurrency",
-    "Ethereum",
-    "Google Quantum AI",
-    "Post-Quantum Cryptography",
-    "Quantum",
-    "Shor's Algorithm"
-   ],
-   "pq": true
-  },
-  {
-   "title": "Is Cloudflare Hacked? What We Know About the Breach Claims",
-   "url": "https://www.cyberkendra.com/2026/12/cloudflare-hack-rumors-fact-check.html",
-   "date": "2026-12-09",
-   "categories": [
-    "CloudFlare"
-   ],
-   "pq": false
   }
  ]
 }

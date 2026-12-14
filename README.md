@@ -13,7 +13,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - **[Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date](https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 11, 2026
 - **[Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default](https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 10, 2026
 - **[83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline](https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 10, 2026
-- **[Google Researchers Say 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds](https://www.cyberkendra.com/2026/12/google-quantum-bitcoin-key-21-seconds.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 9, 2026
+- **[Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws](https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 14, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
