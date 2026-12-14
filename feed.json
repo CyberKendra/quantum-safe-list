@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-14.0229",
- "generated_at": "2026-12-14T02:29:47Z",
+ "dataset_version": "2026-12-14.1427",
+ "generated_at": "2026-12-14T14:27:54Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1349,6 +1349,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "A second, smaller opt-in plan, Hashcover (Dec 11), would add P2MR outputs and SHRINCS signatures while keeping today's curve; early draft, no activation date. Bitcoin still has no post-quantum signatures."
+  },
+  {
+   "slug": "bitget",
+   "name": "Bitget",
+   "vendor": "Bitget",
+   "category": "crypto",
+   "website": "https://www.bitget.com/",
+   "summary": "Not yet, but planned: Bitget says it will add hybrid ML-KEM post-quantum key exchange to its TLS connections in Q1 2027 and protect key backups and MPC key shards with a post-quantum scheme by the end of 2027. Its Bitcoin cold-wallet move to fresh addresses by end of 2026 hides public keys but isn't post-quantum.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid TLS 1.3 key exchange with ML-KEM",
+    "since": "",
+    "scope": "Bitget's TLS and SSH connections, starting where easiest",
+    "notes": "Bitget's Dec 14, 2026 roadmap also covers a crypto inventory of its matching engine, settlement and API layer and an algorithm-rotation pilot in Q1 2027, with rotation extended to key systems in Q2 2027.",
+    "announced": "2026-12-14",
+    "target": "Q1 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Post-quantum scheme not named",
+    "since": "",
+    "scope": "Key backups, MPC key shards and recovery keys",
+    "notes": "By end of 2026 Bitget is moving long-held BTC in its own cold wallets to fresh single-use P2WPKH/P2WSH addresses, which keep public keys hidden until spent. Bitget says a short exposure window remains when funds move, so this is not full post-quantum protection.",
+    "announced": "2026-12-14",
+    "target": "Scheme chosen Q1 2027; deployed for the most sensitive keys by end of 2027"
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Bitget plans to move its certificate authorities off P-256 before mid-March 2027, a classical upgrade it says isn't post-quantum.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do; Bitget says no user action is needed. Ignore anyone asking you to move funds for 'quantum safety'.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Bitget Unveils Post-Quantum Roadmap, Completing Bitcoin Cold Storage Migration by Year-End (company press release)",
+     "url": "https://techbullion.com/bitget-unveils-post-quantum-roadmap-completing-bitcoin-cold-storage-migration-by-year-end/",
+     "publisher": "Bitget via TechBullion",
+     "date": "2026-12-14",
+     "first_party": false
+    },
+    {
+     "title": "Bitget's Assessment and Actions on AI and Quantum-Resilient Security",
+     "url": "https://www.bitget.com/support/articles/12560603902369",
+     "publisher": "Bitget",
+     "date": "2026-12-05",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 14 on Vivek's yes. Roadmap read in Bitget's own press release text (TechBullion, marked company-submitted); not found on bitget.com. Recheck Q1 2027 for TLS rollout.",
+   "verified": "2026-12-14",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 14, 2026: added. Bitget's roadmap plans hybrid ML-KEM for TLS in Q1 2027 and post-quantum protection for key backups by end of 2027."
   },
   {
    "transport": {

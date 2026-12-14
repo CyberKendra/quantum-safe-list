@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T14:27:54Z",
+  "type": "added",
+  "slug": "bitget",
+  "name": "Bitget"
+ },
+ {
   "date": "2026-12-14T02:29:47Z",
   "type": "status",
   "slug": "firefox",
