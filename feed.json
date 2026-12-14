@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-13.1224",
- "generated_at": "2026-12-13T12:24:30Z",
+ "dataset_version": "2026-12-14.0229",
+ "generated_at": "2026-12-14T02:29:47Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -633,22 +633,37 @@
      "publisher": "Cloudflare Docs",
      "date": "2026-06-24",
      "first_party": false
+    },
+    {
+     "title": "Apple Root Program PQC Announcement",
+     "url": "https://groups.google.com/a/chromium.org/g/ct-policy/c/QGZw2ADMXvk/m/pR3A5uRZCAAJ",
+     "publisher": "Apple Root Program (ct-policy)",
+     "date": "2026-09-21",
+     "first_party": true
+    },
+    {
+     "title": "Apple joins Google in distrusting P-256 CA keys from March 15, 2027",
+     "url": "https://pbxscience.com/apple-joins-google-in-distrusting-p-256-ca-keys-from-march-15-2027/",
+     "publisher": "PBX Science",
+     "date": "2026-12-11",
+     "first_party": false
     }
    ],
    "confidence": "medium",
-   "internal_notes": "No Apple page names Safari explicitly as on-by-default; the 'on' rating rests on Apple's statement that TLS connections on OS 26 automatically advertise X25519MLKEM768 plus Cloudflare's table (Safari 26+ default). Apple support article dates differ by regional copy (updated versions); date shown is from the en-gb copy. WWDC25 session date is the WWDC week (session page itself gave no date). 'since' = OS 26 public release per Apple Newsroom.",
-   "verified": "2026-12-04",
+   "internal_notes": "No Apple page names Safari explicitly as on-by-default; the 'on' rating rests on Apple's statement that TLS connections on OS 26 automatically advertise X25519MLKEM768 plus Cloudflare's table (Safari 26+ default). Apple support article dates differ by regional copy (updated versions); date shown is from the en-gb copy. WWDC25 session date is the WWDC week (session page itself gave no date). 'since' = OS 26 public release per Apple Newsroom. Dec 14: Apple policy 2.1 dates from PBX Science; Apple's GitHub policy page not found by search. Upgrade source when found.",
+   "verified": "2026-12-14",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates (MTCs) with ML-DSA cosignature (planned)",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "Website (TLS) certificates and the CA chains Apple devices trust.",
+    "notes": "Apple's Root Program policy 2.1 (Dec 10, 2026), as reported: CAs can no longer sign subordinate CA certificates with P-256 keys, can't sign site certificates with P-256 keys from January 15, 2027, and Apple blocks every P-256 CA certificate on March 15, 2027. Apple's root program also plans a Merkle Tree Certificate policy with an ML-DSA cosignature, which it said in October is delayed.",
+    "announced": "2026-09-21",
+    "target": "Draft policy late summer 2027 (delayed)"
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Dec 14, 2026: Apple's root policy 2.1 bars P-256 site certificate signing from January 15, 2027 and blocks all P-256 CA certificates on March 15, 2027 (dates from a report; Apple's policy text not read directly)."
   },
   {
    "slug": "appwrite",
@@ -2323,6 +2338,66 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "ciq-rlc-pro",
+   "name": "CIQ RLC Pro (Rocky Linux 9)",
+   "vendor": "CIQ (Ctrl IQ, Inc.)",
+   "category": "operating-systems",
+   "website": "https://ciq.com/",
+   "summary": "Partly: CIQ's Rocky Linux 9 NSS cryptographic module is FIPS 140-3 validated (certificate 5601) with ML-KEM and ML-DSA, so apps on RLC Pro that use NSS can use post-quantum algorithms in FIPS mode. Other crypto libraries and default settings aren't covered.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "ML-KEM",
+    "since": "2026-11-23",
+    "scope": "Apps that use the NSS library on RLC Pro, in FIPS mode.",
+    "notes": "NIST FIPS 140-3 certificate 5601 (Level 1, validated Nov 23, 2026) lists ML-KEM key generation and encapsulation. Parameter sets and default settings aren't stated.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA",
+    "since": "2026-11-23",
+    "scope": "Apps that use the NSS library on RLC Pro, in FIPS mode.",
+    "notes": "The same certificate lists ML-DSA key generation, signing and verification.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Use RLC Pro with FIPS mode on, and use apps that rely on NSS. Check with CIQ whether your apps pick ML-KEM by default.",
+   "min_version": "Rocky Linux 9 NSS module (FIPS 140-3 cert 5601)",
+   "sources": [
+    {
+     "title": "FIPS 140-3 certificate #5601: Rocky Linux 9 NSS Cryptographic Module",
+     "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5601",
+     "publisher": "NIST CMVP",
+     "date": "2026-11-23",
+     "first_party": true
+    },
+    {
+     "title": "CIQ delivers the first enterprise Linux compliance platform for federal cryptographic validation and post-quantum readiness",
+     "url": "https://ciq.com/press/ciq-delivers-the-first-enterprise-linux-compliance-platform-for-federal-cryptographic-calidation-and-post-quantum-readiness",
+     "publisher": "CIQ",
+     "date": "2026-04-16",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 14 on Vivek's yes. NIST cert confirms algorithms; parameter sets and defaults not confirmed.",
+   "verified": "2026-12-14",
+   "logo_url": "",
+   "lead": "",
+   "change_note": "Dec 14, 2026: added. NIST FIPS 140-3 certificate 5601 validates CIQ's Rocky Linux 9 NSS module with ML-KEM and ML-DSA."
   },
   {
    "slug": "cisco",
@@ -5100,6 +5175,66 @@
    "lead": ""
   },
   {
+   "slug": "google-trust-services",
+   "name": "Google Trust Services",
+   "vendor": "Google",
+   "category": "web-infrastructure",
+   "website": "https://pki.goog/",
+   "summary": "Opt-in: Google Trust Services accepts post-quantum ML-DSA keys for ACME accounts in production from the week of December 7, 2026, but the certificates it issues are still classical. A Merkle Tree Certificate test endpoint is planned for January 2027.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA-44, ML-DSA-65, ML-DSA-87 (ACME account keys, RFC 9964)",
+    "since": "2026-12",
+    "scope": "ACME account keys only (newAccount, or keyChange for existing accounts). Staging already supports them.",
+    "notes": "RSA and ECDSA account keys remain supported for now. This doesn't change the keys or signatures of issued certificates.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates (MTCs)",
+    "since": "",
+    "scope": "Publicly trusted website (TLS) certificates.",
+    "notes": "GTS will revoke all its P-256 intermediates on or before March 15, 2027 and may pause ECDSA issuance before new P-384 (or stronger) intermediates go live. RSA issuance is unchanged.",
+    "announced": "2026-12-03",
+    "target": "Test endpoint January 2027; production soon after"
+   },
+   "action_needed": true,
+   "steps": "Nothing for visitors. Site owners using GTS: switch your ACME client to an ML-DSA account key if it supports one, and make sure your setup copes with the P-256 intermediate change before March 15, 2027.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "ML-DSA ACME account keys",
+     "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-mldsa-account-keys",
+     "publisher": "Google Trust Services",
+     "date": "2026-12-04",
+     "first_party": true
+    },
+    {
+     "title": "Issuing CA defaults",
+     "url": "https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults",
+     "publisher": "Google Trust Services",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 14 on Vivek's yes. Listed opt-in (account keys, owner switches). Recheck Jan 2027 for MTC test endpoint.",
+   "verified": "2026-12-14",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 14, 2026: added. ML-DSA ACME account keys in production from the week of Dec 7; MTC test endpoint planned for January 2027."
+  },
+  {
    "slug": "google-workspace",
    "name": "Google Workspace (Gmail, Drive, Meet)",
    "vendor": "Google",
@@ -6810,22 +6945,30 @@
      "publisher": "Cloudflare Docs",
      "date": "2026-06-24",
      "first_party": false
+    },
+    {
+     "title": "Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027",
+     "url": "https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/Hz2eddjL68c",
+     "publisher": "Mozilla (dev-security-policy)",
+     "date": "2026-12-10",
+     "first_party": true
     }
    ],
    "confidence": "high",
    "internal_notes": "Desktop default in 132 from Bugzilla target milestone; Firefox 132 release date not separately verified. Firefox 157 dev notes (2026-09-29) mention only ML-KEM in Web Crypto behind a Nightly-only pref, not TLS changes. 2026-12-03 Mozilla blog: ~52% PQ handshakes; P-384 preference where no hybrid PQ; PQ auth shipped last month for private PKI only (auth set to partial); MTC roadmap due in coming weeks.",
-   "verified": "2026-12-04",
+   "verified": "2026-12-14",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates (MTCs)",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "Website (TLS) certificates and the CA chains Firefox trusts.",
+    "notes": "On 2026-12-10 Mozilla said Firefox will stop trusting root and intermediate CA certificates that use P-256 keys on March 15, 2027. Site (leaf) certificates with P-256 keys stay trusted. Affected CAs must post progress reports every two weeks from January 1, 2027. Mozilla also aims to support post-quantum Merkle Tree Certificates in Firefox in Q1 2027.",
+    "announced": "2026-12-10",
+    "target": "Q1 2027 (aim)"
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Dec 14, 2026: Firefox will stop trusting P-256 root and intermediate CA certificates on March 15, 2027 (site certificates unaffected), and Mozilla aims to support post-quantum Merkle Tree Certificates in Q1 2027."
   },
   {
    "slug": "thunderbird",

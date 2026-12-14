@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-14T02:29:47Z",
+  "type": "status",
+  "slug": "firefox",
+  "name": "Mozilla Firefox",
+  "part": "certs",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-14T02:29:47Z",
+  "type": "added",
+  "slug": "google-trust-services",
+  "name": "Google Trust Services"
+ },
+ {
+  "date": "2026-12-14T02:29:47Z",
+  "type": "added",
+  "slug": "ciq-rlc-pro",
+  "name": "CIQ RLC Pro (Rocky Linux 9)"
+ },
+ {
+  "date": "2026-12-14T02:29:47Z",
+  "type": "status",
+  "slug": "safari",
+  "name": "Apple Safari",
+  "part": "certs",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
   "date": "2026-12-13T12:24:30Z",
   "type": "added",
   "slug": "nymvpn",
