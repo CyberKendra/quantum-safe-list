@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-15.1510",
- "generated_at": "2026-12-15T15:10:32Z",
+ "dataset_version": "2026-12-15.1528",
+ "generated_at": "2026-12-15T15:28:24Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -647,23 +647,30 @@
      "publisher": "PBX Science",
      "date": "2026-12-11",
      "first_party": false
+    },
+    {
+     "title": "Post-Quantum Cryptography on Apple Platforms",
+     "url": "https://nshipster.com/post-quantum-cryptography-on-apple-platforms",
+     "publisher": "NSHipster (Mattt)",
+     "date": "2026-12-14",
+     "first_party": false
     }
    ],
    "confidence": "medium",
    "internal_notes": "No Apple page names Safari explicitly as on-by-default; the 'on' rating rests on Apple's statement that TLS connections on OS 26 automatically advertise X25519MLKEM768 plus Cloudflare's table (Safari 26+ default). Apple support article dates differ by regional copy (updated versions); date shown is from the en-gb copy. WWDC25 session date is the WWDC week (session page itself gave no date). 'since' = OS 26 public release per Apple Newsroom. Dec 14: Apple policy 2.1 dates from PBX Science; Apple's GitHub policy page not found by search. Upgrade source when found.",
-   "verified": "2026-12-14",
+   "verified": "2026-12-15",
    "logo_url": "",
    "certs": {
     "status": "announced",
     "algorithm": "Merkle Tree Certificates (MTCs) with ML-DSA cosignature (planned)",
     "since": "",
     "scope": "Website (TLS) certificates and the CA chains Apple devices trust.",
-    "notes": "Apple's Root Program policy 2.1 (Dec 10, 2026), as reported: CAs can no longer sign subordinate CA certificates with P-256 keys, can't sign site certificates with P-256 keys from January 15, 2027, and Apple blocks every P-256 CA certificate on March 15, 2027. Apple's root program also plans a Merkle Tree Certificate policy with an ML-DSA cosignature, which it said in October is delayed.",
+    "notes": "Apple's Root Program policy 2.1 (Dec 10, 2026), as reported by NSHipster and PBX Science: no new P-256 subordinate CA certificates from Dec 10, no P-256 signing of site certificates or precertificates from January 15, 2027, and every P-256 CA certificate blocked for all trust purposes on March 15, 2027. Apple's policy text on GitHub wasn't read directly. Apple's root program also plans a Merkle Tree Certificate policy with an ML-DSA cosignature, which it said in October is delayed.",
     "announced": "2026-09-21",
     "target": "Draft policy late summer 2027 (delayed)"
    },
    "lead": "",
-   "change_note": "Dec 14, 2026: Apple's root policy 2.1 bars P-256 site certificate signing from January 15, 2027 and blocks all P-256 CA certificates on March 15, 2027 (dates from a report; Apple's policy text not read directly)."
+   "change_note": "Dec 15, 2026: Apple's P-256 CA phase-out now confirmed by a second report: P-256 site certificate signing ends Jan 15, 2027 and all P-256 CA certificates are blocked March 15, 2027."
   },
   {
    "slug": "appwrite",
@@ -6031,24 +6038,24 @@
    "vendor": "Apple",
    "category": "operating-systems",
    "website": "https://www.apple.com/",
-   "summary": "Yes on current versions: iOS 26, iPadOS 26, macOS Tahoe 26 and visionOS 26 automatically offer hybrid post-quantum (X25519MLKEM768) key exchange on TLS 1.3 connections, so apps and sites that support it get it.",
+   "summary": "Yes for connections, not yet for signatures: iOS 26, iPadOS 26, macOS Tahoe 26 and visionOS 26 offer hybrid post-quantum (X25519MLKEM768) key exchange by default in apps that use URLSession or Network.framework, though the server decides and apps capped at TLS 1.2 lose it. Developers can use ML-KEM and ML-DSA in CryptoKit, but passkeys and App Attest still use classical signatures.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768",
     "since": "",
     "scope": "TLS 1.3 connections made through Apple's system networking on iOS 26, iPadOS 26, macOS Tahoe 26 and visionOS 26. The server must support it too.",
-    "notes": "Some old servers may fail to read the larger ClientHello. On macOS Tahoe, nscurl --tls-diagnostics shows whether a server supports it.",
+    "notes": "Apple: quantum-secure TLS is on by default in URLSession and the Network framework for system services and apps that use them, but only when the server supports it; the native VPN client and IKEv2 APIs and iPhone-Apple Watch links also add ML-KEM. NSHipster (Dec 14, 2026): a TLS 1.2 maximum drops the hybrid, and in its test 17 of 19 hosts negotiated X25519MLKEM768 while 2 fell back to X25519.",
     "announced": "",
     "target": ""
    },
    "auth": {
-    "status": "unknown",
-    "algorithm": "",
-    "since": "",
-    "scope": "",
-    "notes": "",
+    "status": "optin",
+    "algorithm": "ML-DSA-65, ML-DSA-87 (CryptoKit); ML-KEM-768/1024 for encryption",
+    "since": "2025-09",
     "announced": "",
-    "target": ""
+    "target": "",
+    "scope": "Apps that choose to use CryptoKit's post-quantum APIs. Passkeys and App Attest stay classical.",
+    "notes": "Apple's Platform Security guide lists ML-KEM-768/1024 and ML-DSA-65/87 for developers. NSHipster (Dec 14, 2026) adds X-Wing in CryptoKit and Secure Enclave support for ML-KEM and ML-DSA keys, and says passkeys only offer ES256 and App Attest has no post-quantum option; Apple's pages reviewed don't confirm these points."
    },
    "action_needed": false,
    "steps": "Update to iOS 26, iPadOS 26 or macOS Tahoe 26 or later.",
@@ -6060,22 +6067,44 @@
      "publisher": "Apple",
      "date": "2026-06-18",
      "first_party": true
+    },
+    {
+     "title": "Quantum-secure cryptography in Apple devices (Apple Platform Security)",
+     "url": "https://support.apple.com/en-au/guide/security/quantum-secure-cryptography-apple-devices-secc7c82e533/web",
+     "publisher": "Apple",
+     "date": "2026",
+     "first_party": true
+    },
+    {
+     "title": "Enhancing your app's privacy and security with quantum-secure workflows (CryptoKit)",
+     "url": "https://developer.apple.com/tutorials/data/documentation/cryptokit/enhancing-your-app-s-privacy-and-security-with-quantum-secure-workflows.md",
+     "publisher": "Apple Developer",
+     "date": "2025",
+     "first_party": true
+    },
+    {
+     "title": "Post-Quantum Cryptography on Apple Platforms",
+     "url": "https://nshipster.com/post-quantum-cryptography-on-apple-platforms",
+     "publisher": "NSHipster (Mattt)",
+     "date": "2026-12-14",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-04",
+   "internal_notes": " Dec 15: NSHipster also says macOS 27 adds a hybrid code-signing flag (kSecCSUsePostQuantumSignature); not added (unreleased OS, no Apple page). Upgrade P-256 source to Apple's GitHub policy when reachable via search.",
+   "verified": "2026-12-15",
    "logo_url": "",
    "certs": {
-    "status": "unknown",
+    "status": "announced",
     "algorithm": "",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
-    "target": ""
+    "scope": "CA certificates Apple devices trust for TLS and other purposes.",
+    "announced": "2026-12-10",
+    "target": "2027-03-15",
+    "notes": "Apple's Root Program policy 2.1 (Dec 10, 2026), as reported by NSHipster and PBX Science: no new P-256 subordinate CA certificates from Dec 10, no P-256 signing of site certificates or precertificates from January 15, 2027, and every P-256 CA certificate blocked for all trust purposes on March 15, 2027. Apple's policy text on GitHub wasn't read directly."
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Dec 15, 2026: added CryptoKit's ML-KEM and ML-DSA for developers, noted passkeys and App Attest stay classical, and added Apple's P-256 CA phase-out (site certificate signing ends Jan 15, CA certificates blocked March 15, 2027)."
   },
   {
    "slug": "ipvanish",

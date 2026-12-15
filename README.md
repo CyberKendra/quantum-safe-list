@@ -52,7 +52,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Android** | 🟡 Partly | Signatures | Operating systems | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/android?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.google/security/post-quantum-security-on-android/) |
 | **Anthropic (Claude and API)** | 🔵 Planned | Connections | Cloud & productivity apps | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/anthropic?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://openai.com/index/joint-statement-recent-advances-cryptography/) |
 | **Apple iCloud** | ⚪ Unknown | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/icloud?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-au/guide/security/quantum-secure-cryptography-apple-devices-secc7c82e533/web) |
-| **Apple Safari** | 🟢 Protected | Connections | Web browsers | Dec 14, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/safari?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-gb/122756) |
+| **Apple Safari** | 🟢 Protected | Connections | Web browsers | Dec 15, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/safari?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-gb/122756) |
 | **Appwrite** | 🟢 Protected | Connections | Developer tools | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/appwrite?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://appwrite.io/changelog/entry/2026-12-03) |
 | **Aptos** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/aptos?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cryptobriefing.com/aptos-usdc-vault-post-quantum-security/) |
 | **Atlassian Cloud (Jira, Confluence, Bitbucket)** | ⚪ Unknown | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/atlassian?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.atlassian.com/security-and-access-policies/docs/supported-security-protocols-for-atlassian-cloud-products/) |
@@ -176,7 +176,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **IBM (Z, LinuxONE and Power servers)** | 🔵 Planned | Connections | Cloud, hosting & CDN | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ibm?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography) |
 | **iMessage** | 🟢 Protected | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/imessage?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://security.apple.com/blog/imessage-pq3/) |
-| **iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)** | 🟢 Protected | Connections | Operating systems | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/apple-os?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-mt/122756) |
+| **iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)** | 🟢 Protected | Connections | Operating systems | Dec 15, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/apple-os?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-mt/122756) |
 | **IPVanish** | 🟡 Partly | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ipvanish?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://quantumzeitgeist.com/?p=375619) |
 
 ### J
@@ -397,6 +397,8 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 15, 2026: iPhone, iPad and Mac (iOS 26, macOS Tahoe 26): Certificates ⚪ Unknown → 🔵 Planned
+- Dec 15, 2026: iPhone, iPad and Mac (iOS 26, macOS Tahoe 26): Signatures ⚪ Unknown → 🟡 Off by default
 - Dec 15, 2026: Added Gemini (crypto exchange)
 - Dec 15, 2026: Added FreeBSD
 - Dec 15, 2026: Added Aviatrix Cloud Native Security Fabric
@@ -405,8 +407,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 14, 2026: Added Bitget
 - Dec 14, 2026: Mozilla Firefox: Certificates ⚪ Unknown → 🔵 Planned
 - Dec 14, 2026: Added Google Trust Services
-- Dec 14, 2026: Added CIQ RLC Pro (Rocky Linux 9)
-- Dec 14, 2026: Apple Safari: Certificates ⚪ Unknown → 🔵 Planned
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -429,7 +429,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-15.1510). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-15.1528). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

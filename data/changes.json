@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-15T15:28:16Z",
+  "type": "status",
+  "slug": "apple-os",
+  "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
+  "part": "certs",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-15T15:28:16Z",
+  "type": "status",
+  "slug": "apple-os",
+  "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
+  "part": "auth",
+  "from": "unknown",
+  "to": "optin"
+ },
+ {
   "date": "2026-12-15T15:10:32Z",
   "type": "added",
   "slug": "gemini-exchange",

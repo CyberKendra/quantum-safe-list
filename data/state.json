@@ -1,8 +1,8 @@
 {
- "hash": "43e566a6ec3d888df509136b66473ba9114f7f977686ba3686946869e48fa5e9",
- "built_at": "2026-12-15T15:10:32Z",
- "dataset_version": "2026-12-15.1510",
- "data_changed_at": "2026-12-15T15:10:32Z",
+ "hash": "3e1b1d381af994a31dc69d4bd6970d4ec12d0186cf5707518737b02b46c22269",
+ "built_at": "2026-12-15T15:28:24Z",
+ "dataset_version": "2026-12-15.1528",
+ "data_changed_at": "2026-12-15T15:28:24Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -72,7 +72,7 @@
    "transport": "on",
    "auth": "none",
    "certs": "announced",
-   "verified": "2026-12-14"
+   "verified": "2026-12-15"
   },
   "appwrite": {
    "name": "Appwrite",
@@ -658,9 +658,9 @@
   "apple-os": {
    "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
    "transport": "on",
-   "auth": "unknown",
-   "certs": "unknown",
-   "verified": "2026-12-04"
+   "auth": "optin",
+   "certs": "announced",
+   "verified": "2026-12-15"
   },
   "ipvanish": {
    "name": "IPVanish",
