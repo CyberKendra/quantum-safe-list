@@ -1,8 +1,8 @@
 {
- "hash": "3e1b1d381af994a31dc69d4bd6970d4ec12d0186cf5707518737b02b46c22269",
- "built_at": "2026-12-15T15:28:24Z",
- "dataset_version": "2026-12-15.1528",
- "data_changed_at": "2026-12-15T15:28:24Z",
+ "hash": "a0b795f6ad3219f8facdc893762ba3b95299be5402c3ffe1caa49b8deebfba76",
+ "built_at": "2026-12-15T16:13:16Z",
+ "dataset_version": "2026-12-15.1613",
+ "data_changed_at": "2026-12-15T16:13:16Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -463,6 +463,13 @@
    "name": "Filecoin",
    "transport": "partial",
    "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-15"
+  },
+  "finharbor": {
+   "name": "FINHARBOR CORE",
+   "transport": "on",
+   "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-15"
   },
@@ -990,6 +997,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-12"
+  },
+  "phemex": {
+   "name": "Phemex",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-15"
   },
   "photon": {
    "name": "Photon",

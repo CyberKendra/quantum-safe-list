@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-15T16:13:07Z",
+  "type": "added",
+  "slug": "phemex",
+  "name": "Phemex"
+ },
+ {
+  "date": "2026-12-15T16:13:07Z",
+  "type": "added",
+  "slug": "finharbor",
+  "name": "FINHARBOR CORE"
+ },
+ {
   "date": "2026-12-15T15:28:16Z",
   "type": "status",
   "slug": "apple-os",

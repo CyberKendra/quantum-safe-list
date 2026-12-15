@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-15.1528",
- "generated_at": "2026-12-15T15:28:24Z",
+ "dataset_version": "2026-12-15.1613",
+ "generated_at": "2026-12-15T16:13:16Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4228,6 +4228,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Dec 15, 2026: key exchange updated after a reader correction. Lotus gets hybrid X25519MLKEM768 on QUIC and TLS through Go's TLS defaults; Forest isn't confirmed, and a hybrid Noise handshake is only a draft libp2p proposal."
+  },
+  {
+   "slug": "finharbor",
+   "name": "FINHARBOR CORE",
+   "vendor": "FinHarbor",
+   "category": "cloud-apps",
+   "website": "",
+   "summary": "Yes, by FinHarbor's own account: it says its banking and payments platform now uses hybrid ML-KEM-1024 key exchange for outside connections with no classical-only option, and ML-DSA-87 signs sign-in tokens and exchange rates. This comes from a sponsored release nobody has checked independently.",
+   "transport": {
+    "status": "on",
+    "algorithm": "SecP384r1MLKEM1024 (X25519MLKEM768 for browsers)",
+    "since": "",
+    "scope": "External TLS connections",
+    "notes": "FinHarbor says only these two hybrid groups are enabled on its external TLS, so there's no classical-only fallback. No rollout date given. FinHarbor says this isn't NSA certification or full CNSA 2.0 conformity.",
+    "announced": "2026-12-15",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA-87",
+    "since": "",
+    "scope": "Single sign-on and service access tokens; signed exchange rates",
+    "notes": "Replaces RS256 for tokens and RSA-2048/SHA-256 for exchange-rate signing. Certificates aren't mentioned.",
+    "announced": "2026-12-15",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on, per FinHarbor. Clients connecting from older software need TLS 1.3 with hybrid post-quantum support.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "FinHarbor Implements Post-Quantum Cryptography Based on NSA's CNSA 2.0",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421845/0/en/finharbor-implements-post-quantum-cryptography-based-on-nsa-s-cnsa-2-0.html",
+     "publisher": "FinHarbor via GlobeNewswire (sponsored)",
+     "date": "2026-12-15",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 15 on Vivek's yes. Sponsored release, vendor claims only, Nicosia-based. Category cloud-apps (no finance category). Recheck for docs or independent scan.",
+   "verified": "2026-12-15",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 15, 2026: added. FinHarbor says its banking platform uses hybrid ML-KEM-1024 TLS with no classical-only fallback and ML-DSA-87 for tokens and exchange rates; vendor claim, unverified."
   },
   {
    "slug": "fireblocks",
@@ -9067,6 +9120,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Phantom: about 90% of requests to its services already use post-quantum key exchange; wallet signatures follow Solana's post-quantum backup keys, targeted for March 31, 2027 and added in the app."
+  },
+  {
+   "slug": "phemex",
+   "name": "Phemex",
+   "vendor": "Phemex",
+   "category": "crypto",
+   "website": "https://phemex.com/",
+   "summary": "Not yet: Phemex says it is mapping every place it uses encryption, rotating wallet addresses to limit exposed public keys, and has built its wallets to take post-quantum signatures once chains approve them. It names no algorithm or date. API users are asked to move to TLS 1.3 and test hybrid post-quantum connections.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "API and vAPI gateways",
+    "notes": "Dec 7: TLS 1.2 retirement on API gateways announced. Dec 15 release asks API users to upgrade to TLS 1.3 and test hybrid PQC compatibility; it doesn't say hybrid key exchange is on.",
+    "announced": "2026-12-15",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Approved post-quantum signatures (none named)",
+    "since": "",
+    "scope": "Exchange wallets",
+    "notes": "Wallet architecture designed to accept approved post-quantum signature schemes; address rotation and smaller hot wallets reduce exposure only. Phemex says these don't replace future signature upgrades.",
+    "announced": "2026-12-15",
+    "target": "As each blockchain supports post-quantum signatures"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Regular customers have nothing to do. API users: move to TLS 1.3 and test hybrid post-quantum connections.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421917/0/en/phemex-marks-7th-anniversary-with-post-quantum-security-preparations.html",
+     "publisher": "Phemex via GlobeNewswire",
+     "date": "2026-12-15",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 15 on Vivek's yes. Phemex's own release (claims are its own). Recheck for named schemes, dates or hybrid TLS going live.",
+   "verified": "2026-12-15",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 15, 2026: added. Phemex is inventorying its encryption, rotating wallet addresses and readying wallets for post-quantum signatures; no algorithm or date. API users are asked to move to TLS 1.3."
   },
   {
    "slug": "photon",
