@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-15T15:10:32Z",
+  "type": "added",
+  "slug": "gemini-exchange",
+  "name": "Gemini (crypto exchange)"
+ },
+ {
+  "date": "2026-12-15T15:10:32Z",
+  "type": "added",
+  "slug": "freebsd",
+  "name": "FreeBSD"
+ },
+ {
+  "date": "2026-12-15T15:10:32Z",
+  "type": "added",
+  "slug": "aviatrix",
+  "name": "Aviatrix Cloud Native Security Fabric"
+ },
+ {
   "date": "2026-12-15T04:26:15Z",
   "type": "status",
   "slug": "filecoin",

@@ -1,8 +1,8 @@
 {
- "hash": "b024bd0b9464a205527539d162305b5eb8bc0fa65e8f8fde501c2a602662fee4",
- "built_at": "2026-12-15T04:26:22Z",
- "dataset_version": "2026-12-15.0426",
- "data_changed_at": "2026-12-15T04:26:22Z",
+ "hash": "43e566a6ec3d888df509136b66473ba9114f7f977686ba3686946869e48fa5e9",
+ "built_at": "2026-12-15T15:10:32Z",
+ "dataset_version": "2026-12-15.1510",
+ "data_changed_at": "2026-12-15T15:10:32Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -108,6 +108,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-07"
+  },
+  "aviatrix": {
+   "name": "Aviatrix Cloud Native Security Fabric",
+   "transport": "announced",
+   "auth": "none",
+   "certs": "unknown",
+   "verified": "2026-12-15"
   },
   "aws-lc": {
    "name": "AWS-LC",
@@ -486,6 +493,20 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "freebsd": {
+   "name": "FreeBSD",
+   "transport": "partial",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-15"
+  },
+  "gemini-exchange": {
+   "name": "Gemini (crypto exchange)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-15"
   },
   "geotab": {
    "name": "Geotab",

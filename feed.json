@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-15.0426",
- "generated_at": "2026-12-15T04:26:22Z",
+ "dataset_version": "2026-12-15.1510",
+ "generated_at": "2026-12-15T15:10:32Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -955,6 +955,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Avalanche: experimental ML-DSA signature check published Dec 7; not live on any network, P-Chain/X-Chain opt-in planned."
+  },
+  {
+   "slug": "aviatrix",
+   "name": "Aviatrix Cloud Native Security Fabric",
+   "vendor": "Aviatrix",
+   "category": "network-security",
+   "website": "https://aviatrix.ai/",
+   "summary": "Coming Dec 22: Aviatrix says version 10.2 of its cloud networking fabric turns on hybrid ML-KEM-1024 key exchange by default for connections within a cloud, between clouds and from cloud to edge. Logins and authentication stay classical, and existing customers need to upgrade to 10.2.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "ML-KEM-1024 hybrid with a classical key exchange",
+    "since": "",
+    "scope": "Intra-cloud, cloud-to-cloud and cloud-to-edge connections; partner and remote-user connections planned",
+    "notes": "On by default in 10.2, according to Aviatrix's Dec 15, 2026 press release. The classical half of the hybrid isn't named.",
+    "announced": "2026-12-15",
+    "target": "2026-12-22"
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Aviatrix says authentication 'continues to use today's methods'.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Customers: plan the upgrade to Cloud Native Security Fabric 10.2 (available Dec 22, 2026) with your Aviatrix account team.",
+   "min_version": "10.2",
+   "sources": [
+    {
+     "title": "Aviatrix Cloud Native Security Fabric 10.2 Puts Post-Quantum Encryption on Every Cloud Connection, With Crypto Agility Built In",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421380/0/en/aviatrix-cloud-native-security-fabric-10-2-puts-post-quantum-encryption-on-every-cloud-connection-with-crypto-agility-built-in.html",
+     "publisher": "Aviatrix via GlobeNewswire",
+     "date": "2026-12-15",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 15 on Vivek's yes. Aviatrix's own press release text (GlobeNewswire); not found on aviatrix.ai yet. Help Net Security not cited (competitor rule). Move transport to on after Dec 22 release is confirmed.",
+   "verified": "2026-12-15",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 15, 2026: added. Aviatrix's 10.2 release, due Dec 22, turns on hybrid ML-KEM-1024 key exchange by default for cloud connections; authentication stays classical."
   },
   {
    "slug": "aws-lc",
@@ -4421,6 +4474,119 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "freebsd",
+   "name": "FreeBSD",
+   "vendor": "The FreeBSD Project",
+   "category": "operating-systems",
+   "website": "https://www.freebsd.org/",
+   "summary": "Partly: FreeBSD 15.2 ships OpenSSH 10.6p2, which uses hybrid ML-KEM key exchange by default, and now creates hybrid ML-DSA-44/Ed25519 SSH host keys automatically. Clients only use those host keys if they run a recent OpenSSH, and other parts of the system aren't covered.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "mlkem768x25519-sha256 (SSH, OpenSSH default)",
+    "since": "2026-12-15",
+    "scope": "SSH connections to and from FreeBSD 15.2. TLS through the bundled OpenSSL 3.5.9 isn't covered by this entry.",
+    "notes": "FreeBSD's Dec 15, 2026 announcement says OpenSSH is now 10.6p2; OpenSSH has made hybrid ML-KEM its default key exchange since version 10.0.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519 host keys)",
+    "since": "2026-12-15",
+    "scope": "SSH host keys. Clients need a recent OpenSSH (10.6 or later) to use them; user keys stay classical unless you make new ones.",
+    "notes": "FreeBSD's announcement: 'hybrid ML-DSA-44/Ed25519 host keys are now automatically created'. It doesn't say whether this applies to upgraded systems as well as new installs.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update to FreeBSD 15.2. Use OpenSSH 10.6 or later on the computers you connect from so they pick the post-quantum host key.",
+   "min_version": "15.2-RELEASE",
+   "sources": [
+    {
+     "title": "FreeBSD 15.2-RELEASE Announcement",
+     "url": "https://www.freebsd.org/releases/15.2R/announce/",
+     "publisher": "The FreeBSD Project",
+     "date": "2026-12-15",
+     "first_party": true
+    },
+    {
+     "title": "OpenSSH 10.0 release notes (mlkem768x25519-sha256 default)",
+     "url": "https://www.openssh.org/txt/release-10.0",
+     "publisher": "OpenSSH",
+     "date": "2025-04-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 15 on Vivek's yes. Announcement doesn't say new installs only vs upgrades; check relnotes. OpenSSL 3.5.9 bundled; TLS defaults not assessed.",
+   "verified": "2026-12-15",
+   "logo_url": "",
+   "lead": "",
+   "change_note": "Dec 15, 2026: added. FreeBSD 15.2 ships OpenSSH 10.6p2 with hybrid ML-KEM key exchange by default and creates hybrid ML-DSA-44/Ed25519 SSH host keys automatically."
+  },
+  {
+   "slug": "gemini-exchange",
+   "name": "Gemini (crypto exchange)",
+   "vendor": "Gemini",
+   "category": "crypto",
+   "website": "https://www.gemini.com/",
+   "summary": "Not yet: Gemini says it will send leftover funds to fresh change addresses on Bitcoin, Zcash and similar chains over the coming months and spread large balances across more addresses, which reduces exposure but isn't post-quantum protection. It will adopt each chain's post-quantum signatures once they exist; no algorithm or date is given.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Each blockchain's own post-quantum scheme (none named)",
+    "since": "",
+    "scope": "Customer funds held on UTXO chains such as Bitcoin and Zcash",
+    "notes": "CISO Tarik Saleh's Dec 11, 2026 post: fresh change addresses so leftover funds never return to an address whose key is public, spreading large balances, limiting how long any key stays exposed. These reduce exposure only; they aren't post-quantum cryptography.",
+    "announced": "2026-12-11",
+    "target": "Fresh change addresses over the coming months; new signatures as each chain upgrades"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Ignore anyone asking you to move funds for 'quantum safety'.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "A security manifesto for the post-quantum era",
+     "url": "https://www.gemini.com/blog/a-security-manifesto-for-the-post-quantum-era",
+     "publisher": "Gemini",
+     "date": "2026-12-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 15 on Vivek's yes. Exchange, not Google's Gemini AI. Recheck for named schemes or dates.",
+   "verified": "2026-12-15",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 15, 2026: added. Gemini plans fresh change addresses and spread-out balances to cut quantum exposure, and will adopt each chain's post-quantum signatures as they ship; no algorithm or date."
   },
   {
    "slug": "geotab",
