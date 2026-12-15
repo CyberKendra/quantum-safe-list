@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-15.0416",
- "generated_at": "2026-12-15T04:16:15Z",
+ "dataset_version": "2026-12-15.0426",
+ "generated_at": "2026-12-15T04:26:22Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4094,15 +4094,15 @@
    "vendor": "Filecoin",
    "category": "crypto",
    "website": "https://filecoin.io/",
-   "summary": "Not yet: Filecoin plans to be fully quantum-safe by the end of 2027, starting with post-quantum accounts and signatures in early 2027, then consensus and storage proofs in late 2027, with old signatures retired by year end. No algorithm is named yet, and holders have nothing to do now.",
+   "summary": "Not yet for accounts: Filecoin plans post-quantum accounts and signatures in early 2027 and a fully quantum-safe network by the end of 2027, with no algorithm named yet. Lotus nodes already get hybrid ML-KEM key exchange on QUIC and TLS connections through Go's TLS library; Forest nodes and Noise connections aren't confirmed.",
    "transport": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (hybrid TLS 1.3)",
     "since": "",
-    "scope": "",
-    "notes": "",
     "announced": "",
-    "target": ""
+    "target": "",
+    "scope": "Lotus node connections over QUIC and TLS. Not Noise connections over TCP. Forest not confirmed.",
+    "notes": "Lotus is built with Go 1.25.7 or later, and Go's TLS library turns on hybrid X25519MLKEM768 by default since Go 1.24; an independent libp2p QUIC census found go-libp2p negotiates it by default. Forest uses rust-libp2p 0.56 with QUIC and Noise, and whether its QUIC links use ML-KEM isn't confirmed. A hybrid Noise handshake (/noise-pq/1.0.0, X25519 plus ML-KEM-768 via X-Wing) is a working-draft proposal in the libp2p specs."
    },
    "auth": {
     "status": "announced",
@@ -4132,14 +4132,42 @@
      "publisher": "Filecoin (X)",
      "date": "2026-12-12",
      "first_party": true
+    },
+    {
+     "title": "Go 1.24 Release Notes (crypto/tls: X25519MLKEM768 enabled by default)",
+     "url": "https://go.dev/doc/go1.24",
+     "publisher": "The Go Project",
+     "date": "2025-02-11",
+     "first_party": true
+    },
+    {
+     "title": "Lotus v1.36.0 release (minimum Go 1.25.7)",
+     "url": "https://newreleases.io/project/github/filecoin-project/lotus/release/v1.36.0",
+     "publisher": "filecoin-project/lotus via newreleases.io",
+     "date": "2026-05",
+     "first_party": false
+    },
+    {
+     "title": "pq-quic: hybrid post-quantum key exchange in libp2p QUIC (census)",
+     "url": "https://github.com/paschal533/pq-quic",
+     "publisher": "paschal533 (independent)",
+     "date": "2026",
+     "first_party": false
+    },
+    {
+     "title": "libp2p specs PR #716: noise-pq/1.0.0 (working draft)",
+     "url": "https://gh.r-mj.com/libp2p/specs/pull/716/files",
+     "publisher": "libp2p specs (mirror)",
+     "date": "2026-04-28",
+     "first_party": false
     }
    ],
    "confidence": "medium",
-   "internal_notes": "X post read in browser Dec 12; it links a filecoin.io post 'Filecoin's Plan for Quantum Safety' that wasn't found by search (not opened). Algorithm not named. Recheck when the January roadmap lands.",
-   "verified": "2026-12-12",
+   "internal_notes": "X post read in browser Dec 12; it links a filecoin.io post 'Filecoin's Plan for Quantum Safety' that wasn't found by search (not opened). Algorithm not named. Recheck when the January roadmap lands. Dec 15: reader correction (via Vivek) on key exchange checked. Lotus QUIC/TLS hybrid inferred from Go default + go-libp2p census; Forest unconfirmed (rust-libp2p 0.56, rustls provider unknown); Noise PQ is spec PR #716 draft. Headline stays auth (announced).",
+   "verified": "2026-12-15",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Filecoin: plans post-quantum accounts and signatures in early 2027, consensus and storage proofs in late 2027, and retiring old signatures by the end of 2027. No algorithm named yet; details due in January."
+   "change_note": "Dec 15, 2026: key exchange updated after a reader correction. Lotus gets hybrid X25519MLKEM768 on QUIC and TLS through Go's TLS defaults; Forest isn't confirmed, and a hybrid Noise handshake is only a draft libp2p proposal."
   },
   {
    "slug": "fireblocks",

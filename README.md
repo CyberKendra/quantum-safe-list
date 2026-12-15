@@ -132,7 +132,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **F5 BIG-IP** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/f5?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://techdocs.f5.com/en-us/bigip-17-5-1/big-ip-release-notes/big-ip-new-features.html) |
 | **Facebook Messenger** | ⚪ Unknown | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/facebook-messenger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://engineering.fb.com/2023/12/06/security/building-end-to-end-security-for-messenger/) |
 | **Fastly** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fastly?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://fastly.com/blog/post-quantum-key-exchange-origins) |
-| **Filecoin** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/filecoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://x.com/Filecoin/status/2131557195594539170) |
+| **Filecoin** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 15, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/filecoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://x.com/Filecoin/status/2131557195594539170) |
 | **Fireblocks** | 🔵 Planned | Connections | Crypto & blockchains | Dec 10, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fireblocks?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.fireblocks.com/blog/post-quantum-readiness-roadmap) |
 | **Fly.io** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 10, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fly-io?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://fly.io/blog/post-quantum-blue-collar-security/) |
 | **Fordefi** | 🟡 Partly | Connections | Crypto & blockchains | Dec 10, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/fordefi?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.paxos.com/blog/accelerating-the-move-to-post-quantum-cryptography) |
@@ -394,6 +394,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 15, 2026: Filecoin: Connections ⚪ Unknown → 🟡 Partly
 - Dec 14, 2026: Added Q-Proof (Bitcoin shadow keys)
 - Dec 14, 2026: Added Bitget
 - Dec 14, 2026: Mozilla Firefox: Certificates ⚪ Unknown → 🔵 Planned
@@ -403,7 +404,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 13, 2026: Added NymVPN
 - Dec 13, 2026: Added Verge (XVG)
 - Dec 13, 2026: Added Aiven
-- Dec 13, 2026: Added CTERA
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -426,7 +426,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-15.0416). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-15.0426). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

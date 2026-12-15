@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-15T04:26:15Z",
+  "type": "status",
+  "slug": "filecoin",
+  "name": "Filecoin",
+  "part": "transport",
+  "from": "unknown",
+  "to": "partial"
+ },
+ {
   "date": "2026-12-14T15:09:56Z",
   "type": "added",
   "slug": "q-proof",

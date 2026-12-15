@@ -1,8 +1,8 @@
 {
- "hash": "d64edb31241c2f3750b439cf8c5f6ce86638f809dcea7396669d1765f1da0fd6",
- "built_at": "2026-12-15T04:16:15Z",
- "dataset_version": "2026-12-15.0416",
- "data_changed_at": "2026-12-15T04:16:15Z",
+ "hash": "b024bd0b9464a205527539d162305b5eb8bc0fa65e8f8fde501c2a602662fee4",
+ "built_at": "2026-12-15T04:26:22Z",
+ "dataset_version": "2026-12-15.0426",
+ "data_changed_at": "2026-12-15T04:26:22Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -454,10 +454,10 @@
   },
   "filecoin": {
    "name": "Filecoin",
-   "transport": "unknown",
+   "transport": "partial",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-15"
   },
   "fireblocks": {
    "name": "Fireblocks",
