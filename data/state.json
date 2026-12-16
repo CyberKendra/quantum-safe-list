@@ -1,8 +1,8 @@
 {
- "hash": "96d2bf912b9b00a2d8aee07ebd8028ba32f2725a744fd34a6e316554cde979f5",
- "built_at": "2026-12-16T17:11:29Z",
- "dataset_version": "2026-12-16.1711",
- "data_changed_at": "2026-12-16T17:11:29Z",
+ "hash": "5519c2c161b29d2af7b3a3c663579d4db134f6cc69436a27799b5cca3bf04f52",
+ "built_at": "2026-12-16T17:17:53Z",
+ "dataset_version": "2026-12-16.1717",
+ "data_changed_at": "2026-12-16T17:17:53Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -333,6 +333,13 @@
    "certs": "unknown",
    "verified": "2026-12-08"
   },
+  "confer": {
+   "name": "Confer",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-16"
+  },
   "conflux": {
    "name": "Conflux",
    "transport": "unknown",
@@ -436,7 +443,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-11"
+   "verified": "2026-12-16"
   },
   "expressvpn": {
    "name": "ExpressVPN",
@@ -682,6 +689,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "iroh": {
+   "name": "iroh",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-16"
   },
   "java": {
    "name": "Java / OpenJDK",
@@ -1280,10 +1294,10 @@
   },
   "upbit": {
    "name": "Upbit",
-   "transport": "unknown",
+   "transport": "partial",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-11"
+   "verified": "2026-12-16"
   },
   "vercel": {
    "name": "Vercel",

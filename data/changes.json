@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-16T17:17:44Z",
+  "type": "status",
+  "slug": "upbit",
+  "name": "Upbit",
+  "part": "transport",
+  "from": "unknown",
+  "to": "partial"
+ },
+ {
+  "date": "2026-12-16T17:17:44Z",
+  "type": "added",
+  "slug": "iroh",
+  "name": "iroh"
+ },
+ {
+  "date": "2026-12-16T17:17:44Z",
+  "type": "added",
+  "slug": "confer",
+  "name": "Confer"
+ },
+ {
   "date": "2026-12-16T17:11:29Z",
   "type": "added",
   "slug": "smallstep",

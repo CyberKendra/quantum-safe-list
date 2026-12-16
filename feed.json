@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-16.1711",
- "generated_at": "2026-12-16T17:11:29Z",
+ "dataset_version": "2026-12-16.1717",
+ "generated_at": "2026-12-16T17:17:53Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3027,6 +3027,59 @@
    "change_note": "Coinone has begun early assessments of post-quantum options; no plan announced (reported Dec 8)."
   },
   {
+   "slug": "confer",
+   "name": "Confer",
+   "vendor": "Confer",
+   "category": "cloud-apps",
+   "website": "https://confer.to/",
+   "summary": "Partly: Confer, the private AI chat service, says its Noise-based connection between app and server now uses a hybrid of classical elliptic-curve key exchange and ML-KEM. Its Dec 13 post doesn't name the exact algorithms or say whether every user and app version has it.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Hybrid ML-KEM + classical ECC (Noise)",
+    "since": "2026-12-13",
+    "scope": "Client-to-server transport",
+    "notes": "Moxie Marlinspike's Dec 13 post says hybrid post-quantum Noise handshakes are now rolled out in Confer. The Noise pattern named in the post is an illustration, not a stated Confer configuration.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. Keep the Confer app up to date.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Hybrid Noise",
+     "url": "https://confer.to/blog/2026/12/hybrid-noise/",
+     "publisher": "Confer blog (Moxie Marlinspike)",
+     "date": "2026-12-13",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 16 on Vivek's yes. Partial because coverage across users/versions and exact algorithms aren't stated. Recheck for docs.",
+   "verified": "2026-12-16",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 16, 2026: added. Confer says its app-to-server connection now uses hybrid ML-KEM plus classical key exchange; exact algorithms and coverage not stated."
+  },
+  {
    "slug": "conflux",
    "name": "Conflux",
    "vendor": "Conflux Foundation",
@@ -3854,7 +3907,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. The Ethereum Foundation favors shipping the Hegotá upgrade, which makes user transactions quantum-safe, in Q1 2027, and researchers have now proposed \"pq-orbit\" to move validators to hash-based leanXMSS signatures by the same date.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Ethereum's post-quantum site targets the Hegotá upgrade, which brings quantum-safe user transactions and validator key registration, for the first half of 2027, but no fork has a date. Most holders have nothing to do, and it advises against specialist quantum-safe setups for now.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -3869,14 +3922,21 @@
     "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet.",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users.",
     "announced": "2026-01",
-    "target": "Q1 2027 for Hegotá (user transactions) and, under the pq-orbit proposal, validator signatures"
+    "target": "H1 2027 for Hegotá (no fork date set); pq-orbit proposal targets Q1 2027 for validators"
    },
    "action_needed": false,
-   "steps": "Nothing is required of ordinary users yet; the Ethereum Foundation says users who want protection now can use an optional 'Bunker mode' (see its Dec 8 post). Under the pq-orbit proposal, validators would later need to preregister a post-quantum key before the fork. Never follow migration links sent to you.",
+   "steps": "Nothing to do for most holders today. Follow your wallet provider's announcements, be wary of anything sold as making your account quantum-safe now (Ethereum says specialist setups aren't recommended for most users), and never share keys or seed phrases with anyone offering to 'migrate' your wallet.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Ethereum post-quantum: for you",
+     "url": "https://pq.ethereum.org/for-you/",
+     "publisher": "Ethereum (pq.ethereum.org)",
+     "date": "2026-12-14",
+     "first_party": true
+    },
     {
      "title": "PQAI #2: Cryptographic War Mode",
      "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
@@ -3901,7 +3961,7 @@
    ],
    "confidence": "high",
    "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet).",
-   "verified": "2026-12-11",
+   "verified": "2026-12-16",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -3913,7 +3973,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Ethereum researchers proposed pq-orbit, moving validators from BLS to hash-based leanXMSS signatures by Q1 2027 (devnet in weeks, testnet in about two months). It's a proposal; nothing is live and ordinary users need do nothing yet."
+   "change_note": "Dec 16, 2026: Ethereum's post-quantum site now targets the first half of 2027 for Hegotá, with no fork date set. Most holders have nothing to do, and it advises against specialist quantum-safe setups for now."
   },
   {
    "slug": "expressvpn",
@@ -6263,6 +6323,59 @@
    "verified": "2026-12-04",
    "logo_url": "",
    "lead": ""
+  },
+  {
+   "slug": "iroh",
+   "name": "iroh",
+   "vendor": "n0",
+   "category": "libraries",
+   "website": "https://www.iroh.computer/",
+   "summary": "Yes for connections: iroh 1.7.0 prefers hybrid X25519MLKEM768 key exchange by default in every build, including its relay and DNS servers, and n0's public servers are updated. Older peers still connect with plain X25519. Endpoint identities remain Ed25519 until iroh 2.0.",
+   "transport": {
+    "status": "on",
+    "algorithm": "X25519MLKEM768",
+    "since": "2026-12-10",
+    "scope": "Endpoint connections, iroh-relay and iroh-dns-server HTTPS, n0's public servers",
+    "notes": "Offers both hybrid and plain X25519 shares, so older endpoints fall back to X25519. Builds with default-features off and tls-ring stay classical unless tls-ring-ml-kem is added. Requiring hybrid only is possible once every peer runs 1.7.0.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Ed25519 + ML-DSA (proposed)",
+    "since": "",
+    "scope": "Endpoint IDs",
+    "notes": "EndpointId is still an Ed25519 key. iroh 2.0 may use a hash combining Ed25519 and ML-DSA keys; 1.x to 2.0 interop is uncertain.",
+    "announced": "2026-12-10",
+    "target": "iroh 2.0"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Developers: upgrade to iroh 1.7.0, including any self-hosted relay and DNS servers (n0 recommends the aws-lc-rs backend). If you build with tls-ring, add the tls-ring-ml-kem feature.",
+   "min_version": "1.7.0",
+   "sources": [
+    {
+     "title": "iroh 1.7.0",
+     "url": "https://www.iroh.computer/blog/iroh-1-7-0",
+     "publisher": "n0 (iroh blog)",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 16 on Vivek's yes. Recheck at iroh 2.0 for PQ endpoint IDs.",
+   "verified": "2026-12-16",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 16, 2026: added. iroh 1.7.0 (Dec 10) prefers hybrid X25519MLKEM768 key exchange by default, relay and DNS servers included; endpoint IDs stay Ed25519 until iroh 2.0."
   },
   {
    "slug": "java",
@@ -11596,12 +11709,12 @@
   },
   {
    "transport": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "partial",
+    "algorithm": "Hybrid post-quantum key exchange (not named)",
     "since": "",
-    "scope": "",
-    "notes": "",
-    "announced": "",
+    "scope": "TLS 1.3 connections",
+    "notes": "Per a Dec 16, 2026 Dunamu report covered by Yonhap and crypto.news, Upbit has added hybrid post-quantum key exchange to its TLS 1.3 connections. No algorithm or date given; Dunamu's own report not found.",
+    "announced": "2026-12-16",
     "target": ""
    },
    "auth": {
@@ -11626,16 +11739,23 @@
    "steps": "Nothing to do: Upbit says balances didn't change. Ignore anyone asking you to move coins to a 'quantum safe wallet', change a wallet address or share a verification code; Upbit says it never asks for that.",
    "min_version": "",
    "logo_url": "",
-   "verified": "2026-12-11",
-   "internal_notes": "Dec 11: Upbit's own notice page refused this browser (CloudFront 403), so relied on the Blockchainreporter report on cryptonews.net. Yonhap original blocked; Dec 8 item from crypto.news.",
-   "lead": "auth",
+   "verified": "2026-12-16",
+   "internal_notes": "Dec 11: Upbit's own notice page refused this browser (CloudFront 403), so relied on the Blockchainreporter report on cryptonews.net. Yonhap original blocked; Dec 8 item from crypto.news. Dec 16: transport unknown->partial from crypto.news citing Dunamu report via Yonhap; no Dunamu/Upbit/Yonhap original reachable by search.",
+   "lead": "transport",
    "slug": "upbit",
    "name": "Upbit",
    "vendor": "Dunamu",
    "category": "crypto",
    "website": "https://upbit.com/",
-   "summary": "Precautions only: on Dec 10, 2026, Upbit moved the bitcoin it holds for customers to new cold-wallet addresses as a pre-emptive step against changes in cryptography, which keeps public keys out of view; balances didn't change. Its operator Dunamu is still evaluating other approaches, and there are no post-quantum signatures or dates yet. Upbit warns that any request to move coins to a 'quantum safe wallet' is a scam.",
+   "summary": "Partly: Dunamu says Upbit has added hybrid post-quantum key exchange to its TLS 1.3 connections, though it names no algorithm. On Dec 10, 2026, Upbit moved customer bitcoin to new cold-wallet addresses to keep public keys out of view; there are no post-quantum signatures yet. Upbit warns that any request to move coins to a 'quantum safe wallet' is a scam.",
    "sources": [
+    {
+     "title": "Dunamu report on bitcoin private keys and quantum risk",
+     "url": "https://crypto.news/bitcoin-private-key-279-trillion-years-dunamu-report/",
+     "publisher": "crypto.news (citing Dunamu via Yonhap)",
+     "date": "2026-12-16",
+     "first_party": false
+    },
     {
      "title": "Upbit Moved Its Bitcoin to New Cold Wallets, Then Warned About 'Quantum' Scams",
      "url": "https://cryptonews.net/news/security/33884836/",
@@ -11652,7 +11772,7 @@
     }
    ],
    "confidence": "medium",
-   "change_note": "Upbit moved customer bitcoin to new cold-wallet addresses on Dec 10 as a quantum precaution; balances unchanged, nothing for customers to do. It warns 'quantum safe wallet' move requests are scams. No post-quantum signatures yet."
+   "change_note": "Dec 16, 2026: Dunamu says Upbit's TLS 1.3 connections now use hybrid post-quantum key exchange (algorithm not named). Earlier, Upbit moved customer bitcoin to new cold-wallet addresses."
   },
   {
    "slug": "vercel",
