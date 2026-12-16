@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-15.1613",
- "generated_at": "2026-12-15T16:13:16Z",
+ "dataset_version": "2026-12-16.1711",
+ "generated_at": "2026-12-16T17:11:29Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3357,6 +3357,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Dash Platform protocol version 16 adds ML-DSA, SLH-DSA, hybrid P-384 and ML-KEM identity keys; no testnet or mainnet date yet."
+  },
+  {
+   "slug": "devolutions",
+   "name": "Devolutions (Cloud, Gateway, Remote Desktop Manager)",
+   "vendor": "Devolutions",
+   "category": "identity",
+   "website": "https://devolutions.net/",
+   "summary": "Partly: Devolutions Cloud and its hosted services support hybrid X25519MLKEM768 key exchange in TLS 1.3, Devolutions Gateway's TLS stack supports it, and Remote Desktop Manager prefers the post-quantum sntrup761x25519 SSH key exchange when the server offers it. Post-quantum protection for stored data has a beta aimed at mid-2027.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (TLS 1.3); sntrup761x25519 (SSH)",
+    "since": "",
+    "scope": "Devolutions Cloud and hosted services; Devolutions Gateway; Remote Desktop Manager SSH sessions",
+    "notes": "Gateway moved to the aws-lc backend, which supports X25519MLKEM768. RDM picks sntrup761x25519 when the SSH server supports it. Default state for Cloud and Gateway isn't stated; Devolutions Server isn't mentioned.",
+    "announced": "2026-12-16",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (passkeys)",
+    "since": "",
+    "scope": "Passkey support",
+    "notes": "Passkeys will add P-384 and ML-DSA; no date. Agent Identity certificates move from P-256 to P-384 from 2027.1, an interim step, not post-quantum.",
+    "announced": "2026-12-16",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on for Devolutions Cloud. Use recent Gateway and Remote Desktop Manager builds, and an SSH server that supports post-quantum key exchange.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "How Devolutions is accelerating its post-quantum transition",
+     "url": "https://devolutions.net/blog/how-devolutions-is-accelerating-its-post-quantum-transition/",
+     "publisher": "Devolutions",
+     "date": "2026-12-16",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 16 on Vivek's yes. RDM SSH is sntrup761x25519, not ML-KEM. Stored-key PQ encryption beta (X-Wing) mid-2027; fuller plan early 2027. Recheck then.",
+   "verified": "2026-12-16",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 16, 2026: added. Devolutions Cloud and Gateway support hybrid X25519MLKEM768, Remote Desktop Manager prefers post-quantum SSH key exchange, and a stored-data beta is aimed at mid-2027."
   },
   {
    "slug": "digicert",
@@ -9894,15 +9947,15 @@
    "vendor": "Sectigo",
    "category": "identity",
    "website": "https://www.sectigo.com/",
-   "summary": "Partly: Sectigo issues private ML-DSA certificates through Sectigo Certificate Manager (Private PQC, since April 2026) and runs a PQC Labs sandbox. Publicly trusted PQ certificates are not available yet; Sectigo has a test-only ML-DSA root in Microsoft's PQC TLS pilot.",
+   "summary": "Partly: Sectigo issues private ML-DSA certificates through Sectigo Certificate Manager (Private PQC, since April 2026) and runs a PQC Labs sandbox. Publicly trusted PQ certificates aren't available yet: Merkle Tree Certificates are in early access, with general availability aimed at February 2027 if Chrome approves.",
    "steps": "Existing Sectigo Private CA customers can ask for Private PQC in Sectigo Certificate Manager to test ML-DSA certificates on internal systems. Keep classical certificates for public websites until browsers accept PQ certificates.",
    "action_needed": true,
    "min_version": "",
    "confidence": "high",
    "lead": "certs",
-   "verified": "2026-12-04",
+   "verified": "2026-12-16",
    "logo_url": "",
-   "internal_notes": "No first-party statement found on when public PQ certificates are expected. Did not find Sectigo statements on hybrid TLS key exchange for its own sites. PQC Labs press release does not name algorithms.",
+   "internal_notes": "No first-party statement found on when public PQ certificates are expected. Did not find Sectigo statements on hybrid TLS key exchange for its own sites. PQC Labs press release does not name algorithms. Dec 16 release also launched a free PQCertified registry where vendors share sub-processors and PQC status.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -9926,11 +9979,18 @@
     "algorithm": "ML-DSA-44/65/87",
     "since": "2026-04-14",
     "announced": "",
-    "target": "",
+    "target": "2027-02",
     "scope": "Private CA (Sectigo Certificate Manager) and PQC Labs sandbox; not public TLS",
-    "notes": "Private PQC is hosted by Sectigo with a virtual HSM. PQC Labs sandbox (Feb 2025) is for testing only. Sectigo is one of seven CAs with an ML-DSA-87 root in Microsoft's PQC TLS Pilot (Aug 2026), test only. CA/B Forum has not approved ML-DSA for public TLS."
+    "notes": "Private PQC is hosted by Sectigo with a virtual HSM. PQC Labs sandbox (Feb 2025) is for testing only. Sectigo is one of seven CAs with an ML-DSA-87 root in Microsoft's PQC TLS Pilot (Aug 2026), test only. CA/B Forum has not approved ML-DSA for public TLS. Dec 16, 2026: Merkle Tree Certificates are in Sectigo's early access program, with general availability targeted for February 2027, subject to Chrome approval; MTCs will be issued only over ACME."
    },
    "sources": [
+    {
+     "title": "Sectigo Helps Accelerate Post-Quantum Cryptography Readiness for All With Early Access Program, Free Community Tools and Shared PQC Readiness Registry",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-sectigo-helps-accelerate-post-quantum-cryptography-readiness-for-all-with-early-access-program-free-community-tools-and-shared-pqc-readiness-registry",
+     "publisher": "Sectigo via Business Wire",
+     "date": "2026-12-16",
+     "first_party": false
+    },
     {
      "title": "Sectigo advances post-quantum readiness with Private PQC certificates built into Sectigo Certificate Manager",
      "url": "https://www.sectigo.com/resource-library/private-pqc-in-sectigo-certificate-manager",
@@ -9959,7 +10019,8 @@
      "date": "2026-10-15",
      "first_party": false
     }
-   ]
+   ],
+   "change_note": "Dec 16, 2026: Merkle Tree Certificates are in early access, with general availability targeted for February 2027, subject to Chrome approval. Sectigo also opened a free PQCertified vendor registry."
   },
   {
    "slug": "securew2",
@@ -10265,6 +10326,66 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "smallstep",
+   "name": "Smallstep (step-ca, step CLI)",
+   "vendor": "Smallstep",
+   "category": "identity",
+   "website": "https://smallstep.com/",
+   "summary": "Opt-in for testing: teams in Smallstep's post-quantum early access program can get ML-DSA certificates from a Smallstep CA with any standard ACME client, for development and test servers. Hybrid X25519MLKEM768 key exchange works in step-ca, the step CLI and Smallstep's hosted CA endpoints when the other side supports it.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768",
+    "since": "2025-04",
+    "scope": "step-ca, step CLI and Smallstep's hosted CA endpoints",
+    "notes": "Open-source step-ca v0.28.3+ and step-cli v0.28.6+ support it (Smallstep blog, Apr 2025; then off by default until its Go 1.24 move). Dec 16, 2026 release says it now works across step-ca, the CLI and hosted CA endpoints. Falls back to classical if the client lacks it.",
+    "announced": "2026-12-16",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "optin",
+    "algorithm": "ML-DSA-44/65/87 leaf keys; ML-DSA-65/87 CAs",
+    "since": "2026-12-16",
+    "scope": "Private CAs via Smallstep's post-quantum early access program, over ACME",
+    "notes": "Meant for development and testing; production use isn't mentioned. Teams must join the early access program. Not publicly trusted certificates.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "To test, join Smallstep's post-quantum early access program and request ML-DSA certificates with your usual ACME client. Keep step-ca and the step CLI up to date for hybrid key exchange.",
+   "min_version": "step-ca 0.28.3, step-cli 0.28.6 (hybrid key exchange)",
+   "sources": [
+    {
+     "title": "Smallstep Launches Post-Quantum Early Access and Operation Silent Night",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422625/0/en/smallstep-launches-post-quantum-early-access-and-operation-silent-night-to-restore-sanity-to-the-pqc-conversation.html",
+     "publisher": "Smallstep via GlobeNewswire",
+     "date": "2026-12-16",
+     "first_party": false
+    },
+    {
+     "title": "Post-quantum cryptography at Smallstep",
+     "url": "https://smallstep.com/blog/post-quantum-cryptography-at-smallstep/",
+     "publisher": "Smallstep",
+     "date": "2025-04-01",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 16 on Vivek's yes. Release doesn't say if early access is open source or commercial. Recheck for GA or production use.",
+   "verified": "2026-12-16",
+   "logo_url": "",
+   "lead": "certs",
+   "change_note": "Dec 16, 2026: added. Smallstep's early access program issues ML-DSA certificates over ACME for testing, and step-ca, the step CLI and its hosted CA support hybrid X25519MLKEM768 key exchange."
   },
   {
    "slug": "solana",

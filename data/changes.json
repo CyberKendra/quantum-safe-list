@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-16T17:11:29Z",
+  "type": "added",
+  "slug": "smallstep",
+  "name": "Smallstep (step-ca, step CLI)"
+ },
+ {
+  "date": "2026-12-16T17:11:29Z",
+  "type": "added",
+  "slug": "devolutions",
+  "name": "Devolutions (Cloud, Gateway, Remote Desktop Manager)"
+ },
+ {
   "date": "2026-12-15T16:13:07Z",
   "type": "added",
   "slug": "phemex",

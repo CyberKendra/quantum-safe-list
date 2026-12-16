@@ -1,8 +1,8 @@
 {
- "hash": "a0b795f6ad3219f8facdc893762ba3b95299be5402c3ffe1caa49b8deebfba76",
- "built_at": "2026-12-15T16:13:16Z",
- "dataset_version": "2026-12-15.1613",
- "data_changed_at": "2026-12-15T16:13:16Z",
+ "hash": "96d2bf912b9b00a2d8aee07ebd8028ba32f2725a744fd34a6e316554cde979f5",
+ "built_at": "2026-12-16T17:11:29Z",
+ "dataset_version": "2026-12-16.1711",
+ "data_changed_at": "2026-12-16T17:11:29Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -374,6 +374,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-09"
+  },
+  "devolutions": {
+   "name": "Devolutions (Cloud, Gateway, Remote Desktop Manager)",
+   "transport": "partial",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-16"
   },
   "digicert": {
    "name": "DigiCert",
@@ -1087,7 +1094,7 @@
    "transport": "unknown",
    "auth": "unknown",
    "certs": "partial",
-   "verified": "2026-12-04"
+   "verified": "2026-12-16"
   },
   "securew2": {
    "name": "SecureW2",
@@ -1123,6 +1130,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "smallstep": {
+   "name": "Smallstep (step-ca, step CLI)",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "optin",
+   "verified": "2026-12-16"
   },
   "solana": {
    "name": "Solana",
