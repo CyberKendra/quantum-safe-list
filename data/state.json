@@ -1,8 +1,8 @@
 {
- "hash": "5519c2c161b29d2af7b3a3c663579d4db134f6cc69436a27799b5cca3bf04f52",
- "built_at": "2026-12-16T17:17:53Z",
- "dataset_version": "2026-12-16.1717",
- "data_changed_at": "2026-12-16T17:17:53Z",
+ "hash": "4136c1d44e0add78a09d4fa5121539378b659c7df0c983d77b6762af6bb05beb",
+ "built_at": "2026-12-17T04:16:37Z",
+ "dataset_version": "2026-12-17.0416",
+ "data_changed_at": "2026-12-17T04:16:37Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -44,7 +44,7 @@
    "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-17"
   },
   "android": {
    "name": "Android",
@@ -1393,9 +1393,9 @@
   "zcash": {
    "name": "Zcash",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-11"
+   "verified": "2026-12-17"
   },
   "zoom": {
    "name": "Zoom",

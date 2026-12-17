@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-17T04:16:37Z",
+  "type": "status",
+  "slug": "zcash",
+  "name": "Zcash",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
   "date": "2026-12-16T17:17:44Z",
   "type": "status",
   "slug": "upbit",
