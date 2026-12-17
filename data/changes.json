@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-17T14:21:23Z",
+  "type": "added",
+  "slug": "prisma-browser",
+  "name": "Prisma Browser"
+ },
+ {
+  "date": "2026-12-17T14:21:23Z",
+  "type": "added",
+  "slug": "plaid",
+  "name": "Plaid"
+ },
+ {
+  "date": "2026-12-17T14:21:23Z",
+  "type": "added",
+  "slug": "optimism",
+  "name": "Optimism (OP Stack)"
+ },
+ {
+  "date": "2026-12-17T14:21:23Z",
+  "type": "added",
+  "slug": "obscura-vpn",
+  "name": "Obscura VPN"
+ },
+ {
   "date": "2026-12-17T04:16:37Z",
   "type": "status",
   "slug": "zcash",

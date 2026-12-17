@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-17.0416",
- "generated_at": "2026-12-17T04:16:37Z",
+ "dataset_version": "2026-12-17.1421",
+ "generated_at": "2026-12-17T14:21:23Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -8292,6 +8292,59 @@
    "change_note": "Added Oasis: plans ML-DSA or leanSPHINCS account signatures and ML-KEM key exchange, from now into 2027, with no dates; holders need do nothing yet."
   },
   {
+   "slug": "obscura-vpn",
+   "name": "Obscura VPN",
+   "vendor": "Sovereign Engineering",
+   "category": "vpn",
+   "website": "https://obscura.net/",
+   "summary": "Yes for its own servers: Obscura VPN 1.189 (Dec 16, 2026) uses hybrid post-quantum key exchange for the tunnel to Obscura's servers. The release notes name no algorithm and mention no setting. An experimental flag adds post-quantum key exchange for Mullvad exit tunnels.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid post-quantum key exchange (not named)",
+    "since": "2026-12-16",
+    "scope": "VPN tunnel to Obscura's own servers; Mullvad exit tunnel only via an experimental flag",
+    "notes": "Release notes for 1.189: 'Use post-quantum hybrid key exchange for VPN tunnel to Obscura' and 'Add experimental flag for Post-Quantum key exchange with Mullvad'. Default state inferred from the absence of a setting; platforms not stated.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update Obscura VPN to version 1.189 or later. Mullvad exit tunnels need the experimental post-quantum flag.",
+   "min_version": "1.189",
+   "sources": [
+    {
+     "title": "Obscura VPN 1.189 release notes",
+     "url": "https://freedom.tech/posts/2026-12-16-obscura-vpn-1-189/",
+     "publisher": "Freedom Tech (release notes copy)",
+     "date": "2026-12-16",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 17 on Vivek's yes. Source is a copy of the GitHub release notes; GitHub release not reached. Recheck for Obscura's own docs and algorithm.",
+   "verified": "2026-12-17",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 17, 2026: added. Obscura VPN 1.189 uses hybrid post-quantum key exchange for tunnels to its own servers, with an experimental flag for Mullvad exits."
+  },
+  {
    "slug": "okta",
    "name": "Okta",
    "vendor": "Okta",
@@ -8682,6 +8735,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added OpenVPN: hybrid ML-KEM in Access Server and Connect (macOS, iOS, Android); Windows Dec 2026, CloudConnexa Jan 2027."
+  },
+  {
+   "slug": "optimism",
+   "name": "Optimism (OP Stack)",
+   "vendor": "Optimism Foundation",
+   "category": "crypto",
+   "website": "https://optimism.io/",
+   "summary": "Not yet: OP Stack accounts and sequencer still sign with ECDSA. Optimism's roadmap moves accounts to post-quantum smart accounts and its sequencer and batch submitter to post-quantum signatures, with ECDSA accounts deprecated by January 2036, subject to governance. Co-founder Karl Floersch is reported to want that brought forward to 2027 and 2029. Users have nothing to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not yet chosen",
+    "since": "",
+    "scope": "EOA account signatures, L2 sequencer and batch submitter signatures",
+    "notes": "Roadmap (updated Nov 16, 2026): EOAs delegate to post-quantum smart accounts via EIP-7702; overlapping ECDSA and PQ paths during migration; signature scheme not decided. Dec 17 report (KuCoin brief citing ODAILY/ME News): Floersch says protocol changes in 2027 and finished wallet moves by 2029, starting with hash-based sequencer signing compatible with Ethereum's leanSPHINCS. Not confirmed by Optimism.",
+    "announced": "2026-01-14",
+    "target": "ECDSA account deprecation by January 2036 (governance approval needed)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. When migration starts, use only your wallet's official upgrade path.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "A post-quantum roadmap for the Superchain",
+     "url": "https://optimism.io/blog/a-post-quantum-roadmap-for-the-superchain",
+     "publisher": "Optimism",
+     "date": "2026-11-16",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 17 on Vivek's yes. Accelerated 2027/2029 plan only via KuCoin brief (not cited); search found no Optimism/Floersch original. Recheck.",
+   "verified": "2026-12-17",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 17, 2026: added. Optimism plans post-quantum smart accounts and sequencer signatures, ECDSA accounts out by 2036; a faster 2027 to 2029 plan is reported, not yet confirmed."
   },
   {
    "slug": "oracle",
@@ -9395,6 +9501,59 @@
    "change_note": "Added Photon: hybrid ML-KEM on its public endpoints since Dec 3, 2026."
   },
   {
+   "slug": "plaid",
+   "name": "Plaid",
+   "vendor": "Plaid",
+   "category": "cloud-apps",
+   "website": "https://plaid.com/",
+   "summary": "Partly: Plaid says its main public API uses post-quantum key exchange and most traffic across its API and bank integrations already does. The Dashboard, mutual TLS endpoints and outbound bank links follow by end of March 2027. Developers need do nothing.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Post-quantum key exchange (not named)",
+    "since": "2026-12-15",
+    "scope": "Public API (production.plaid.com) and most financial institution integrations; Dashboard, mTLS endpoints and outbound bank integrations by end of March 2027",
+    "notes": "Plaid recommends keeping TLS libraries current so clients negotiate post-quantum key exchange automatically. Internal traffic, certificates and signatures are part of a wider migration with no date.",
+    "announced": "",
+    "target": "2027-03"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing required. Keep your TLS libraries and runtimes up to date so your Plaid calls negotiate post-quantum key exchange.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography at Plaid",
+     "url": "https://plaid.com/blog/post-quantum-cryptography/",
+     "publisher": "Plaid",
+     "date": "2026-12-15",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 17 on Vivek's yes. Recheck after March 2027.",
+   "verified": "2026-12-17",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 17, 2026: added. Most Plaid API and bank-integration traffic already uses post-quantum key exchange; the rest follows by end of March 2027."
+  },
+  {
    "slug": "planetscale",
    "name": "PlanetScale",
    "vendor": "PlanetScale",
@@ -9506,6 +9665,59 @@
    },
    "lead": "auth",
    "change_note": "Added Dec 5, 2026: Polygon's Dec 3 post says native post-quantum signature verification is live on devnet, with Amoy and mainnet next."
+  },
+  {
+   "slug": "prisma-browser",
+   "name": "Prisma Browser",
+   "vendor": "Palo Alto Networks",
+   "category": "browsers",
+   "website": "https://www.paloaltonetworks.com/sase/prisma-browser",
+   "summary": "Partly: Palo Alto Networks says its Prisma Browser for businesses natively supports post-quantum connections, and admins can require them for chosen apps, categories or all web traffic, blocking apps that can't meet it. It doesn't name the algorithm or say whether it's on by default.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "Post-quantum key exchange (not named)",
+    "since": "2026-12-16",
+    "scope": "Browser connections to websites and SaaS apps",
+    "notes": "Admins can require PQC per app, per category or for all web traffic, and block sensitive apps when a site doesn't support it. Default state and algorithm not stated.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Admins: set Prisma Browser's policy to require post-quantum connections for your sensitive apps, then check which sites fail it.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography can no longer wait: Prisma Browser is ready",
+     "url": "https://paloaltonetworks.com/blog/sase/post-quantum-cryptography-can-no-longer-wait-prisma-browser-is-ready",
+     "publisher": "Palo Alto Networks",
+     "date": "2026-12-16",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 17 on Vivek's yes. Separate from palo-alto-networks (PAN-OS). Recheck for docs naming algorithm and default.",
+   "verified": "2026-12-17",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 17, 2026: added. Prisma Browser supports post-quantum connections, and admins can require them per app, category or for all traffic."
   },
   {
    "slug": "proton-mail",
@@ -10507,7 +10719,7 @@
    "vendor": "Solana Foundation",
    "category": "crypto",
    "website": "https://solana.com/",
-   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation picked Falcon for post-quantum signatures and on Dec 9, 2026 launched a 62-member Post-Quantum Working Group, including Coinbase, Mastercard, Stripe, Circle, Tether and Kraken, whose members have committed to upgrading their cryptography by March 31, 2027.",
+   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation targets March 31, 2027 for holders to secure assets on mainnet with post-quantum backup keys (Falcon-512, ML-DSA-44 or SLH-DSA), and its Quantumglow post-quantum consensus by end of 2027. A 62-member working group, including Coinbase, Mastercard and Stripe, committed to the March date.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -10519,17 +10731,24 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "Falcon (planned)",
+    "algorithm": "Falcon-512, ML-DSA-44 or SLH-DSA-128s backup keys (planned)",
     "since": "",
     "announced": "2026-04-27",
-    "target": "March 31, 2027 (working group members' cryptography upgrades)",
+    "target": "March 31, 2027 (post-quantum backup keys on mainnet); end of 2027 (Quantumglow consensus)",
     "scope": "Wallet signatures that control funds. Planned in steps: post-quantum scheme for new wallets, then migration of existing wallets.",
-    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana."
+    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today."
    },
    "action_needed": false,
-   "steps": "Nothing to do yet. When post-quantum wallets arrive, move funds only through your wallet's official upgrade, never through links sent to you.",
+   "steps": "Nothing to do yet. When wallets offer post-quantum backup keys, register one through your wallet's official app, and never through links sent to you.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Solana is going post-quantum",
+     "url": "https://solana.com/news/solana-is-going-post-quantum",
+     "publisher": "Solana Foundation",
+     "date": "2026-12-03",
+     "first_party": true
+    },
     {
      "title": "Announcing Solana's Post-Quantum Working Group",
      "url": "https://x.com/solana/status/2130665286491672655",
@@ -10553,8 +10772,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only).",
-   "verified": "2026-12-10",
+   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added.",
+   "verified": "2026-12-17",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -10566,7 +10785,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Solana launched a 62-member Post-Quantum Working Group (Coinbase, Mastercard, Stripe, Circle, Tether and others), whose members committed to upgrading their cryptography by March 31, 2027."
+   "change_note": "Dec 17, 2026: the Solana Foundation targets March 31, 2027 for post-quantum backup keys on mainnet and end of 2027 for its Quantumglow post-quantum consensus."
   },
   {
    "slug": "sonic",
@@ -10872,7 +11091,7 @@
     "algorithm": "ML-KEM layered on top of WireGuard's Curve25519 exchange (hybrid); Dausos uses hybrid X25519 + ML-KEM-768",
     "since": "2026-01-19",
     "scope": "Surfshark's WireGuard in its apps: launched on macOS, Linux and Android (Jan 2026); iOS has it as of Oct 2026; Windows per press (Oct 2026). Dausos protocol on macOS and Windows (app 7.0.0). Not OpenVPN; not manual WireGuard configs.",
-    "notes": "Surfshark says protection is 'automatically on when you use WireGuard'. Its protocols page (modified 2026-11-11) lists WireGuard PQ for macOS, Android and Linux; first-party Oct 2026 post adds iOS. Windows WireGuard PQ is stated only by TechRadar. Surfshark's own January posts do not name the algorithm; ML-KEM is named in its Oct 2026 post and in press. Its help center (updated 2026-12-03) lists Linux protocols as OpenVPN only, which conflicts with the Linux PQ launch claim; not resolved.",
+    "notes": "Surfshark says protection is 'automatically on when you use WireGuard'. Its protocols page (modified 2026-11-11) lists WireGuard PQ for macOS, Android and Linux; first-party Oct 2026 post adds iOS. Windows WireGuard PQ is stated only by TechRadar. Surfshark's own January posts do not name the algorithm; ML-KEM is named in its Oct 2026 post and in press. Its help center (updated 2026-12-03) lists Linux protocols as OpenVPN only, which conflicts with the Linux PQ launch claim; not resolved. Dec 16, 2026: Surfshark's Dausos page says the protocol is now open source (Windows and macOS, chosen in Settings > VPN Settings > Protocol). Surfshark's Dausos technical overview names hybrid X25519 + ML-KEM-768 (Kyber768) and ML-DSA server certificates; a press report of ML-KEM-1024 and ML-DSA-87 in Dausos 1.1.0 is not confirmed by Surfshark.",
     "announced": "",
     "target": ""
    },
@@ -10889,6 +11108,20 @@
    "steps": "Select WireGuard (or Dausos where offered) in Settings > VPN settings > Protocol and keep the app updated; avoid OpenVPN and manual configurations.",
    "min_version": "Windows 7.0.0 for Dausos",
    "sources": [
+    {
+     "title": "Dausos protocol (now open source)",
+     "url": "https://surfshark.com/features/surfshark-vpn-protocols/dausos",
+     "publisher": "Surfshark",
+     "date": "2026-12-16",
+     "first_party": true
+    },
+    {
+     "title": "Dausos protocol technical overview",
+     "url": "https://surfshark.com/media/Dausos_protocol_technical_overview.pdf",
+     "publisher": "Surfshark",
+     "date": "",
+     "first_party": true
+    },
     {
      "title": "Surfshark launches post-quantum protection on WireGuard",
      "url": "https://surfshark.com/blog/surfshark-launches-post-quantum-protection-on-wireguard",
@@ -10954,8 +11187,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Per-platform coverage is inconsistent across sources: first-party says ML-DSA WireGuard on iOS and macOS only; TechRadar says iOS, macOS and Windows. Windows WireGuard PQ and Dausos algorithm details rely on press. Default status of ML-DSA auth not stated anywhere.",
-   "verified": "2026-12-04",
+   "internal_notes": "Per-platform coverage is inconsistent across sources: first-party says ML-DSA WireGuard on iOS and macOS only; TechRadar says iOS, macOS and Windows. Windows WireGuard PQ and Dausos algorithm details rely on press. Default status of ML-DSA auth not stated anywhere. Dec 17: Dausos open-sourced per Surfshark's feature page; ML-KEM-1024/ML-DSA-87, v1.1.0 and Apache 2.0 only in CyberInsider (competitor, not cited); kept ML-KEM-768 per Surfshark's own overview.",
+   "verified": "2026-12-17",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -10966,7 +11199,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "",
+   "change_note": "Dec 17, 2026: Surfshark has made its post-quantum Dausos protocol open source. Surfshark's own technical overview names hybrid X25519 + ML-KEM-768 key exchange and ML-DSA server certificates."
   },
   {
    "slug": "tailscale",

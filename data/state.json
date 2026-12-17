@@ -1,8 +1,8 @@
 {
- "hash": "4136c1d44e0add78a09d4fa5121539378b659c7df0c983d77b6762af6bb05beb",
- "built_at": "2026-12-17T04:16:37Z",
- "dataset_version": "2026-12-17.0416",
- "data_changed_at": "2026-12-17T04:16:37Z",
+ "hash": "6f515830a23d3079685d9dcebfdd8fbfec2b0a67060241ba67ab8d139f8c1422",
+ "built_at": "2026-12-17T14:21:23Z",
+ "dataset_version": "2026-12-17.1421",
+ "data_changed_at": "2026-12-17T14:21:23Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -907,6 +907,13 @@
    "certs": "unknown",
    "verified": "2026-12-10"
   },
+  "obscura-vpn": {
+   "name": "Obscura VPN",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-17"
+  },
   "okta": {
    "name": "Okta",
    "transport": "announced",
@@ -948,6 +955,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "optimism": {
+   "name": "Optimism (OP Stack)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-17"
   },
   "oracle": {
    "name": "Oracle (Database, Java, Linux)",
@@ -1033,6 +1047,13 @@
    "certs": "unknown",
    "verified": "2026-12-05"
   },
+  "plaid": {
+   "name": "Plaid",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-17"
+  },
   "planetscale": {
    "name": "PlanetScale",
    "transport": "partial",
@@ -1046,6 +1067,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "prisma-browser": {
+   "name": "Prisma Browser",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-17"
   },
   "proton-mail": {
    "name": "Proton Mail",
@@ -1157,7 +1185,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-10"
+   "verified": "2026-12-17"
   },
   "sonic": {
    "name": "Sonic",
@@ -1199,7 +1227,7 @@
    "transport": "partial",
    "auth": "partial",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-17"
   },
   "tailscale": {
    "name": "Tailscale",
