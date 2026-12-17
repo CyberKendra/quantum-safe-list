@@ -1,148 +1,126 @@
 {
- "fetched_at": "2026-12-14T14:28:15Z",
+ "fetched_at": "2026-12-17T22:49:22Z",
  "posts": [
   {
-   "title": "Etherscan Says Hackers Breached Some Servers via NemesIIS and IIS2Bleed Microsoft IIS Flaws",
-   "url": "https://www.cyberkendra.com/2026/12/etherscan-breach-nemesiis-iis2bleed.html",
-   "date": "2026-12-14",
+   "title": "Candiru Built Zero-Click WeChat Exploit for Android, Then Left Its Console Exposed Online, Citizen Lab Says",
+   "url": "https://www.cyberkendra.com/2026/12/candiru-wechat-zero-click-exploit.html",
+   "date": "2026-12-17",
    "categories": [
     "Security",
-    "Data Breached"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Microsoft Azure Outage: IndiGo Cancels 269 Flights",
-   "url": "https://www.cyberkendra.com/2026/12/microsoft-azure-outage-indigo-flights-cancelled.html",
-   "date": "2026-12-14",
-   "categories": [
-    "Outage",
-    "Microsoft",
-    "Azure Outage",
-    "Cloud Outage",
-    "Flight Cancellation",
-    "IndiGo",
-    "Microsoft Azure",
-    "Microsoft Outage"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Google Builds Post-Quantum Security Into Android From the Chip Up, but Network Protection Has No Date",
-   "url": "https://www.cyberkendra.com/2026/12/android-post-quantum-security-pixel-11-play-signing.html",
-   "date": "2026-12-11",
-   "categories": [
-    "Android",
-    "Encryption",
-    "Android 17",
-    "Google Pixel",
-    "Google Play",
-    "ML-DSA",
-    "ML-KEM",
-    "Pixel 11",
-    "Quantum Computing",
-    "Quantum Cryptography"
-   ],
-   "pq": true
-  },
-  {
-   "title": "Inspecting STL Files Safely: Privacy, Integrity and Print Checks Before You Upload or Slice",
-   "url": "https://www.cyberkendra.com/2026/12/inspecting-stl-files-safely-privacy-integrity-and-print-checks-before-you-upload-or-slice.html",
-   "date": "2026-12-11",
-   "categories": [
     "Privacy",
-    "Tips"
+    "Research",
+    "BADFRIEND",
+    "Candiru WeChat exploit",
+    "WeChat zero-click"
    ],
    "pq": false
   },
   {
-   "title": "Exploited FortiManager Flaw CVE-2026-147577 Hits the Builds Fortinet Told Admins to Install",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-147577-fortimanager-auth-bypass-exploited.html",
-   "date": "2026-12-11",
+   "title": "UserWay Accessibility Widget Hacked to Deliver Credit Card Skimmers to Online Stores",
+   "url": "https://www.cyberkendra.com/2026/12/userway-widget-compromised-card-skimmer.html",
+   "date": "2026-12-17",
+   "categories": [
+    "Security",
+    "Scam",
+    "Credit Card Skimmers"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
+   "url": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
+   "date": "2026-12-17",
    "categories": [
     "Security",
     "Vulnerability",
-    "CISA KEV",
-    "CVE-2026-147577",
-    "FortiAnalyzer",
-    "FortiManager",
-    "fortinet",
-    "Zero-Day"
+    "CVE-2026-151113",
+    "PHP security update"
    ],
    "pq": false
   },
   {
-   "title": "Microsoft Ships Emergency IIS Patch for Exploited Login Bypass CVE-2026-105519",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-105519-iis-out-of-band-update.html",
-   "date": "2026-12-11",
+   "title": "Google Launches Gemini Titanium Cyber AI Model, but Only Vetted Defenders Can Use It",
+   "url": "https://www.cyberkendra.com/2026/12/google-gemini-titanium-cyber-model.html",
+   "date": "2026-12-16",
    "categories": [
-    "Microsoft",
-    "Security",
-    "Vulnerability",
-    "ASP.NET",
-    "CISA KEV",
-    "CVE-2026-105519",
-    "IIS",
-    "Out-of-Band Update",
-    "Windows Server",
-    "Zero-Day"
+    "Google",
+    "AI",
+    "gemini"
    ],
    "pq": false
   },
   {
-   "title": "Exploited PAN-OS SAML Flaw CVE-2026-0342 Can Crash Firewalls, Some Fixes Not Due Until Dec 16",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-0342-pan-os-saml-flaw-exploited.html",
-   "date": "2026-12-11",
+   "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html",
+   "date": "2026-12-16",
    "categories": [
     "Security",
     "Vulnerability",
-    "CVE-2026-0342",
-    "GlobalProtect",
-    "Palo Alto Networks",
-    "PAN-OS",
-    "SAML",
-    "Zero-Day"
+    "Cisco ASA vulnerability",
+    "CVE-2026-131524",
+    "CVE-2026-131525"
    ],
    "pq": false
   },
   {
-   "title": "Microsoft Releases Exchange Server SE CU1 — New Product Key Required, TLS 1.3 On by Default",
-   "url": "https://www.cyberkendra.com/2026/12/exchange-server-se-cu1-released.html",
-   "date": "2026-12-10",
-   "categories": [
-    "Microsoft",
-    "MS Exchange"
-   ],
-   "pq": true
-  },
-  {
-   "title": "Citrix Patches 12 NetScaler Flaws, Including Critical Bugs That Could Enable RCE",
-   "url": "https://www.cyberkendra.com/2026/12/citrix-netscaler-cve-2026-141110-patched.html",
-   "date": "2026-12-10",
+   "title": "AI-Hulud Worm Hits 385 GitHub Repositories Through Claude Code, Gemini CLI and Cursor Files",
+   "url": "https://www.cyberkendra.com/2026/12/ai-hulud-worm-ai-coding-agents.html",
+   "date": "2026-12-16",
    "categories": [
     "Security",
-    "Vulnerability",
-    "Citrix"
+    "Malware",
+    "AI Hulud"
    ],
    "pq": false
   },
   {
-   "title": "83 Crypto Firms Sign Post-Quantum Pledge, Set No Deadline",
-   "url": "https://www.cyberkendra.com/2026/12/crypto-firms-post-quantum-letter-blockchain-association.html",
-   "date": "2026-12-10",
+   "title": "Card-Not-Present Fraud After the Holidays",
+   "url": "https://www.cyberkendra.com/2026/12/card-not-present-fraud-after-the-holidays.html",
+   "date": "2026-12-16",
    "categories": [
-    "Crypto Currency",
-    "Quantum Computing",
-    "Bitcoin",
-    "Blockchain Association",
-    "Coinbase",
-    "Cryptocurrency",
-    "Fireblocks",
-    "PayPal",
-    "Post-Quantum Cryptography",
-    "Ripple"
+    "Cyber Fraud",
+    "Holiday Fraud"
    ],
-   "pq": true
+   "pq": false
+  },
+  {
+   "title": "How to Keep Company Data Out of ChatGPT",
+   "url": "https://www.cyberkendra.com/2026/12/how-to-keep-company-data-out-of-chatgpt.html",
+   "date": "2026-12-16",
+   "categories": [
+    "Tips",
+    "AI",
+    "Learn",
+    "Privacy",
+    "AI safety",
+    "chatgpt",
+    "openai"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Detecting DGA and DNS Tunneling: Why Behavioral DNS Analytics Is Critical for Modern SOCs",
+   "url": "https://www.cyberkendra.com/2026/12/detecting-dga-and-dns-tunneling-why-behavioral-dns-analytics-is-critical-for-modern-socs.html",
+   "date": "2026-12-16",
+   "categories": [
+    "Tips",
+    "DNS",
+    "DNS Tunneling"
+   ],
+   "pq": false
+  },
+  {
+   "title": "The Hidden Security Cost of Downloading Modified Game APKs",
+   "url": "https://www.cyberkendra.com/2026/12/the-hidden-security-cost-of-downloading-modified-game-apks.html",
+   "date": "2026-12-16",
+   "categories": [
+    "Cyber Fraud",
+    "Cybersecurity",
+    "Learn",
+    "Tips",
+    "Malicious APK"
+   ],
+   "pq": false
   }
  ]
 }
