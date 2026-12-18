@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-18.0413",
- "generated_at": "2026-12-18T04:13:28Z",
+ "dataset_version": "2026-12-18.0512",
+ "generated_at": "2026-12-18T05:12:51Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -12241,6 +12241,66 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added Ubuntu: 26.04 LTS ships post-quantum support, and a test-only PPA brings OpenSSL 3.5 (ML-KEM, ML-DSA, SLH-DSA, hybrid X25519MLKEM768 by default) to 24.04 LTS; OpenSSH 10 and GnuTLS planned within six months."
+  },
+  {
+   "slug": "uniswap",
+   "name": "Uniswap",
+   "vendor": "Uniswap Labs",
+   "category": "crypto",
+   "website": "https://uniswap.org/",
+   "summary": "Planned: Uniswap says it will support post-quantum accounts on Base from day one. Base targets those accounts for Q1 2027, and Uniswap is among the founding members of Base's Post-Quantum Working Group. No algorithm or date is given, and users have nothing to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Uniswap support for post-quantum accounts on Base",
+    "notes": "Per Uniswap's X post as reported by Coinfomania (Dec 18, 2026); products covered not stated. Depends on Base's own rollout (see the Base entry).",
+    "announced": "2026-12-18",
+    "target": "When Base's post-quantum accounts launch (Base targets Q1 2027)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Post-quantum accounts will come through Base and your wallet's official upgrade, never through links sent to you.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Uniswap announces post-quantum accounts coming to Base",
+     "url": "https://coinfomania.com/uniswap-announces-post-quantum-accounts-coming-to-base/",
+     "publisher": "Coinfomania (citing Uniswap on X)",
+     "date": "2026-12-18",
+     "first_party": false
+    },
+    {
+     "title": "A post-quantum roadmap for Base",
+     "url": "https://www.base.org/blog/post-quantum-roadmap",
+     "publisher": "Base",
+     "date": "2026-12-04",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Uniswap X post not read. Recheck when Base's PQ accounts launch.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. Uniswap says it will support Base's post-quantum accounts from day one; Base targets Q1 2027."
   },
   {
    "transport": {

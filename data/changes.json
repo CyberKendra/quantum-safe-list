@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T05:12:51Z",
+  "type": "added",
+  "slug": "uniswap",
+  "name": "Uniswap"
+ },
+ {
   "date": "2026-12-18T04:13:28Z",
   "type": "status",
   "slug": "xrp-ledger",

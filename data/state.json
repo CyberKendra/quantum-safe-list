@@ -1,8 +1,8 @@
 {
- "hash": "64202cb0e5dcce69496006030411bcb597e2d0c7d8ce0b16d6a9ed9daaa2069f",
- "built_at": "2026-12-18T04:13:28Z",
- "dataset_version": "2026-12-18.0413",
- "data_changed_at": "2026-12-18T04:13:28Z",
+ "hash": "a282f59616f661f9c28e95425f7f51b82ab5628b8afd67748a5971d553005670",
+ "built_at": "2026-12-18T05:12:51Z",
+ "dataset_version": "2026-12-18.0512",
+ "data_changed_at": "2026-12-18T05:12:51Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1354,6 +1354,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-12"
+  },
+  "uniswap": {
+   "name": "Uniswap",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-18"
   },
   "upbit": {
    "name": "Upbit",
