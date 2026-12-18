@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-18.1142",
- "generated_at": "2026-12-18T11:42:36Z",
+ "dataset_version": "2026-12-18.1211",
+ "generated_at": "2026-12-18T12:11:13Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -398,13 +398,13 @@
    "vendor": "Google",
    "category": "operating-systems",
    "website": "https://www.android.com/",
-   "summary": "Partly: Android 17 uses ML-DSA post-quantum signatures in Verified Boot and Keystore, and Google Play signs new apps with a hybrid post-quantum scheme by default. Pixel 11's Tensor G6 and Titan M3 chips add post-quantum secure boot from ROM. Post-quantum TLS and ML-KEM in Keystore are still to come, with no dates.",
+   "summary": "Partly: Android 17 uses ML-DSA post-quantum signatures in Verified Boot and Keystore, and Google Play signs new apps with a hybrid post-quantum scheme by default. Pixel 11's Tensor G6 and Titan M3 chips add post-quantum secure boot from ROM. Post-quantum TLS for apps has no official date, though Android 18 Beta 1's code reportedly switches it on by default.",
    "transport": {
     "status": "announced",
     "algorithm": "X25519MLKEM768 (recommended for app backends)",
     "since": "",
     "scope": "Platform TLS and Keystore key agreement",
-    "notes": "Google's Dec 10, 2026 post: Android is adding post-quantum TLS upgrades and ML-KEM in Keystore, plus Merkle Tree Certificates and post-quantum attestation chains. No dates. Google's overall migration timeline is 2029.",
+    "notes": "Google's Dec 10, 2026 post: Android is adding post-quantum TLS upgrades and ML-KEM in Keystore, plus Merkle Tree Certificates and post-quantum attestation chains. No dates. Google's overall migration timeline is 2029. Unconfirmed (medium confidence): Android Authority's Dec 14, 2026 teardown of Android 18 Beta 1 (Pixel 9 Pro XL) found hybrid X25519MLKEM768 switched on by default for apps using Conscrypt, Android's built-in TLS library, with classical key exchange kept as a fallback. Existing apps would get it without developer changes if the server supports it; Chrome and WebView already use their own post-quantum TLS. Not in Android 17. Google hasn't announced it, and it could change before Android 18's stable release.",
     "announced": "2026-12-10",
     "target": "No date; Google's migration timeline 2029"
    },
@@ -436,14 +436,21 @@
      "publisher": "Google",
      "date": "2026-12-10",
      "first_party": true
+    },
+    {
+     "title": "Android 18 Beta 1 turns on quantum-resistant encryption for apps (APK teardown)",
+     "url": "https://www.androidauthority.com/android-18-beta-1-quantum-resistant-encryption-apps-apk-teardown-3746149/",
+     "publisher": "Android Authority",
+     "date": "2026-12-14",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "Read Google's own post via WebFetch (Dec 10 copy). Android 17 shipped March 2026 per the post. No dates for PQ TLS / ML-KEM Keystore.",
-   "verified": "2026-12-11",
+   "internal_notes": "Read Google's own post via WebFetch (Dec 10 copy). Android 17 shipped March 2026 per the post. No dates for PQ TLS / ML-KEM Keystore. Dec 18: added Android 18 Beta 1 teardown finding on Vivek's yes; transport kept at announced; finding marked unconfirmed in notes (overall entry stays high, rests on Google's post).",
+   "verified": "2026-12-18",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Android: Android 17 has ML-DSA in Verified Boot and Keystore and hybrid post-quantum app signing in Google Play (default for new apps); Pixel 11 adds post-quantum secure boot. Post-quantum TLS and ML-KEM Keystore have no dates."
+   "change_note": "Dec 18, 2026: Android 18 Beta 1's code reportedly turns on hybrid X25519MLKEM768 by default for apps using Android's built-in TLS library (Android Authority teardown, Dec 14). Google hasn't confirmed it."
   },
   {
    "slug": "anthropic",
