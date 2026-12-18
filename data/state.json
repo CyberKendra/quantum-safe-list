@@ -1,8 +1,8 @@
 {
- "hash": "e3f87cb6957bef238daa733c5be04e84914d55cb05a191a4b17143955716026b",
- "built_at": "2026-12-18T08:12:52Z",
- "dataset_version": "2026-12-18.0812",
- "data_changed_at": "2026-12-18T08:12:52Z",
+ "hash": "527036bfbc6d1ce6c89c84b2c695242b7efbef8ef232e27c0cae87a2fb6e3c65",
+ "built_at": "2026-12-18T11:42:36Z",
+ "dataset_version": "2026-12-18.1142",
+ "data_changed_at": "2026-12-18T11:42:36Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -88,6 +88,13 @@
    "certs": "unknown",
    "verified": "2026-12-13"
   },
+  "arbitrum": {
+   "name": "Arbitrum",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-18"
+  },
   "asus": {
    "name": "ASUS (ExpertBook, ExpertCenter)",
    "transport": "unknown",
@@ -163,7 +170,7 @@
    "transport": "unknown",
    "auth": "none",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-18"
   },
   "bitget": {
    "name": "Bitget",

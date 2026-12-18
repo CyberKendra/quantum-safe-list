@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-18.0812",
- "generated_at": "2026-12-18T08:12:52Z",
+ "dataset_version": "2026-12-18.1142",
+ "generated_at": "2026-12-18T11:42:36Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -787,6 +787,59 @@
    "change_note": "Updated Aptos: optional SLH-DSA post-quantum signatures moved from devnet to testnet on Dec 10, 2026; mainnet still needs a governance vote."
   },
   {
+   "slug": "arbitrum",
+   "name": "Arbitrum",
+   "vendor": "Offchain Labs",
+   "category": "crypto",
+   "website": "https://arbitrum.io",
+   "summary": "Not yet: Offchain Labs, Arbitrum's developer, plans post-quantum upgrades during 2027. It has started moving the Arbitrum Security Council to post-quantum signatures, and users would register a new hash-based key (leanSPHINCS is the preferred candidate) in the first half of 2027 while keeping their addresses.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "leanSPHINCS (preferred candidate, hash-based)",
+    "since": "",
+    "scope": "Security Council multisig first; then user transaction signing via key registration",
+    "notes": "Per Offchain co-founder Ed Felten to The Block: the Security Council move needs no Ethereum or Arbitrum protocol change; user key registration opens with the ArbOS upgrade bringing Ethereum's Hegotá changes (incl. Frame Transactions), aimed at the first half of 2027 with no exact date. Addresses and balances stay the same; smart contract and passkey wallets may need a different process. Registration stays open until ECDSA is turned off, likely alongside Ethereum. Seed-phrase wallets that miss it could recover with a zero-knowledge proof.",
+    "announced": "2026-12-17",
+    "target": "2027-H1"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. When registration opens, register a post-quantum signing key through your existing wallet; keep your seed phrase as a fallback.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Arbitrum developer targets 2027 for post-quantum upgrades as co-founder warns of more immediate AI risk",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-arbitrum-developer-targets-2027-for-post-quantum-upgrades-that-would-let-users-keep-their-wallet-addresses-455922",
+     "publisher": "The Block",
+     "date": "2026-12-17",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 18 on Vivek's yes. The Block cites an Offchain blog post 'Post-Quantum Cryptography' that searches didn't surface, so not opened. Upgrade to high once Offchain's own post is read.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. Offchain Labs plans to move Arbitrum's Security Council to post-quantum signatures and let users register hash-based keys, keeping their addresses, in the first half of 2027."
+  },
+  {
    "slug": "asus",
    "name": "ASUS (ExpertBook, ExpertCenter)",
    "vendor": "ASUS",
@@ -1403,7 +1456,7 @@
    "vendor": "Bitcoin (open-source network)",
    "category": "crypto",
    "website": "https://bitcoin.org",
-   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 7, 2026 ten developers posted a design for a new output type built on hash-based SHRINCS signatures, with P-521 as an easier option, and still plan draft proposals by the end of January 2027. No activation date exists.",
+   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 17, 2026 Pieter Wuille's team revised its design as Waystone: a new P2MR output type with P-521, hash-based SHRINCS or a hybrid of the two, and no Tripwire switch-off. No activation date exists.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -1418,7 +1471,7 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date. Dec 11, 2026: developer James O'Beirne and others proposed Hashcover, a smaller opt-in alternative: P2MR (BIP 360) outputs plus SHRINCS hash-based signatures, keeping secp256k1, so wallets could require secp256k1, SHRINCS or both; it would also bring SHRINCS to Taproot script paths. It leaves out the Dec 7 design's P-521 paths and tripwire. Early: the SHRINCS draft BIP is unnumbered, no activation date, and holders would have to move coins to use it.",
+    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date. Dec 11, 2026: developer James O'Beirne and others proposed Hashcover, a smaller opt-in alternative: P2MR (BIP 360) outputs plus SHRINCS hash-based signatures, keeping secp256k1, so wallets could require secp256k1, SHRINCS or both; it would also bring SHRINCS to Taproot script paths. It leaves out the Dec 7 design's P-521 paths and tripwire. Early: the SHRINCS draft BIP is unnumbered, no activation date, and holders would have to move coins to use it. Dec 17, 2026: the Dec 7 team posted a revised proposal, Waystone, on Delving Bitcoin. It adds a P2MR output type (as in BIP 360) whose keys are P-521 Schnorr, SHRINCS (BIP 363 draft), or a hybrid where the SHRINCS signature also covers the P-521 one; each can add a secp256k1 key alongside, but standalone secp256k1 is not an option. It removes the Tripwire and expected disabling of P-521 (an opt-in tripwire could come later) and no longer requires backup SHRINCS branches. Still no dates for drafts or activation.",
     "announced": "2026-12-03",
     "target": "Draft BIPs by end of January 2027; possible 2028 rollout reported (no activation date)"
    },
@@ -1435,6 +1488,13 @@
    "steps": "Nothing to switch on. Coins at addresses whose public key has never been revealed (you haven't spent from them) are less exposed; avoid reusing addresses.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Waystone: Bitcoin cryptography upgrade proposal",
+     "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+     "publisher": "Delving Bitcoin (Pieter Wuille)",
+     "date": "2026-12-17",
+     "first_party": true
+    },
     {
      "title": "Design for a Bitcoin cryptography upgrade",
      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
@@ -1479,11 +1539,11 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement. Dec 12: Hashcover added from The Defiant's report; hashcover.org itself not opened (not in search results).",
-   "verified": "2026-12-12",
+   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement. Dec 12: Hashcover added from The Defiant's report; hashcover.org itself not opened (not in search results). Dec 18: Waystone (sipa, Dec 17) added on Vivek's yes; read the post directly.",
+   "verified": "2026-12-18",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "A second, smaller opt-in plan, Hashcover (Dec 11), would add P2MR outputs and SHRINCS signatures while keeping today's curve; early draft, no activation date. Bitcoin still has no post-quantum signatures."
+   "change_note": "Dec 17, 2026: the developer team behind the Dec 7 design revised it as Waystone, a P2MR output type with P-521, SHRINCS or a hybrid, dropping the Tripwire switch-off. Still no activation date."
   },
   {
    "slug": "bitget",
