@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-18T08:12:52Z",
+  "type": "added",
+  "slug": "jpmorgan-chase",
+  "name": "JPMorgan Chase"
+ },
+ {
+  "date": "2026-12-18T08:12:52Z",
+  "type": "added",
+  "slug": "ellipal-titan-2",
+  "name": "ELLIPAL Titan 2.0"
+ },
+ {
   "date": "2026-12-18T05:12:51Z",
   "type": "added",
   "slug": "uniswap",

@@ -1,8 +1,8 @@
 {
- "hash": "af7efd3e32cf93d3a57b28c9791df35513f029bd5eb360469beb22868d329d37",
- "built_at": "2026-12-18T06:13:52Z",
- "dataset_version": "2026-12-18.0613",
- "data_changed_at": "2026-12-18T06:13:52Z",
+ "hash": "e3f87cb6957bef238daa733c5be04e84914d55cb05a191a4b17143955716026b",
+ "built_at": "2026-12-18T08:12:52Z",
+ "dataset_version": "2026-12-18.0812",
+ "data_changed_at": "2026-12-18T08:12:52Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -438,6 +438,13 @@
    "certs": "unknown",
    "verified": "2026-12-11"
   },
+  "ellipal-titan-2": {
+   "name": "ELLIPAL Titan 2.0",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-18"
+  },
   "entrust": {
    "name": "Entrust",
    "transport": "optin",
@@ -710,6 +717,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "jpmorgan-chase": {
+   "name": "JPMorgan Chase",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-18"
   },
   "juniper": {
    "name": "Juniper Networks (Junos / SRX)",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-18.0613",
- "generated_at": "2026-12-18T06:13:52Z",
+ "dataset_version": "2026-12-18.0812",
+ "generated_at": "2026-12-18T08:12:52Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3911,6 +3911,59 @@
    "change_note": "Added ElevenLabs: hybrid X25519MLKEM768 now protects its API, web app, WebSocket agent calls and SIP-over-TLS call audio; WebRTC voice is still classical, and engineer server access moves by Feb 1, 2027."
   },
   {
+   "slug": "ellipal-titan-2",
+   "name": "ELLIPAL Titan 2.0",
+   "vendor": "ELLIPAL",
+   "category": "crypto",
+   "website": "https://www.ellipal.com",
+   "summary": "Not yet: ELLIPAL plans a Titan PQC firmware upgrade that adds post-quantum transaction signing to existing Titan 2.0 hardware wallets, starting with NEAR, Algorand and Sui in January 2027. It names no algorithms, and Bitcoin support waits on the approach Bitcoin adopts.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Transaction signing on Titan 2.0, per supported blockchain",
+    "notes": "Roadmap dated Dec 14, 2026: NEAR, Algorand and Sui January 2027; Dash February 2027; more networks in Q1 2027; Stacks asset vaults April 2027; Ethereum first half of 2027; Stacks transfers for regular accounts second half of 2027. Targets depend on each network's mainnet progress and wallet testing. No post-quantum algorithm named. No Bitcoin date; ELLIPAL is evaluating Bitcoin proposals. Keys stay offline on the same device.",
+    "announced": "2026-12-18",
+    "target": "2027-01"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Install the Titan PQC firmware once ELLIPAL releases it, then follow its upgrade guidance for each coin as that blockchain adds post-quantum accounts.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "ELLIPAL Unveils Titan PQC Roadmap and Outlines Its Preparations for Post-Quantum Bitcoin",
+     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424192/0/en/ellipal-unveils-titan-pqc-roadmap-and-outlines-its-preparations-for-post-quantum-bitcoin.html",
+     "publisher": "ELLIPAL via GlobeNewswire",
+     "date": "2026-12-18",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 18 on Vivek's yes. ELLIPAL's own release (wire copy). Recheck in Jan 2027 for the NEAR/Algorand/Sui firmware.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. ELLIPAL plans a Titan PQC firmware upgrade for Titan 2.0, starting with NEAR, Algorand and Sui in January 2027 and Ethereum in the first half of 2027."
+  },
+  {
    "slug": "entrust",
    "name": "Entrust",
    "vendor": "Entrust",
@@ -6539,6 +6592,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "jpmorgan-chase",
+   "name": "JPMorgan Chase",
+   "vendor": "JPMorgan Chase",
+   "category": "cloud-apps",
+   "website": "https://www.jpmorganchase.com",
+   "summary": "Not yet: Reuters reports that Jamie Dimon told other bank CEOs JPMorgan is racing to have parts of its business on post-quantum encryption by July 1, 2027, with the rest to follow. JPMorgan hasn't confirmed the date publicly and hasn't named algorithms.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Certain areas of the business, not the full migration",
+    "notes": "Per two people familiar, Dimon told bank CEOs at a private meeting in December; one said the bank doesn't expect all work to be done by the deadline and is working with vendors to get them ready. No JPMorgan statement on the date.",
+    "announced": "2026-12-18",
+    "target": "2027-07-01"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing for customers to do. Businesses that connect to JPMorgan should expect vendor and partner post-quantum requirements in 2027.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Exclusive: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption",
+     "url": "https://whtc.com/2026/12/18/exclusive-dimon-told-bank-ceos-jpmorgan-is-targeting-july-for-post-quantum-encryption/",
+     "publisher": "Reuters (Tatiana Bautzer, Megan Davies), via WHTC",
+     "date": "2026-12-18",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Reuters exclusive, anonymous sourcing; reuters.com/investing.com not read (fetch limit), WHTC reprint read. Raise to high if JPMorgan confirms. CK story file not live yet; no link.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 18, 2026: added. Reuters reports JPMorgan is targeting July 1, 2027 for post-quantum encryption in parts of its business; JPMorgan hasn't confirmed it."
   },
   {
    "slug": "juniper",
