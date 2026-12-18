@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "status",
+  "slug": "xrp-ledger",
+  "name": "XRP Ledger",
+  "part": "transport",
+  "from": "unknown",
+  "to": "on"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "added",
+  "slug": "trezor-safe-7",
+  "name": "Trezor Safe 7"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "added",
+  "slug": "metamask",
+  "name": "MetaMask"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "added",
+  "slug": "magnolia",
+  "name": "Magnolia"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "added",
+  "slug": "layerzero-zero",
+  "name": "LayerZero Zero"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "status",
+  "slug": "binance",
+  "name": "Binance",
+  "part": "transport",
+  "from": "announced",
+  "to": "partial"
+ },
+ {
+  "date": "2026-12-18T04:13:28Z",
+  "type": "added",
+  "slug": "asus",
+  "name": "ASUS (ExpertBook, ExpertCenter)"
+ },
+ {
   "date": "2026-12-17T14:21:23Z",
   "type": "added",
   "slug": "prisma-browser",

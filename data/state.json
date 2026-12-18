@@ -1,8 +1,8 @@
 {
- "hash": "6f515830a23d3079685d9dcebfdd8fbfec2b0a67060241ba67ab8d139f8c1422",
- "built_at": "2026-12-17T14:21:23Z",
- "dataset_version": "2026-12-17.1421",
- "data_changed_at": "2026-12-17T14:21:23Z",
+ "hash": "64202cb0e5dcce69496006030411bcb597e2d0c7d8ce0b16d6a9ed9daaa2069f",
+ "built_at": "2026-12-18T04:13:28Z",
+ "dataset_version": "2026-12-18.0413",
+ "data_changed_at": "2026-12-18T04:13:28Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -88,6 +88,13 @@
    "certs": "unknown",
    "verified": "2026-12-13"
   },
+  "asus": {
+   "name": "ASUS (ExpertBook, ExpertCenter)",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-18"
+  },
   "atlassian": {
    "name": "Atlassian Cloud (Jira, Confluence, Bitbucket)",
    "transport": "unknown",
@@ -107,7 +114,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-07"
+   "verified": "2026-12-18"
   },
   "aviatrix": {
    "name": "Aviatrix Cloud Native Security Fabric",
@@ -142,14 +149,14 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-18"
   },
   "binance": {
    "name": "Binance",
-   "transport": "announced",
+   "transport": "partial",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-18"
   },
   "bitcoin": {
    "name": "Bitcoin",
@@ -198,7 +205,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-18"
   },
   "boringssl": {
    "name": "BoringSSL",
@@ -732,6 +739,13 @@
    "certs": "unknown",
    "verified": "2026-12-12"
   },
+  "layerzero-zero": {
+   "name": "LayerZero Zero",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-18"
+  },
   "le-vpn": {
    "name": "Le VPN",
    "transport": "optin",
@@ -760,12 +774,26 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "magnolia": {
+   "name": "Magnolia",
+   "transport": "unknown",
+   "auth": "unknown",
+   "certs": "announced",
+   "verified": "2026-12-18"
+  },
   "masspay": {
    "name": "MassPay",
    "transport": "on",
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-10"
+  },
+  "metamask": {
+   "name": "MetaMask",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-18"
   },
   "microsoft-365": {
    "name": "Microsoft 365",
@@ -1185,7 +1213,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-17"
+   "verified": "2026-12-18"
   },
   "sonic": {
    "name": "Sonic",
@@ -1299,6 +1327,13 @@
    "certs": "unknown",
    "verified": "2026-12-06"
   },
+  "trezor-safe-7": {
+   "name": "Trezor Safe 7",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-18"
+  },
   "tron": {
    "name": "TRON",
    "transport": "unknown",
@@ -1406,10 +1441,10 @@
   },
   "xrp-ledger": {
    "name": "XRP Ledger",
-   "transport": "unknown",
+   "transport": "on",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-07"
+   "verified": "2026-12-18"
   },
   "yubico": {
    "name": "Yubico / YubiKey",

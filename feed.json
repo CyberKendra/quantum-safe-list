@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-17.1421",
- "generated_at": "2026-12-17T14:21:23Z",
+ "dataset_version": "2026-12-18.0413",
+ "generated_at": "2026-12-18T04:13:28Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -787,6 +787,66 @@
    "change_note": "Updated Aptos: optional SLH-DSA post-quantum signatures moved from devnet to testnet on Dec 10, 2026; mainnet still needs a governance vote."
   },
   {
+   "slug": "asus",
+   "name": "ASUS (ExpertBook, ExpertCenter)",
+   "vendor": "ASUS",
+   "category": "operating-systems",
+   "website": "https://www.asus.com/",
+   "summary": "Partly: ASUS says the security processor in select 2026 business PCs checks its own firmware with ML-DSA post-quantum signatures, so forged firmware updates are rejected. It plans this for most 2027 ExpertBook and ExpertCenter models. It names no models and gives no setup steps.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA",
+    "since": "2026-12-17",
+    "scope": "ASUS Security Processor Unit firmware verification on select 2026 commercial PCs",
+    "notes": "Availability varies by model; ASUS names none. Expanding across most of the 2027 ExpertBook and ExpertCenter lineup. ASUS's PQC algorithms passed NIST CAVP validation (June 2025).",
+    "announced": "",
+    "target": "Most 2027 ExpertBook and ExpertCenter models"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. When buying, ask ASUS which ExpertBook or ExpertCenter models include post-quantum firmware verification, and keep firmware updated.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "ASUS advances post-quantum security for commercial PCs ahead of 2030 transition milestones",
+     "url": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs",
+     "publisher": "ASUS",
+     "date": "2026-12-17",
+     "first_party": true
+    },
+    {
+     "title": "ASUS post-quantum cryptography CAVP certification",
+     "url": "https://press.asus.com/tw/news/press-releases/asus-post-quantum-cryptography-cavp/",
+     "publisher": "ASUS",
+     "date": "2025-06-11",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Partial: select models only, none named. Recheck for a model list.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. ASUS's security processor in select 2026 business PCs checks its own firmware with ML-DSA; most 2027 ExpertBook and ExpertCenter models follow."
+  },
+  {
    "slug": "atlassian",
    "name": "Atlassian Cloud (Jira, Confluence, Bitbucket)",
    "vendor": "Atlassian",
@@ -917,7 +977,7 @@
    "vendor": "Ava Labs",
    "category": "crypto",
    "website": "https://www.avax.network/",
-   "summary": "Planned, not live: on Dec 7, 2026 Ava Labs published a working, experimental add-on that lets smart-contract wallets check ML-DSA post-quantum signatures, but it isn't switched on for any network. Native post-quantum signing on the P-Chain and X-Chain is planned as opt-in, with no dates.",
+   "summary": "Testing: Ava Labs' Quill post-quantum signer is live on an Avalanche layer-1 test network, checking ML-DSA signatures so existing Safe multisig wallets can add a post-quantum approval without moving funds. It needs outside audits and a network upgrade before any mainnet use, with no date.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -929,10 +989,10 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "ML-DSA-44/65/87 (EVM precompile, proof of concept); ML-DSA and SLH-DSA hybrid owners proposed for P-Chain and X-Chain",
+    "algorithm": "ML-DSA (Quill, testnet); SLH-DSA in progress; ML-DSA and SLH-DSA hybrid owners proposed for P-Chain and X-Chain",
     "since": "",
     "scope": "Smart-contract wallet signatures (C-Chain or EVM L1s, once enabled); native P-Chain and X-Chain transaction signing, opt-in",
-    "notes": "The precompile is experimental code under review and not deployed. Ava Labs also plans to replace ICM's BLS signatures without user changes.",
+    "notes": "The precompile is experimental code under review and not deployed. Ava Labs also plans to replace ICM's BLS signatures without user changes. Dec 17, 2026 (TokenPost, The Block): Quill runs on an Avalanche-specific L1 testnet; Safe multisig users can add Quill's verifier as a signer without moving assets; EVM mainnets only after external audits, performance testing and a network upgrade (C-Chain also needs a community proposal and validator vote).",
     "announced": "2026-12-07",
     "target": "No dates"
    },
@@ -955,14 +1015,21 @@
      "publisher": "Ava Labs",
      "date": "2026-12-07",
      "first_party": true
+    },
+    {
+     "title": "Ava Labs introduces Quill for post-quantum signatures on Avalanche",
+     "url": "https://www.tokenpost.com/news/technology/77392",
+     "publisher": "TokenPost",
+     "date": "2026-12-17",
+     "first_party": false
     }
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "internal_notes": "",
-   "verified": "2026-12-07",
+   "verified": "2026-12-18",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Avalanche: experimental ML-DSA signature check published Dec 7; not live on any network, P-Chain/X-Chain opt-in planned."
+   "change_note": "Dec 18, 2026: Ava Labs' Quill post-quantum signer is live on an Avalanche test network, letting Safe multisigs add an ML-DSA approval. Audits and a network upgrade come before mainnet."
   },
   {
    "slug": "aviatrix",
@@ -1216,7 +1283,7 @@
    "vendor": "Coinbase",
    "category": "crypto",
    "website": "https://www.base.org",
-   "summary": "Planned: Base, Coinbase's Ethereum layer 2, targets post-quantum signatures and account migration in Q1 2027 and a full protocol upgrade in H1 2027. Base calls these targets, not commitments, and nothing is live yet.",
+   "summary": "Planned: Base, Coinbase's Ethereum layer 2, targets post-quantum signatures and account migration in Q1 2027 and a full protocol upgrade in H1 2027, and on Dec 17, 2026 launched a 33-member Post-Quantum Working Group. Base calls these targets, not commitments, nothing is live yet, and users have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -1231,7 +1298,7 @@
     "algorithm": "NIST-standardized post-quantum signatures (scheme not yet named)",
     "since": "",
     "scope": "Post-quantum signature support and a path for users to move accounts to post-quantum keys, then the core protocol, proving, networking and settlement layers.",
-    "notes": "Dec 4, 2026: Base says a technical spec, account migration design and testnet schedule are coming in the coming weeks, and that its timelines are targets, not commitments.",
+    "notes": "Dec 4, 2026: Base says a technical spec, account migration design and testnet schedule are coming in the coming weeks, and that its timelines are targets, not commitments. Dec 17, 2026: Base announced a Post-Quantum Working Group with 33 founding members (per Base's site and Crypto Briefing). Initial support will use NIST-standardized signatures; a technical spec is due 'in the coming weeks'.",
     "announced": "2026-12-04",
     "target": "Q1 2027 for post-quantum signatures and account migration; H1 2027 for the full protocol upgrade (targets, not commitments)"
    },
@@ -1258,10 +1325,10 @@
    ],
    "confidence": "high",
    "internal_notes": "",
-   "verified": "2026-12-05",
+   "verified": "2026-12-18",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Base: post-quantum signatures and account migration targeted for Q1 2027 (Dec 4, 2026 plan)."
+   "change_note": "Dec 18, 2026: Base launched a 33-member Post-Quantum Working Group; its Q1 2027 signature and H1 2027 protocol targets are unchanged."
   },
   {
    "slug": "binance",
@@ -1269,15 +1336,15 @@
    "vendor": "Binance",
    "category": "crypto",
    "website": "https://www.binance.com",
-   "summary": "Planned: Binance is moving its cold-wallet funds to new addresses whose public keys have never been on-chain, then updating its proof of reserves, and says it will move to post-quantum signatures once blockchains like Bitcoin support them. No dates yet, and users don't need to do anything.",
+   "summary": "Partly: Binance says about 80% of its upgrades to ML-KEM and ML-DSA for selected secure connections and internal key management were done by Dec 17, 2026, finishing by Jan 31, 2027. It is moving cold-wallet bitcoin and other eligible coins to one-time addresses by end of March 2027 and has set aside at least $10 million to help other projects. Users don't need to move anything.",
    "transport": {
-    "status": "announced",
-    "algorithm": "",
+    "status": "partial",
+    "algorithm": "ML-KEM, ML-DSA",
     "since": "",
-    "scope": "Binance's own systems: authentication, communications, software signing and wallet infrastructure.",
-    "notes": "Dec 3, 2026: Binance says it is reviewing its cryptographic dependencies and moving its transport and operational layers toward NIST post-quantum standards. Nothing is described as live yet.",
-    "announced": "2026-12-03",
-    "target": "No date given"
+    "scope": "Selected secure connections and internal key management systems",
+    "notes": "As of Dec 17, 2026 Binance says about 80% of these upgrades are done, with completion targeted for Jan 31, 2027 (reported by ChainCatcher citing Binance's security blog; Binance's own post-quantum page doesn't list these figures).",
+    "announced": "2026-12-17",
+    "target": "2027-01-31"
    },
    "auth": {
     "status": "announced",
@@ -1286,7 +1353,7 @@
     "scope": "Customer funds in Binance cold wallets.",
     "notes": "Dec 5, 2026: cold-wallet assets move in batches to addresses whose public keys have never appeared on-chain (large transfers will be visible), then Proof of Reserves is updated. That reduces exposure but isn't post-quantum signing; Binance will finish the move once protocol-level post-quantum signatures exist for Bitcoin. It also pledged at least $10M for a Post-Quantum Support Program for open-source research, tools and migration pilots, with an independent committee and yearly third-party audit.",
     "announced": "2026-12-05",
-    "target": "No dates; 'timelines for each workstream are still being assessed'"
+    "target": "Cold-wallet BTC and other eligible coins to one-time addresses by end of March 2027; post-quantum signatures once chains support them"
    },
    "certs": {
     "status": "unknown",
@@ -1314,14 +1381,21 @@
      "publisher": "Binance",
      "date": "2026-12-03",
      "first_party": true
+    },
+    {
+     "title": "Binance post-quantum security roadmap (citing Binance's security blog)",
+     "url": "https://www.chaincatcher.com/en/article/2313911",
+     "publisher": "ChainCatcher",
+     "date": "2026-12-18",
+     "first_party": false
     }
    ],
-   "confidence": "high",
-   "internal_notes": "",
-   "verified": "2026-12-05",
+   "confidence": "medium",
+   "internal_notes": " Dec 18: 80%/Jan 31/end-March figures via ChainCatcher citing a Binance security blog post we couldn't open; Binance's own post-quantum page (Dec 15) doesn't list them. 57 projects not confirmed, left out.",
+   "verified": "2026-12-18",
    "logo_url": "",
-   "lead": "auth",
-   "change_note": "Added Binance: cold-wallet move to unexposed addresses and a $10M+ post-quantum support program (Dec 5)."
+   "lead": "transport",
+   "change_note": "Dec 18, 2026: Binance says 80% of its ML-KEM and ML-DSA upgrades for selected connections and key management are done, finishing by Jan 31, 2027; cold wallets move to one-time addresses by end of March 2027."
   },
   {
    "slug": "bitcoin",
@@ -1723,7 +1797,7 @@
    "vendor": "BNB Chain",
    "category": "crypto",
    "website": "https://www.bnbchain.org/",
-   "summary": "Not yet: BNB Chain has proposed a four-phase post-quantum plan (BEP-713). Testnet tools for post-quantum smart accounts are targeted for around January 2027, with no mainnet date; users don't need to do anything now.",
+   "summary": "Not yet on mainnet: BNB Chain's Hooke hard fork adds two post-quantum signature checks (BEP-736) to the BNB Smart Chain testnet on Dec 21, 2026, for smart accounts and custody systems that choose to use them. Existing wallets keep working unchanged, and there is no mainnet date.",
    "transport": {
     "status": "announced",
     "algorithm": "",
@@ -1738,9 +1812,9 @@
     "algorithm": "ML-DSA-44 tested in research; BEP-736 defines the verification functions",
     "since": "",
     "announced": "2026-12-03",
-    "target": "Testnet tools around January 2027; no mainnet date",
+    "target": "Testnet (Hooke hard fork) Dec 21, 2026; no mainnet date",
     "scope": "Phase 0: verification tools for post-quantum smart accounts (ERC-4337). Phase 2: opt-in post-quantum keys for existing accounts, keeping the same address (needs a hard fork). Phase 3: validator votes and other verification (research).",
-    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions. Dec 11, 2026 (Blockchain.News; BNB Chain's own post not found): BNB Chain demonstrated an ERC-4337 smart-contract wallet that sent BNB with ML-DSA-44 or SLH-DSA-SHA-128s signatures, checked by built-in BSC verifiers (precompiles 0x71 and 0x72), without a hard fork or new address format. Whether it ran on mainnet or testnet isn't stated."
+    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions. Dec 11, 2026 (Blockchain.News; BNB Chain's own post not found): BNB Chain demonstrated an ERC-4337 smart-contract wallet that sent BNB with ML-DSA-44 or SLH-DSA-SHA-128s signatures, checked by built-in BSC verifiers (precompiles 0x71 and 0x72), without a hard fork or new address format. Whether it ran on mainnet or testnet isn't stated. Dec 17, 2026 (Crypto Briefing and crypto.news, citing BNB Chain's X post): the Hooke hard fork activates on the BSC testnet on Dec 21 with two native post-quantum signature-verification precompiles under BEP-736; current signature schemes keep working; mainnet activation is a later step."
    },
    "action_needed": false,
    "steps": "Nothing to do now. BNB Chain says you don't need to move funds or change wallets; post-quantum protection will be opt-in once supported wallets are available.",
@@ -1766,11 +1840,18 @@
      "publisher": "Blockchain.News",
      "date": "2026-12-11",
      "first_party": false
+    },
+    {
+     "title": "Hooke hardfork to add post-quantum signatures to BNB Smart Chain testnet Dec 21",
+     "url": "https://cryptobriefing.com/hooke-hardfork-to-add-post-quantum-signatures-to-bnb-smart-chain-testnet-dec-21/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-17",
+     "first_party": false
     }
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12.",
-   "verified": "2026-12-12",
+   "verified": "2026-12-18",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -1782,7 +1863,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "BNB Chain demonstrated a post-quantum ERC-4337 wallet sending BNB with ML-DSA-44 or SLH-DSA signatures via built-in verifiers, no hard fork (reported Dec 11; network not stated). Users still have nothing to turn on."
+   "change_note": "Dec 18, 2026: BNB Chain's Hooke hard fork brings post-quantum signature checks (BEP-736) to the BSC testnet on Dec 21, 2026, ahead of its January target. No mainnet date."
   },
   {
    "slug": "boringssl",
@@ -6696,6 +6777,59 @@
    "change_note": "Added LastPass: says connections to its websites already use post-quantum cryptography alongside classical encryption; no algorithm named and no dates for the rest."
   },
   {
+   "slug": "layerzero-zero",
+   "name": "LayerZero Zero",
+   "vendor": "LayerZero Labs",
+   "category": "crypto",
+   "website": "https://layerzero.network/",
+   "summary": "Partly: LayerZero says the Guardian signatures on its Zero blockchain already use ML-DSA, and it targets full end-to-end post-quantum protection for Zero and its ATLAS exchange engine by Feb 5, 2027 through a series of hard forks. A Dec 18 hard fork is reported to start that final eight-week stretch.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA (Guardian signatures); later hybrid checks reported",
+    "since": "",
+    "scope": "Zero chain Guardian signatures now; rest of Zero and ATLAS by Feb 5, 2027",
+    "notes": "Schedule from LayerZero Core's X announcement (Dec 5, 2026), with hard forks HF 01 to HF 04. Reports (Odaily, Dec 17) say the Gingerbread hard fork on Dec 18 starts the 8-week plan and later adds P-521 + ML-DSA-87 dual checks; not confirmed first-party.",
+    "announced": "2026-12-05",
+    "target": "2027-02-05"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do for users. Developers on Zero should follow LayerZero's hard fork notices.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "LayerZero moves post-quantum upgrade schedule to February 2027",
+     "url": "https://www.coingabbar.com/en/post-quantum-upgrade-schedule-layerzero-zero-atlas-2027",
+     "publisher": "Coin Gabbar (citing LayerZero Core on X)",
+     "date": "2026-12-07",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Gingerbread/P-521+ML-DSA-87 only via Odaily per watch; not read. Recheck after Feb 5, 2027.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. LayerZero's Zero chain already uses ML-DSA for Guardian signatures and targets full post-quantum protection by Feb 5, 2027."
+  },
+  {
    "slug": "le-vpn",
    "name": "Le VPN",
    "vendor": "VTNV Solutions Limited",
@@ -6913,6 +7047,59 @@
    "lead": ""
   },
   {
+   "slug": "magnolia",
+   "name": "Magnolia",
+   "vendor": "Geomys",
+   "category": "web-infrastructure",
+   "website": "https://magnolia-ca.eu/",
+   "summary": "Testing only: Magnolia is a new free, Europe-run public certificate authority from Geomys that will issue post-quantum Merkle Tree Certificates through ACME with no sign-up. For now it offers experimental services for developers, testable in Chrome Canary's test root store, with no date for website operators.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "Merkle Tree Certificates",
+    "since": "",
+    "scope": "Public TLS certificates via ACME",
+    "notes": "Free forever, no separate sign-up. Experimental test services only; Chrome Canary can try them by enabling Chrome's testing root store. Operated by Geomys Trust and Transparency SRL, Rome.",
+    "announced": "2026-12-17",
+    "target": "No date (website operators 'soon')"
+   },
+   "action_needed": false,
+   "steps": "Website owners: nothing to do yet. Developers can test Merkle Tree Certificates against Magnolia's experimental ACME services.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Hello, Magnolia",
+     "url": "https://blog.magnolia-ca.eu/hello",
+     "publisher": "Geomys (Magnolia blog)",
+     "date": "2026-12-17",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Recheck for production launch.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "certs",
+   "change_note": "Dec 18, 2026: added. Geomys launched Magnolia, a free Europe-run CA for post-quantum Merkle Tree Certificates over ACME; test services only for now."
+  },
+  {
    "slug": "masspay",
    "name": "MassPay",
    "vendor": "MassPay",
@@ -6964,6 +7151,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added MassPay: hybrid ML-KEM key exchange live for its dashboard, API and SFTP; partner connections and signatures not yet covered."
+  },
+  {
+   "slug": "metamask",
+   "name": "MetaMask",
+   "vendor": "Consensys",
+   "category": "crypto",
+   "website": "https://metamask.io/",
+   "summary": "Planned: MetaMask says it is preparing post-quantum upgrades with Ethereum, Solana and Monad developers and that users won't have to change how they use the wallet. It gives no dates, and depends on those chains adopting post-quantum signatures.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "",
+    "since": "",
+    "scope": "Wallet signing across supported chains",
+    "notes": "Per MetaMask's X post as reported by Crypto Briefing (Dec 11, 2026): cryptographic audits, infrastructure upgrades and updated cryptography standards across supported chains; protection depends on each chain's upgrade.",
+    "announced": "2026-12-11",
+    "target": "No date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Ignore anyone offering to 'quantum-proof' your MetaMask wallet; upgrades will come through the official app.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "MetaMask says it is preparing wallet upgrades for quantum and AI threats",
+     "url": "https://cryptobriefing.com/metamask-quantum-ai-wallet-security-upgrade/",
+     "publisher": "Crypto Briefing (citing MetaMask on X)",
+     "date": "2026-12-11",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 18 on Vivek's yes. MetaMask X post not read directly. Recheck for a MetaMask blog with dates.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. MetaMask says it is preparing post-quantum upgrades with Ethereum, Solana and Monad developers; no dates, and users won't need to change anything."
   },
   {
    "slug": "microsoft-365",
@@ -10719,7 +10959,7 @@
    "vendor": "Solana Foundation",
    "category": "crypto",
    "website": "https://solana.com/",
-   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation targets March 31, 2027 for holders to secure assets on mainnet with post-quantum backup keys (Falcon-512, ML-DSA-44 or SLH-DSA), and its Quantumglow post-quantum consensus by end of 2027. A 62-member working group, including Coinbase, Mastercard and Stripe, committed to the March date.",
+   "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation now targets February 2027 for native ML-DSA-44 signatures on mainnet and post-quantum protection of finalized blocks (SIMD-0772), with a public testnet and a backup-key registry opening in December 2026. Quantumglow consensus stays on track for end of 2027. Self-custody users will migrate with a wallet button; exchange users are moved automatically.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -10731,17 +10971,24 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "Falcon-512, ML-DSA-44 or SLH-DSA-128s backup keys (planned)",
+    "algorithm": "ML-DSA-44 first; Falcon-512, ML-DSA-44 or SLH-DSA-128s backup keys",
     "since": "",
     "announced": "2026-04-27",
-    "target": "March 31, 2027 (post-quantum backup keys on mainnet); end of 2027 (Quantumglow consensus)",
+    "target": "February 2027 (native ML-DSA-44 signatures and finalized-block protection on mainnet); end of 2027 (Quantumglow)",
     "scope": "Wallet signatures that control funds. Planned in steps: post-quantum scheme for new wallets, then migration of existing wallets.",
-    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today."
+    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today. Dec 17, 2026 Foundation post: target moved forward to February 2027 for both asset security (native post-quantum signatures starting with ML-DSA-44) and consensus safety (SIMD-0772, finalized blocks can't be reverted even if elliptic curves break). Public Agave PQ testnet and PQ signature registry for backup keys open in December 2026."
    },
    "action_needed": false,
-   "steps": "Nothing to do yet. When wallets offer post-quantum backup keys, register one through your wallet's official app, and never through links sent to you.",
+   "steps": "Nothing to do yet. When your wallet offers the post-quantum upgrade or backup-key registration, use only its official app. Exchange and custodian users will be migrated automatically. Never follow links sent to you.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Solana accelerates post-quantum roadmap to February, including consensus",
+     "url": "https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus",
+     "publisher": "Solana Foundation",
+     "date": "2026-12-17",
+     "first_party": true
+    },
     {
      "title": "Solana is going post-quantum",
      "url": "https://solana.com/news/solana-is-going-post-quantum",
@@ -10773,7 +11020,7 @@
    ],
    "confidence": "high",
    "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added.",
-   "verified": "2026-12-17",
+   "verified": "2026-12-18",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -10785,7 +11032,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 17, 2026: the Solana Foundation targets March 31, 2027 for post-quantum backup keys on mainnet and end of 2027 for its Quantumglow post-quantum consensus."
+   "change_note": "Dec 18, 2026: the Solana Foundation moved its mainnet target to February 2027 for native ML-DSA-44 signatures and finalized-block protection; Quantumglow stays at end of 2027."
   },
   {
    "slug": "sonic",
@@ -11778,6 +12025,59 @@
    "change_note": "Added TON: TON Core says popular wallets get post-quantum keys within about two weeks (Dec 2026)."
   },
   {
+   "slug": "trezor-safe-7",
+   "name": "Trezor Safe 7",
+   "vendor": "Trezor (SatoshiLabs)",
+   "category": "crypto",
+   "website": "https://trezor.io/trezor-safe-7",
+   "summary": "Partly: the Trezor Safe 7 hardware wallet checks firmware updates with both EdDSA and SLH-DSA-128 post-quantum signatures and carries an ML-DSA-44 device certificate for its authenticity check. Coin transactions stay classical until each blockchain upgrades.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "SLH-DSA-128 + EdDSA (firmware); ML-DSA-44 (device certificate)",
+    "since": "",
+    "scope": "Firmware update verification and device authenticity; not transaction signing",
+    "notes": "Trezor says Bitcoin and other coins still use their original cryptography. Older Trezor devices that verify firmware with classical curves only can't be patched.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on. Install firmware only through Trezor Suite. Your coins gain post-quantum protection only once their blockchains support it.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Going quantum: our choices for Trezor Safe 7's quantum readiness",
+     "url": "https://trezor.io/guides/trezor-devices/trezor-safe-7/going-quantum-our-choices-for-trezor-safe-7-s-quantum-readiness",
+     "publisher": "Trezor",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 18 on Vivek's yes. Guide undated.",
+   "verified": "2026-12-18",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 18, 2026: added. Trezor Safe 7 checks firmware with SLH-DSA-128 and proves authenticity with ML-DSA-44; transactions stay classical until chains upgrade."
+  },
+  {
    "slug": "tron",
    "name": "TRON",
    "vendor": "TRON DAO",
@@ -12708,24 +13008,24 @@
    "vendor": "Ripple",
    "category": "crypto",
    "website": "https://xrpl.org/",
-   "summary": "Not yet on mainnet: XRP Ledger accounts still use classical signatures. On its AlphaNet test network, the list publisher and all six validators have signed with UOV post-quantum signatures since Dec 5, 2026, after a switch to ML-DSA-44 on Dec 3. The code isn't released, no mainnet date is set, and Ripple targets a full transition no later than 2028.",
+   "summary": "Not yet on mainnet: XRP Ledger accounts still use classical signatures. On its AlphaNet test network, validators have moved keys through ML-DSA-44, UOV, Falcon-512 and SHRINCS without stopping the network, and ML-DSA-65 and SLH-DSA accounts made payments on Dec 13, 2026. Server-to-server links already use hybrid X25519 + ML-KEM-768 from release 3.2.0. No mainnet algorithm is chosen, and holders have nothing to do.",
    "transport": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "on",
+    "algorithm": "X25519MLKEM768",
     "since": "",
+    "scope": "Server-to-server (peer) links between XRP Ledger servers on release 3.2.0 or later",
+    "notes": "Links to servers older than 3.2.0 fall back to plain X25519. This covers node-to-node traffic, not account signatures.",
     "announced": "",
-    "target": "",
-    "scope": "",
-    "notes": ""
+    "target": ""
    },
    "auth": {
     "status": "announced",
-    "algorithm": "UOV on AlphaNet since Dec 5, 2026 (ML-DSA-44 tried Dec 3); mainnet choice not final",
+    "algorithm": "Tested on AlphaNet: ML-DSA-44, UOV, Falcon-512, SHRINCS (validators); ML-DSA-65, SLH-DSA-SHA2-128s (accounts). No mainnet choice.",
     "since": "",
     "announced": "2026-04-20",
     "target": "No later than 2028",
     "scope": "Account signatures. Plan: testing in 2026, devnet integration in the second half of 2026, then an amendment for native post-quantum signatures.",
-    "notes": "XRP Ledger Foundation's migration page (updated Dec 5, 2026): QuantumUOV and OnChainManifests amendments are enabled on AlphaNet; the planned order for mainnet is 'the same as AlphaNet', but the code is not yet released and a restart issue is still open. Node identities stay classical. Ripple's own post says the full transition comes no later than 2028."
+    "notes": "XRP Ledger Foundation migration records (updated Dec 16, 2026): validator and list publisher keys moved one server at a time through ML-DSA-44 (Dec 3), UOV (Dec 5), Falcon-512 (Dec 7) and SHRINCS (Dec 11, current state). Dec 13: accounts paid with ML-DSA-65 and SLH-DSA-SHA2-128s after the QuantumMLDSA65 and QuantumSphincs amendments were enabled on AlphaNet. 'No decision has been made on which algorithm the XRP Ledger will adopt'; mainnet needs an amendment vote. Ripple targets full transition no later than 2028."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. The XRP Ledger already lets you rotate an account's signing key without changing the account, which will help when post-quantum keys arrive.",
@@ -12735,7 +13035,7 @@
      "title": "XRP Ledger quantum migration",
      "url": "https://pages.xrpl.foundation/quantum-migration/",
      "publisher": "XRP Ledger Foundation",
-     "date": "2026-12-05",
+     "date": "2026-12-16",
      "first_party": true
     },
     {
@@ -12748,7 +13048,7 @@
    ],
    "confidence": "high",
    "internal_notes": "Coordinator lead said 2027; Ripple's first-party page says 2028. Kept 2028.",
-   "verified": "2026-12-07",
+   "verified": "2026-12-18",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -12760,7 +13060,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "XRP Ledger AlphaNet validators moved to UOV post-quantum signatures on Dec 5, 2026; no mainnet date."
+   "change_note": "Dec 18, 2026: XRP Ledger's AlphaNet has now tested ML-DSA-44, UOV, Falcon-512 and SHRINCS validator keys plus ML-DSA-65 and SLH-DSA accounts; server links use hybrid ML-KEM-768 from release 3.2.0. No mainnet pick yet."
   },
   {
    "slug": "yubico",
