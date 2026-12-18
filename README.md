@@ -155,7 +155,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **GlobalSign** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/globalsign?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://college.globalsign.com/blog/post_quantum_cryptography20250612/) |
 | **Gmail** | 🟡 Partly | Connections | Email | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/gmail?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://security.googleblog.com/2024/08/post-quantum-cryptography-standards.html) |
 | **GnuTLS** | 🟡 Off by default | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/gnutls?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://lists.gnupg.org/pipermail/gnutls-help/2024-November/004865.html) |
-| **Go standard library (crypto/tls)** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/go?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://go.dev/doc/go1.24) |
+| **Go standard library (crypto/tls)** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 18, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/go?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://go.dev/blog/go-256ecc-pqc) |
 | **Google Account and passkeys** | 🟢 Protected | Connections | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-account?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap) |
 | **Google Chrome** | 🟢 Protected | Connections | Web browsers | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/chrome?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/) |
 | **Google Cloud Load Balancing** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/google-cloud-load-balancing?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls) |
@@ -445,7 +445,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-18.0512). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-18.0613). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

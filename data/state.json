@@ -1,8 +1,8 @@
 {
- "hash": "a282f59616f661f9c28e95425f7f51b82ab5628b8afd67748a5971d553005670",
- "built_at": "2026-12-18T05:12:51Z",
- "dataset_version": "2026-12-18.0512",
- "data_changed_at": "2026-12-18T05:12:51Z",
+ "hash": "af7efd3e32cf93d3a57b28c9791df35513f029bd5eb360469beb22868d329d37",
+ "built_at": "2026-12-18T06:13:52Z",
+ "dataset_version": "2026-12-18.0613",
+ "data_changed_at": "2026-12-18T06:13:52Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -583,7 +583,7 @@
    "transport": "on",
    "auth": "optin",
    "certs": "optin",
-   "verified": "2026-12-04"
+   "verified": "2026-12-18"
   },
   "google-account": {
    "name": "Google Account and passkeys",
