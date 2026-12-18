@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
+- **[Linux ‘Dirty Wrap’ Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet](https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 18, 2026
+- **[VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch](https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 18, 2026
+- **[Critical Node.js 26 Flaw Leads to Code Execution on Next.js, Express and NestJS Apps](https://www.cyberkendra.com/2026/12/cve-2026-143945-nodejs-json-parse-flaw.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 18, 2026
 - **[Candiru Built Zero-Click WeChat Exploit for Android, Then Left Its Console Exposed Online, Citizen Lab Says](https://www.cyberkendra.com/2026/12/candiru-wechat-zero-click-exploit.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 17, 2026
-- **[UserWay Accessibility Widget Hacked to Deliver Credit Card Skimmers to Online Stores](https://www.cyberkendra.com/2026/12/userway-widget-compromised-card-skimmer.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 17, 2026
-- **[Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6](https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 17, 2026
-- **[Google Launches Gemini Titanium Cyber AI Model, but Only Vetted Defenders Can Use It](https://www.cyberkendra.com/2026/12/google-gemini-titanium-cyber-model.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 16, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 

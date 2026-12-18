@@ -1,6 +1,44 @@
 {
- "fetched_at": "2026-12-17T22:49:22Z",
+ "fetched_at": "2026-12-18T16:16:03Z",
  "posts": [
+  {
+   "title": "Linux ‘Dirty Wrap’ Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
+   "url": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html",
+   "date": "2026-12-18",
+   "categories": [
+    "Linux",
+    "Security",
+    "Vulnerability",
+    "Dirty Wrap",
+    "RHEL",
+    "SUSe",
+    "ubuntu"
+   ],
+   "pq": false
+  },
+  {
+   "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
+   "url": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html",
+   "date": "2026-12-18",
+   "categories": [
+    "Security",
+    "Vulnerability",
+    "Vmware"
+   ],
+   "pq": false
+  },
+  {
+   "title": "Critical Node.js 26 Flaw Leads to Code Execution on Next.js, Express and NestJS Apps",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-143945-nodejs-json-parse-flaw.html",
+   "date": "2026-12-18",
+   "categories": [
+    "Security",
+    "Vulnerability",
+    "nodejs update",
+    "vulnerability"
+   ],
+   "pq": false
+  },
   {
    "title": "Candiru Built Zero-Click WeChat Exploit for Android, Then Left Its Console Exposed Online, Citizen Lab Says",
    "url": "https://www.cyberkendra.com/2026/12/candiru-wechat-zero-click-exploit.html",
@@ -80,45 +118,6 @@
    "categories": [
     "Cyber Fraud",
     "Holiday Fraud"
-   ],
-   "pq": false
-  },
-  {
-   "title": "How to Keep Company Data Out of ChatGPT",
-   "url": "https://www.cyberkendra.com/2026/12/how-to-keep-company-data-out-of-chatgpt.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Tips",
-    "AI",
-    "Learn",
-    "Privacy",
-    "AI safety",
-    "chatgpt",
-    "openai"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Detecting DGA and DNS Tunneling: Why Behavioral DNS Analytics Is Critical for Modern SOCs",
-   "url": "https://www.cyberkendra.com/2026/12/detecting-dga-and-dns-tunneling-why-behavioral-dns-analytics-is-critical-for-modern-socs.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Tips",
-    "DNS",
-    "DNS Tunneling"
-   ],
-   "pq": false
-  },
-  {
-   "title": "The Hidden Security Cost of Downloading Modified Game APKs",
-   "url": "https://www.cyberkendra.com/2026/12/the-hidden-security-cost-of-downloading-modified-game-apks.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Cyber Fraud",
-    "Cybersecurity",
-    "Learn",
-    "Tips",
-    "Malicious APK"
    ],
    "pq": false
   }
