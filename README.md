@@ -304,7 +304,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Salesforce** | ⚪ Unknown | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/salesforce?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM) |
 | **Sectigo** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 16, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/sectigo?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.financialcontent.com/article/bizwire-2026-12-16-sectigo-helps-accelerate-post-quantum-cryptography-readiness-for-all-with-early-access-program-free-community-tools-and-shared-pqc-readiness-registry) |
 | **SecureW2** | 🟡 Partly | Connections | Firewalls & network security | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/securew2?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://finance.yahoo.com/technology/ai/articles/securew2-launches-first-commercial-post-130000299.html) |
-| **Sei** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/sei?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/) |
+| **Sei** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 18, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/sei?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.sei.io/keeping-the-sei-network-safe-from-quantum-computers/) |
 | **Signal** | 🟢 Protected | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/signal?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://signal.org/blog/pqxdh/) |
 | **SignThis** | 🟢 Protected | Signatures | Cloud & productivity apps | Dec 10, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/signthis?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://signthis.pro/post-quantum) |
 | **Slack** | ⚪ Not yet | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/slack?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://slack.com/resources/why-use-slack/security-at-slack) |
@@ -448,7 +448,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-18.1211). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-18.1310). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 
