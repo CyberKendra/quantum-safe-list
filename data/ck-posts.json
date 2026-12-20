@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-18T16:16:03Z",
+ "fetched_at": "2026-12-20T13:21:35Z",
  "posts": [
+  {
+   "title": "Artificial Intelligence in Cybersecurity: Tools That Automate Detection and Response",
+   "url": "https://www.cyberkendra.com/2026/12/artificial-intelligence-in-cybersecurity-tools-that-automate-detection-and-response.html",
+   "date": "2026-12-18",
+   "categories": [
+    "Cybersecurity",
+    "Tips",
+    "AI Tools"
+   ],
+   "pq": false
+  },
   {
    "title": "Linux ‘Dirty Wrap’ Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
    "url": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html",
@@ -108,16 +119,6 @@
     "Security",
     "Malware",
     "AI Hulud"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Card-Not-Present Fraud After the Holidays",
-   "url": "https://www.cyberkendra.com/2026/12/card-not-present-fraud-after-the-holidays.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Cyber Fraud",
-    "Holiday Fraud"
    ],
    "pq": false
   }
