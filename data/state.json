@@ -1,8 +1,8 @@
 {
- "hash": "c061bf32f02e52da9ed7baa41187e1bba8d20f74434f2afc044d9732b83fd0fd",
- "built_at": "2026-12-18T13:10:15Z",
- "dataset_version": "2026-12-18.1310",
- "data_changed_at": "2026-12-18T13:10:15Z",
+ "hash": "3273d8dc6862dcee9aa3cac9aafa441eb922cbe9699114ba2b05ade2bc50ce20",
+ "built_at": "2026-12-21T17:09:01Z",
+ "dataset_version": "2026-12-21.1709",
+ "data_changed_at": "2026-12-21T17:09:01Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -86,7 +86,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-13"
+   "verified": "2026-12-21"
   },
   "arbitrum": {
    "name": "Arbitrum",
@@ -189,9 +189,9 @@
   "bittensor": {
    "name": "Bittensor (TAO)",
    "transport": "unknown",
-   "auth": "optin",
+   "auth": "partial",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-21"
   },
   "bitwarden": {
    "name": "Bitwarden",
@@ -212,7 +212,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-18"
+   "verified": "2026-12-21"
   },
   "boringssl": {
    "name": "BoringSSL",
@@ -242,6 +242,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "bt": {
+   "name": "BT (fibre network)",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "bunny-net": {
    "name": "bunny.net",
    "transport": "on",
@@ -259,16 +266,16 @@
   "canton-network": {
    "name": "Canton Network",
    "transport": "announced",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-09"
+   "verified": "2026-12-21"
   },
   "cardano": {
    "name": "Cardano",
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "cargo": {
    "name": "Cargo",
@@ -297,6 +304,13 @@
    "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-14"
+  },
+  "circle": {
+   "name": "Circle (USDC)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
   },
   "cisco": {
    "name": "Cisco",
@@ -347,6 +361,13 @@
    "certs": "unknown",
    "verified": "2026-12-08"
   },
+  "commvault": {
+   "name": "Commvault",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "confer": {
    "name": "Confer",
    "transport": "partial",
@@ -378,9 +399,9 @@
   "crossmint": {
    "name": "Crossmint",
    "transport": "announced",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-11"
+   "verified": "2026-12-21"
   },
   "ctera": {
    "name": "CTERA",
@@ -452,6 +473,13 @@
    "certs": "unknown",
    "verified": "2026-12-18"
   },
+  "ente": {
+   "name": "Ente",
+   "transport": "on",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "entrust": {
    "name": "Entrust",
    "transport": "optin",
@@ -459,12 +487,19 @@
    "certs": "partial",
    "verified": "2026-12-04"
   },
+  "espresso-pqai-accounts": {
+   "name": "Espresso PQAI Accounts",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "ethereum": {
    "name": "Ethereum",
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-16"
+   "verified": "2026-12-21"
   },
   "expressvpn": {
    "name": "ExpressVPN",
@@ -515,6 +550,13 @@
    "certs": "unknown",
    "verified": "2026-12-10"
   },
+  "fiserv": {
+   "name": "Fiserv",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "fly-io": {
    "name": "Fly.io",
    "transport": "on",
@@ -546,9 +588,9 @@
   "gemini-exchange": {
    "name": "Gemini (crypto exchange)",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-15"
+   "verified": "2026-12-21"
   },
   "geotab": {
    "name": "Geotab",
@@ -567,9 +609,9 @@
   "gitlab": {
    "name": "GitLab.com",
    "transport": "on",
-   "auth": "none",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "globalsign": {
    "name": "GlobalSign",
@@ -655,6 +697,13 @@
    "certs": "unknown",
    "verified": "2026-12-05"
   },
+  "hashkey": {
+   "name": "HashKey Group",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "hedera": {
    "name": "Hedera",
    "transport": "announced",
@@ -681,7 +730,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "ibm": {
    "name": "IBM (Z, LinuxONE and Power servers)",
@@ -783,10 +832,10 @@
   },
   "lets-encrypt": {
    "name": "Let's Encrypt",
-   "transport": "unknown",
+   "transport": "announced",
    "auth": "unknown",
    "certs": "announced",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "macos-ssh": {
    "name": "macOS built-in SSH",
@@ -821,7 +870,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "edge": {
    "name": "Microsoft Edge",
@@ -835,14 +884,14 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "microsoft-teams": {
    "name": "Microsoft Teams",
    "transport": "announced",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "monad": {
    "name": "Monad",
@@ -970,6 +1019,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "okx": {
+   "name": "OKX (exchange)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "liboqs": {
    "name": "Open Quantum Safe liboqs",
    "transport": "optin",
@@ -1010,7 +1066,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-17"
+   "verified": "2026-12-21"
   },
   "oracle": {
    "name": "Oracle (Database, Java, Linux)",
@@ -1059,7 +1115,7 @@
    "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-13"
+   "verified": "2026-12-21"
   },
   "pera-wallet": {
    "name": "Pera Wallet (Algorand)",
@@ -1152,6 +1208,13 @@
    "certs": "unknown",
    "verified": "2026-12-14"
   },
+  "redstone": {
+   "name": "RedStone",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
+  },
   "resend": {
    "name": "Resend",
    "transport": "on",
@@ -1175,10 +1238,10 @@
   },
   "salesforce": {
    "name": "Salesforce",
-   "transport": "unknown",
+   "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "sectigo": {
    "name": "Sectigo",
@@ -1234,7 +1297,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-18"
+   "verified": "2026-12-21"
   },
   "sonic": {
    "name": "Sonic",
@@ -1242,6 +1305,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-12"
+  },
+  "splendor": {
+   "name": "Splendor Quantum Mainnet",
+   "transport": "unknown",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2026-12-21"
   },
   "starknet": {
    "name": "Starknet",
@@ -1262,7 +1332,7 @@
    "transport": "unknown",
    "auth": "partial",
    "certs": "unknown",
-   "verified": "2026-12-05"
+   "verified": "2026-12-21"
   },
   "sui": {
    "name": "Sui",
@@ -1298,6 +1368,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-10"
+  },
+  "taurus": {
+   "name": "Taurus",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2026-12-21"
   },
   "telegram": {
    "name": "Telegram",
@@ -1423,7 +1500,7 @@
    "transport": "optin",
    "auth": "partial",
    "certs": "announced",
-   "verified": "2026-12-13"
+   "verified": "2026-12-21"
   },
   "windscribe": {
    "name": "Windscribe",
@@ -1479,7 +1556,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-21"
   },
   "zcash": {
    "name": "Zcash",

@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "taurus",
+  "name": "Taurus"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "splendor",
+  "name": "Splendor Quantum Mainnet"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "part": "transport",
+  "from": "unknown",
+  "to": "partial"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "redstone",
+  "name": "RedStone"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "okx",
+  "name": "OKX (exchange)"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "lets-encrypt",
+  "name": "Let's Encrypt",
+  "part": "transport",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "hashkey",
+  "name": "HashKey Group"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "gitlab",
+  "name": "GitLab.com",
+  "part": "auth",
+  "from": "none",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "gemini-exchange",
+  "name": "Gemini (crypto exchange)",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "fiserv",
+  "name": "Fiserv"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "espresso-pqai-accounts",
+  "name": "Espresso PQAI Accounts"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "ente",
+  "name": "Ente"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "crossmint",
+  "name": "Crossmint",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "commvault",
+  "name": "Commvault"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "circle",
+  "name": "Circle (USDC)"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "canton-network",
+  "name": "Canton Network",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "added",
+  "slug": "bt",
+  "name": "BT (fibre network)"
+ },
+ {
+  "date": "2026-12-21T17:09:01Z",
+  "type": "status",
+  "slug": "bittensor",
+  "name": "Bittensor (TAO)",
+  "part": "auth",
+  "from": "optin",
+  "to": "partial"
+ },
+ {
   "date": "2026-12-18T11:42:36Z",
   "type": "added",
   "slug": "arbitrum",
