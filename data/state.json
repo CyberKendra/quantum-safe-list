@@ -1,8 +1,8 @@
 {
- "hash": "3273d8dc6862dcee9aa3cac9aafa441eb922cbe9699114ba2b05ade2bc50ce20",
- "built_at": "2026-12-21T17:09:01Z",
- "dataset_version": "2026-12-21.1709",
- "data_changed_at": "2026-12-21T17:09:01Z",
+ "hash": "a6f250df715bd8822add616c4abc8b6272e088e483cf4fab557e2fac2b9a404c",
+ "built_at": "2026-12-21T17:12:58Z",
+ "dataset_version": "2026-12-21.1712",
+ "data_changed_at": "2026-12-21T17:12:58Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -178,6 +178,13 @@
    "auth": "announced",
    "certs": "none",
    "verified": "2026-12-14"
+  },
+  "bitgo": {
+   "name": "BitGo",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-21"
   },
   "bithumb": {
    "name": "Bithumb",
@@ -1207,6 +1214,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-14"
+  },
+  "rhel": {
+   "name": "Red Hat Enterprise Linux (RHEL)",
+   "transport": "on",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-21"
   },
   "redstone": {
    "name": "RedStone",

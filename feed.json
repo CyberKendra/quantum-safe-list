@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-21.1709",
- "generated_at": "2026-12-21T17:09:01Z",
+ "dataset_version": "2026-12-21.1712",
+ "generated_at": "2026-12-21T17:12:58Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1618,6 +1618,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Dec 14, 2026: added. Bitget's roadmap plans hybrid ML-KEM for TLS in Q1 2027 and post-quantum protection for key backups by end of 2027."
+  },
+  {
+   "slug": "bitgo",
+   "name": "BitGo",
+   "vendor": "BitGo",
+   "category": "crypto",
+   "website": "https://www.bitgo.com",
+   "summary": "Not yet: BitGo plans automated migration of clients' bitcoin off addresses with exposed public keys in Q1 2027, and post-quantum signing (ML-DSA plus a hash-based scheme) in its hardware security modules and SDK by Q2 2027. More than 87% of bitcoin in its custodial wallets already sits at unexposed addresses, and clients can move the rest now with its migration tools.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA and a hash-based scheme",
+    "since": "",
+    "scope": "Custody HSMs and SDK; client bitcoin addresses",
+    "notes": "BitGo's Dec 21, 2026 release: unexposed addresses limit exposure but aren't post-quantum signatures; goal of 100% unexposed custodial bitcoin in Q1 2027. Clients can see their exposed share and use guided migration tools today.",
+    "announced": "2026-12-21",
+    "target": "Automated migration Q1 2027; PQ signing production-ready Q2 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing required yet. Optionally check your exposed-key balance and move it with BitGo's guided migration tools.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "BitGo Publishes Post-Quantum Security Roadmap and Sets 2027 Milestones",
+     "url": "https://www.stocktitan.net/news/BTGO/bit-go-publishes-post-quantum-security-roadmap-and-sets-2027-t8tjor854itl.html",
+     "publisher": "BitGo via Business Wire (StockTitan)",
+     "date": "2026-12-21",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 21 on Vivek's yes. BitGo's own Business Wire release (StockTitan copy) read; bitgo.com page not opened.",
+   "verified": "2026-12-21",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 21, 2026: added. BitGo plans automated bitcoin migration off exposed keys in Q1 2027 and ML-DSA plus hash-based signing in its HSMs and SDK by Q2 2027."
   },
   {
    "transport": {
@@ -10976,6 +11029,66 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Dec 14, 2026: added. David Chaum's opt-in app links bitcoin to SLH-DSA shadow keys without a fork; it only protects coins if wallets and buyers check for the shadow signature."
+  },
+  {
+   "slug": "rhel",
+   "name": "Red Hat Enterprise Linux (RHEL)",
+   "vendor": "Red Hat",
+   "category": "operating-systems",
+   "website": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+   "summary": "Yes for connections on RHEL 10.1 and later: the DEFAULT crypto policy enables and prefers hybrid ML-KEM key exchange, so TLS and SSH use it automatically when the other side supports it. ML-DSA certificates work with private CAs, and Red Hat signs RPMs with a hybrid ML-DSA-87 + Ed448 key. On RHEL 9.7 it's opt-in.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid X25519 + ML-KEM-768 (TLS 1.3), hybrid ML-KEM in SSH",
+    "since": "2026-02",
+    "scope": "System-wide via the DEFAULT crypto policy: OpenSSL, GnuTLS, NSS and Go apps, plus OpenSSH (RHEL 10.1+)",
+    "notes": "Red Hat, Feb 4, 2026: RHEL 10.1's DEFAULT policy 'has changed to enable and prefer post-quantum cryptography by default'. RHEL 10.2 continues this, with OpenSSH 9.9 expanding hybrid defaults. RHEL 9.7+: opt-in with 'update-crypto-policies --set DEFAULT:PQ' (OpenSSL and NSS). PQC isn't yet FIPS-validated, so strict FIPS mode is limited.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA (TLS certificates); hybrid ML-DSA-87 + Ed448 (RPM signing)",
+    "since": "2026-02",
+    "scope": "ML-DSA in OpenSSL, GnuTLS and NSS (Go ML-KEM only); RPM package signatures",
+    "notes": "ML-DSA is generally available from RHEL 10.1 but needs a private CA or self-signed certificates, as no public CA offers it. RPMs carry both the hybrid post-quantum signature and an RSA one, so older systems can still verify them. RHEL 10.2 adds post-quantum-capable container image signing (Podman via Sequoia-PGP).",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "RHEL 10.1+: nothing to switch on; keep the DEFAULT crypto policy. RHEL 9.7+: run sudo update-crypto-policies --set DEFAULT:PQ and restart services. Use ML-DSA certificates only with a private CA.",
+   "min_version": "10.1 (default); 9.7 (opt-in)",
+   "sources": [
+    {
+     "title": "What's new in post-quantum cryptography in RHEL 10.1",
+     "url": "https://www.redhat.com/en/blog/whats-new-post-quantum-cryptography-rhel-101",
+     "publisher": "Red Hat",
+     "date": "2026-02-04",
+     "first_party": true
+    },
+    {
+     "title": "Post-Quantum Cryptography (RHEL)",
+     "url": "https://access.redhat.com/security/pqc/rhel",
+     "publisher": "Red Hat",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 21 on Vivek's yes. Read Red Hat's Feb 4 blog and its PQC status page (undated; mentions 10.2).",
+   "verified": "2026-12-21",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 21, 2026: added. RHEL 10.1+ prefers hybrid ML-KEM for TLS and SSH by default, and Red Hat signs RPMs with hybrid ML-DSA-87 + Ed448; RHEL 9.7 is opt-in."
   },
   {
    "slug": "redstone",
