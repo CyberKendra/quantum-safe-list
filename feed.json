@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-21.1712",
- "generated_at": "2026-12-21T17:12:58Z",
+ "dataset_version": "2026-12-22.0252",
+ "generated_at": "2026-12-22T02:52:06Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -13586,15 +13586,15 @@
    "vendor": "Meta Platforms, Inc.",
    "category": "messaging",
    "website": "https://www.whatsapp.com",
-   "summary": "Not yet confirmed: WhatsApp chats are end-to-end encrypted with classical cryptography, and Meta has said only that post-quantum protection is being rolled out, with no public date or technical details.",
+   "summary": "Partly, and rolling out: Meta says WhatsApp's connections between apps and its servers already use hybrid post-quantum protection, and hybrid post-quantum end-to-end encryption has started rolling out for one-to-one chats on mobile and web. Other surfaces and platforms follow in the first half of 2027. Users have nothing to switch on.",
    "transport": {
-    "status": "announced",
-    "algorithm": "",
-    "since": "",
-    "scope": "",
-    "notes": "EFF (2026-12-03) reports 'WhatsApp and RCS haven't yet upgraded' and 'Meta confirmed they're in the process of rolling out post-quantum protections for WhatsApp.' No first-party Meta/WhatsApp announcement, algorithm or date was found. Meta's April 2026 PQC migration post covers internal infrastructure/TLS only and does not discuss WhatsApp end-to-end encryption.",
-    "announced": "",
-    "target": ""
+    "status": "partial",
+    "algorithm": "Hybrid post-quantum (Meta names ML-KEM for key establishment; WhatsApp-specific algorithms not stated)",
+    "since": "2026-12",
+    "scope": "App-to-server connections (on); end-to-end encryption for one-to-one chats on mobile and web (rolling out)",
+    "notes": "Meta engineering post, Dec 21, 2026 (Rafael Misoczki, Forrest Mertens): app-to-server transport is already hybrid post-quantum; hybrid post-quantum end-to-end encryption is rolling out, starting with one-to-one messages on mobile and web, with more in H1 2027. Groups and calls aren't mentioned. Meta plans to finish its planned mitigations by the end of 2027. Earlier: EFF (Dec 3) reported Meta confirming a rollout was under way.",
+    "announced": "2026-12-21",
+    "target": "More surfaces and platforms in H1 2027"
    },
    "auth": {
     "status": "unknown",
@@ -13606,9 +13606,16 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing to switch on today; keep WhatsApp updated so you receive post-quantum protection when Meta ships it. Use Signal or iMessage for conversations that need post-quantum protection now.",
+   "steps": "Nothing to switch on; keep WhatsApp updated so new chats get post-quantum protection as it rolls out.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Accelerating Meta's migration to post-quantum cryptography",
+     "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+     "publisher": "Engineering at Meta",
+     "date": "2026-12-21",
+     "first_party": true
+    },
     {
      "title": "What This Week's Cryptography News Means for You",
      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
@@ -13631,9 +13638,9 @@
      "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "'announced' rests on Meta's statement as reported by EFF, not a Meta publication, and has no date; it may already be partially rolled out to some users. WhatsApp's security whitepaper PDF could not be fetched (robots blocked), so its current contents are unverified. A third-party page cited a 2024 Meta post on PQ for encrypted backups, but that URL failed to load, so it is not used.",
-   "verified": "2026-12-04",
+   "confidence": "high",
+   "internal_notes": "'announced' rests on Meta's statement as reported by EFF, not a Meta publication, and has no date; it may already be partially rolled out to some users. WhatsApp's security whitepaper PDF could not be fetched (robots blocked), so its current contents are unverified. A third-party page cited a 2024 Meta post on PQ for encrypted backups, but that URL failed to load, so it is not used. Dec 22: updated to partial, high, from Meta's own Dec 21 post on Vivek's yes; title paraphrased.",
+   "verified": "2026-12-22",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -13644,7 +13651,8 @@
     "announced": "",
     "target": ""
    },
-   "lead": ""
+   "lead": "transport",
+   "change_note": "Dec 22, 2026: Meta says WhatsApp's app-to-server connections are hybrid post-quantum and post-quantum end-to-end encryption is rolling out for one-to-one chats on mobile and web; more in H1 2027."
   },
   {
    "slug": "windows",

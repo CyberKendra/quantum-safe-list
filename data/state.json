@@ -1,8 +1,8 @@
 {
- "hash": "a6f250df715bd8822add616c4abc8b6272e088e483cf4fab557e2fac2b9a404c",
- "built_at": "2026-12-21T17:12:58Z",
- "dataset_version": "2026-12-21.1712",
- "data_changed_at": "2026-12-21T17:12:58Z",
+ "hash": "33dd7afb07ff08ef02e54f0ec8e163dac76151ae9fb33cd29b750e0ea63b0ada",
+ "built_at": "2026-12-22T02:52:06Z",
+ "dataset_version": "2026-12-22.0252",
+ "data_changed_at": "2026-12-22T02:52:06Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1504,10 +1504,10 @@
   },
   "whatsapp": {
    "name": "WhatsApp",
-   "transport": "announced",
+   "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-22"
   },
   "windows": {
    "name": "Windows 11 and Windows Server",

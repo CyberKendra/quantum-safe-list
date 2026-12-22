@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-227-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2021%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-227-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2022%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
 Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **227 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 47 of 227 protect you by default today, 94 offer it partly or as an opt-in, 71 have announced plans, and 15 have no confirmed post-quantum protection yet. Data last changed Dec 21, 2026.
+> **At a glance:** 47 of 227 protect you by default today, 95 offer it partly or as an opt-in, 70 have announced plans, and 15 have no confirmed post-quantum protection yet. Data last changed Dec 22, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -368,7 +368,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
 | **Warpgate** | 🟢 Protected | Connections | Certificates, identity & keys | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/warpgate?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://github.com/warp-tech/warpgate/releases/tag/v0.32.0) |
-| **WhatsApp** | 🔵 Planned | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/whatsapp?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you) |
+| **WhatsApp** | 🟡 Partly | Connections | Messaging & chat | Dec 22, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/whatsapp?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/) |
 | **Windows 11 and Windows Server** | 🟡 Off by default | Connections | Operating systems | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/windows?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/) |
 | **Windscribe** | 🟡 Off by default | Connections | VPNs | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/windscribe?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://windscribe.com/blog/post-quantum-vpn/) |
 | **WireGuard** | 🟡 Off by default | Connections | VPNs | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/wireguard?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.wireguard.com/protocol/) |
@@ -429,6 +429,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 22, 2026: WhatsApp: Connections 🔵 Planned → 🟡 Partly
 - Dec 21, 2026: Added Red Hat Enterprise Linux (RHEL)
 - Dec 21, 2026: Added BitGo
 - Dec 21, 2026: Added Taurus
@@ -438,7 +439,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 21, 2026: Added OKX (exchange)
 - Dec 21, 2026: Let's Encrypt: Connections ⚪ Unknown → 🔵 Planned
 - Dec 21, 2026: Added HashKey Group
-- Dec 21, 2026: GitLab.com: Signatures ⚪ Not yet → 🟡 Off by default
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -461,7 +461,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-21.1712). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-22.0252). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 
@@ -469,4 +469,4 @@ Please link to the list or to the entry's Cyber Kendra page when you quote it. M
 
 Data: [CC BY 4.0](LICENSE-DATA), attribution to Cyber Kendra with a link. Code: [MIT](LICENSE). Maintained by [Cyber Kendra](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-footer). This list is informational; check the linked sources before making security decisions.
 
-<sub>Generated from `feed.json` by `scripts/build.py`. Do not edit this file by hand. Data last changed Dec 21, 2026.</sub>
+<sub>Generated from `feed.json` by `scripts/build.py`. Do not edit this file by hand. Data last changed Dec 22, 2026.</sub>
