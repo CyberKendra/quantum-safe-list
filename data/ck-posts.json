@@ -1,6 +1,37 @@
 {
- "fetched_at": "2026-12-20T13:21:35Z",
+ "fetched_at": "2026-12-22T08:56:11Z",
  "posts": [
+  {
+   "title": "Windows 11 Supports Post-Quantum Encryption, but Microsoft Ships It Switched Off by Default",
+   "url": "https://www.cyberkendra.com/2026/12/windows-11-post-quantum-encryption-off-by-default.html",
+   "date": "2026-12-21",
+   "categories": [
+    "Windows 11",
+    "Microsoft",
+    "Post Quantum"
+   ],
+   "pq": true
+  },
+  {
+   "title": "Coinbase Data Breach Exposes Customer ID Numbers and Links to ID Photos",
+   "url": "https://www.cyberkendra.com/2026/12/coinbase-data-breach-au10tix-id-photos.html",
+   "date": "2026-12-21",
+   "categories": [
+    "Data Breached",
+    "Security",
+    "Coinbase"
+   ],
+   "pq": false
+  },
+  {
+   "title": "How to Make Money Online in 2027: Practical Digital Income Opportunities",
+   "url": "https://www.cyberkendra.com/2026/12/how-to-make-money-online-in-2027-practical-digital-income-opportunities.html",
+   "date": "2026-12-21",
+   "categories": [
+    "Tips"
+   ],
+   "pq": false
+  },
   {
    "title": "Artificial Intelligence in Cybersecurity: Tools That Automate Detection and Response",
    "url": "https://www.cyberkendra.com/2026/12/artificial-intelligence-in-cybersecurity-tools-that-automate-detection-and-response.html",
@@ -84,41 +115,6 @@
     "Vulnerability",
     "CVE-2026-151113",
     "PHP security update"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Google Launches Gemini Titanium Cyber AI Model, but Only Vetted Defenders Can Use It",
-   "url": "https://www.cyberkendra.com/2026/12/google-gemini-titanium-cyber-model.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Google",
-    "AI",
-    "gemini"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Cisco Warns of Exploited CVSS 10.0 Flaw in ASA and FTD Firewalls, Patches VPN Login Bypass",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-131524-cisco-asa-ftd-rce-exploited.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Security",
-    "Vulnerability",
-    "Cisco ASA vulnerability",
-    "CVE-2026-131524",
-    "CVE-2026-131525"
-   ],
-   "pq": false
-  },
-  {
-   "title": "AI-Hulud Worm Hits 385 GitHub Repositories Through Claude Code, Gemini CLI and Cursor Files",
-   "url": "https://www.cyberkendra.com/2026/12/ai-hulud-worm-ai-coding-agents.html",
-   "date": "2026-12-16",
-   "categories": [
-    "Security",
-    "Malware",
-    "AI Hulud"
    ],
    "pq": false
   }
