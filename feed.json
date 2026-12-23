@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-23.0517",
- "generated_at": "2026-12-23T05:17:13Z",
+ "dataset_version": "2026-12-23.0923",
+ "generated_at": "2026-12-23T09:23:36Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -11596,6 +11596,59 @@
    "change_note": "Added Resend: hybrid post-quantum TLS for its API, dashboard and SMTP relay; post-quantum DKIM planned (Dec 7)."
   },
   {
+   "slug": "robinhood",
+   "name": "Robinhood (crypto)",
+   "vendor": "Robinhood",
+   "category": "crypto",
+   "website": "https://robinhood.com/us/en/about/crypto/",
+   "summary": "Not yet: Robinhood says it will move customer crypto, starting with BTC and ETH, to addresses whose public keys haven't been revealed by the end of Q1 2027, and expects all assets on Robinhood to be quantum-resistant by the end of 2027 as blockchains upgrade. Brokerage customers have nothing to do; Robinhood Wallet users get protection as each chain upgrades.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Unrevealed-key addresses now; each chain's post-quantum signatures later (not named)",
+    "since": "",
+    "scope": "Custodial crypto on Robinhood; Robinhood Wallet follows each chain",
+    "notes": "@RobinhoodCrypto X post 'How Robinhood is preparing for post-quantum' (Dec 22, 2026), shared by crypto GM Johann Kerbrat, per BSC News. Unrevealed-key addresses limit exposure but aren't post-quantum signatures; full protection depends on each layer 1 upgrading.",
+    "announced": "2026-12-22",
+    "target": "ECDSA assets hardened by end of Q1 2027; all assets end of 2027 (expected)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Brokerage customers: nothing to do. Robinhood Wallet users: keep the app updated so new protections arrive as chains upgrade.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Robinhood Shields Bitcoin (BTC) From Quantum Attacks by Q1 2027",
+     "url": "https://bsc.news/news/robinhood-bitcoin-ethereum-quantum-q1-2027",
+     "publisher": "BSC News",
+     "date": "2026-12-22",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 23 on Vivek's yes. Robinhood's X post not opened; details via BSC News.",
+   "verified": "2026-12-23",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 23, 2026: added. Robinhood plans to move BTC, ETH and other ECDSA assets to unrevealed-key addresses by end of Q1 2027 and expects full quantum resistance by end of 2027."
+  },
+  {
    "slug": "rustls",
    "name": "rustls",
    "vendor": "rustls project (ISRG / Prossimo)",
@@ -12611,15 +12664,15 @@
    "vendor": "Valve",
    "category": "cloud-apps",
    "website": "https://store.steampowered.com/",
-   "summary": "Beta only: since Dec 8, 2026, the Steam Client Beta supports post-quantum ML-KEM key exchange for its persistent client connections, as part of what Valve calls ongoing work to move Steam to post-quantum cryptography. It isn't in the regular Steam client yet, and Valve hasn't said whether the beta uses it by default.",
+   "summary": "Yes for its own connections: since the regular Steam Client update of Dec 16, 2026, which downloads automatically, the client supports post-quantum ML-KEM key exchange for its persistent connections to Valve's servers. Valve calls this part of ongoing work to move Steam to post-quantum cryptography; other Steam traffic, such as the store in a browser, isn't covered by this note.",
    "transport": {
-    "status": "optin",
+    "status": "on",
     "algorithm": "ML-KEM (exact variant not stated)",
-    "since": "2026-12-08",
-    "scope": "Persistent connections between the Steam client and Valve's servers, in the Steam Client Beta only",
-    "notes": "Steam Client Beta notes, Dec 8, 2026: 'Updated the Steam clients cryptographic algorithms to support post-quantum ML-KEM key exchanges for our persistent client connections. This is part of ongoing work to update to post-quantum cryptography in Steam.' Marked opt-in because it ships only to users who join the beta; the notes don't say whether it's used by default there.",
+    "since": "2026-12-16",
+    "scope": "Persistent connections between the Steam client and Valve's servers (regular client)",
+    "notes": "Steam Client Update, Dec 16, 2026 (regular release, automatically downloaded): 'Updated the Steam client's cryptographic algorithms to support post-quantum ML-KEM key exchanges for our persistent client connections. This is part of ongoing work to update to post-quantum cryptography in Steam.' The same line first appeared in the Dec 8 Steam Client Beta. Valve runs both ends of these connections; the notes don't name the ML-KEM variant.",
     "announced": "",
-    "target": "Regular client: no date"
+    "target": ""
    },
    "auth": {
     "status": "unknown",
@@ -12640,9 +12693,16 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing required. To try it now, join the Steam Client Beta in Steam's settings (Settings, Interface, Client Beta Participation); otherwise wait for it to reach the regular client.",
+   "steps": "Nothing to switch on; keep the Steam client updated (it updates automatically).",
    "min_version": "",
    "sources": [
+    {
+     "title": "Steam Client Update - December 16th",
+     "url": "https://store.steampowered.com/news/app/593110/view/678517573151623452",
+     "publisher": "Valve (Steam News)",
+     "date": "2026-12-16",
+     "first_party": true
+    },
     {
      "title": "Steam Client Beta - December 8th",
      "url": "https://store.steampowered.com/news/group/4397053",
@@ -12651,12 +12711,12 @@
      "first_party": true
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Read the Dec 8 notes on Steam's news hub in the browser (page needs JS). Medium because default-in-beta is unstated. Settings path for beta is general knowledge, not from the notes.",
-   "verified": "2026-12-09",
+   "confidence": "high",
+   "internal_notes": "Read the Dec 8 notes on Steam's news hub in the browser (page needs JS). Medium because default-in-beta is unstated. Settings path for beta is general knowledge, not from the notes. Dec 23: read Valve's Dec 16 regular update notes in the browser; opt-in -> on, high.",
+   "verified": "2026-12-23",
    "logo_url": "",
    "lead": "transport",
-   "change_note": "Steam Client Beta added ML-KEM post-quantum key exchange for persistent client connections (Dec 8); not in the regular client yet."
+   "change_note": "Dec 23, 2026: Valve's Dec 16 regular Steam Client update brings ML-KEM post-quantum key exchange to the client's persistent connections, no longer beta-only."
   },
   {
    "slug": "stellar",

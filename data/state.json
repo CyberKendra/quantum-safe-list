@@ -1,8 +1,8 @@
 {
- "hash": "aa76605151131774ab3bf13c0494961b50a718f636f1a37112f308a1c411026b",
- "built_at": "2026-12-23T05:17:13Z",
- "dataset_version": "2026-12-23.0517",
- "data_changed_at": "2026-12-23T05:17:13Z",
+ "hash": "5c6e6f32d39b282244a076544c22340d4c9e3b31b2a8da3e99d49ac7b3cec852",
+ "built_at": "2026-12-23T09:23:36Z",
+ "dataset_version": "2026-12-23.0923",
+ "data_changed_at": "2026-12-23T09:23:36Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1285,6 +1285,13 @@
    "certs": "unknown",
    "verified": "2026-12-07"
   },
+  "robinhood": {
+   "name": "Robinhood (crypto)",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "rustls": {
    "name": "rustls",
    "transport": "on",
@@ -1392,10 +1399,10 @@
   },
   "steam": {
    "name": "Steam",
-   "transport": "optin",
+   "transport": "on",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   "stellar": {
    "name": "Stellar",

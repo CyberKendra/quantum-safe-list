@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-23T09:23:36Z",
+  "type": "status",
+  "slug": "steam",
+  "name": "Steam",
+  "part": "transport",
+  "from": "optin",
+  "to": "on"
+ },
+ {
+  "date": "2026-12-23T09:23:36Z",
+  "type": "added",
+  "slug": "robinhood",
+  "name": "Robinhood (crypto)"
+ },
+ {
   "date": "2026-12-23T05:17:13Z",
   "type": "added",
   "slug": "litecoin",
