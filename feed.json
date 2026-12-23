@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-23.0414",
- "generated_at": "2026-12-23T04:14:37Z",
+ "dataset_version": "2026-12-23.0517",
+ "generated_at": "2026-12-23T05:17:13Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7872,6 +7872,59 @@
    "verified": "2026-12-21",
    "logo_url": "",
    "change_note": "Dec 21, 2026: Let's Encrypt enabled hybrid ML-KEM key exchange on its staging ACME API, with production planned for early January 2027."
+  },
+  {
+   "slug": "litecoin",
+   "name": "Litecoin",
+   "vendor": "Litecoin developers",
+   "category": "crypto",
+   "website": "https://litecoin.org",
+   "summary": "Not yet: Litecoin still uses classical signatures. MWEB developer David Burkett's Dec 21, 2026 plan says regular Litecoin payments will adopt whatever post-quantum fix Bitcoin agrees on, and MWEB private payments would switch to an exit-only mode, with amounts revealed, if today's signatures come under credible threat. No date is set, and users have nothing to do.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not chosen (will follow Bitcoin's post-quantum approach)",
+    "since": "",
+    "scope": "Regular transactions; MWEB emergency exit-only switch",
+    "notes": "Plan 'Post-Quantum Plan for Litecoin' published on GitHub Dec 21, 2026 (per cryptonews, Dec 23); not yet a formal Litecoin Improvement Proposal. The MWEB switch would activate by miner signalling as a soft fork only on credible evidence of a threat to secp256k1; switch commitments are already in place and the exit-only code ships inactive.",
+    "announced": "2026-12-21",
+    "target": "No date; follows Bitcoin"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now. If the MWEB switch is ever activated, MWEB coins can only be moved out to regular addresses, with the amount shown.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Litecoin (LTC) Quantum Plan Gives MWEB an Emergency Exit Switch",
+     "url": "https://cryptonews.net/news/security/33937659/",
+     "publisher": "cryptonews.net",
+     "date": "2026-12-23",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 23 on Vivek's yes. Burkett's GitHub document not found by search; details from cryptonews.",
+   "verified": "2026-12-23",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 23, 2026: added. Litecoin will follow Bitcoin's post-quantum fix, and MWEB gets an emergency exit-only switch if signatures come under threat; no date."
   },
   {
    "slug": "macos-ssh",

@@ -1,8 +1,8 @@
 {
- "hash": "76e58bdcabf99839ea10570b08c4319b866921edd8d1bf9666489589bde88172",
- "built_at": "2026-12-23T04:14:37Z",
- "dataset_version": "2026-12-23.0414",
- "data_changed_at": "2026-12-23T04:14:37Z",
+ "hash": "aa76605151131774ab3bf13c0494961b50a718f636f1a37112f308a1c411026b",
+ "built_at": "2026-12-23T05:17:13Z",
+ "dataset_version": "2026-12-23.0517",
+ "data_changed_at": "2026-12-23T05:17:13Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -864,6 +864,13 @@
    "auth": "unknown",
    "certs": "announced",
    "verified": "2026-12-21"
+  },
+  "litecoin": {
+   "name": "Litecoin",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
   },
   "macos-ssh": {
    "name": "macOS built-in SSH",

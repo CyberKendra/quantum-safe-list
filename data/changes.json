@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T05:17:13Z",
+  "type": "added",
+  "slug": "litecoin",
+  "name": "Litecoin"
+ },
+ {
   "date": "2026-12-23T04:14:37Z",
   "type": "status",
   "slug": "starknet",
