@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "status",
+  "slug": "starknet",
+  "name": "Starknet",
+  "part": "auth",
+  "from": "reported",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "stacks",
+  "name": "Stacks"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "phison",
+  "name": "Phison SSD controllers"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "mexc",
+  "name": "MEXC"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "marvell-liquidsecurity-2",
+  "name": "Marvell LiquidSecurity 2 HSM"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "kaspa",
+  "name": "Kaspa"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "asi-chain",
+  "name": "ASI Chain"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "status",
+  "slug": "aptos",
+  "name": "Aptos",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-23T04:14:37Z",
+  "type": "added",
+  "slug": "anchorage-digital",
+  "name": "Anchorage Digital"
+ },
+ {
   "date": "2026-12-22T02:52:06Z",
   "type": "status",
   "slug": "whatsapp",

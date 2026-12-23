@@ -1,8 +1,8 @@
 {
- "hash": "33dd7afb07ff08ef02e54f0ec8e163dac76151ae9fb33cd29b750e0ea63b0ada",
- "built_at": "2026-12-22T02:52:06Z",
- "dataset_version": "2026-12-22.0252",
- "data_changed_at": "2026-12-22T02:52:06Z",
+ "hash": "76e58bdcabf99839ea10570b08c4319b866921edd8d1bf9666489589bde88172",
+ "built_at": "2026-12-23T04:14:37Z",
+ "dataset_version": "2026-12-23.0414",
+ "data_changed_at": "2026-12-23T04:14:37Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -46,6 +46,13 @@
    "certs": "unknown",
    "verified": "2026-12-17"
   },
+  "anchorage-digital": {
+   "name": "Anchorage Digital",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "android": {
    "name": "Android",
    "transport": "announced",
@@ -84,9 +91,9 @@
   "aptos": {
    "name": "Aptos",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-23"
   },
   "arbitrum": {
    "name": "Arbitrum",
@@ -94,6 +101,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-18"
+  },
+  "asi-chain": {
+   "name": "ASI Chain",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
   },
   "asus": {
    "name": "ASUS (ExpertBook, ExpertCenter)",
@@ -359,7 +373,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-23"
   },
   "coinone": {
    "name": "Coinone",
@@ -506,7 +520,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-23"
   },
   "expressvpn": {
    "name": "ExpressVPN",
@@ -795,6 +809,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "kaspa": {
+   "name": "Kaspa",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "keeper": {
    "name": "Keeper",
    "transport": "partial",
@@ -858,6 +879,13 @@
    "certs": "announced",
    "verified": "2026-12-18"
   },
+  "marvell-liquidsecurity-2": {
+   "name": "Marvell LiquidSecurity 2 HSM",
+   "transport": "on",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "masspay": {
    "name": "MassPay",
    "transport": "on",
@@ -871,6 +899,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-18"
+  },
+  "mexc": {
+   "name": "MEXC",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
   },
   "microsoft-365": {
    "name": "Microsoft 365",
@@ -1152,6 +1187,13 @@
    "certs": "unknown",
    "verified": "2026-12-15"
   },
+  "phison": {
+   "name": "Phison SSD controllers",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "photon": {
    "name": "Photon",
    "transport": "on",
@@ -1276,7 +1318,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-18"
+   "verified": "2026-12-23"
   },
   "signal": {
    "name": "Signal",
@@ -1327,12 +1369,19 @@
    "certs": "unknown",
    "verified": "2026-12-21"
   },
+  "stacks": {
+   "name": "Stacks",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-23"
+  },
   "starknet": {
    "name": "Starknet",
    "transport": "unknown",
-   "auth": "reported",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-04"
+   "verified": "2026-12-23"
   },
   "steam": {
    "name": "Steam",
@@ -1570,7 +1619,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-23"
   },
   "zcash": {
    "name": "Zcash",
