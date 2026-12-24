@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.0417",
- "generated_at": "2026-12-24T04:17:01Z",
+ "dataset_version": "2026-12-24.1118",
+ "generated_at": "2026-12-24T11:18:39Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1389,6 +1389,73 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "aztec",
+   "name": "Aztec",
+   "vendor": "Aztec Foundation",
+   "category": "crypto",
+   "website": "https://aztec.network/",
+   "summary": "Announced: Aztec, a privacy blockchain on Ethereum, aims to be fully post-quantum no later than the end of 2027. Its rollup side already runs post-quantum on an internal testnet, and it is moving to a zkVM design to drop elliptic curves on the client side. No algorithms are named, and users have nothing to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named (hash-based proofs over binary fields; zkVM built on work like leanVM and Jolt)",
+    "since": "",
+    "scope": "Rollup proofs (internal post-quantum version running) and client-side proving (zkVM, in progress)",
+    "notes": "Aztec Foundation (Zac Williamson), Dec 3, 2026: 'fully post-quantum and secure against AI attacks no later than the end of 2027'; rollup side already post-quantum internally. Dec 7: post-quantum version running on an internal testnet. Dec 23: Aztec is moving to a zkVM; the prover is open for public testing.",
+    "announced": "2026-12-03",
+    "target": "Fully post-quantum no later than end of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do yet. Ignore any unsolicited request to 'migrate' your Aztec account or funds.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Accelerating Post-Quantum Aztec",
+     "url": "https://aztec.network/blog/accelerating-post-quantum-aztec",
+     "publisher": "Aztec",
+     "date": "2026-12-03",
+     "first_party": true
+    },
+    {
+     "title": "Aztec Moving to a zkVM",
+     "url": "https://aztec.network/blog/aztec-moving-to-a-zkvm",
+     "publisher": "Aztec",
+     "date": "2026-12-23",
+     "first_party": true
+    },
+    {
+     "title": "Aztec Announces zkVM Shift in Post-Quantum Security Push",
+     "url": "https://www.tokenpost.com/news/technology/81652",
+     "publisher": "TokenPost",
+     "date": "2026-12-23",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 24 on Vivek's 'Add both'. Earlier 2030 plan not confirmed on Aztec's pages, so left out.",
+   "verified": "2026-12-24",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 24, 2026: added. Aztec aims to be fully post-quantum no later than the end of 2027; its rollup side already runs post-quantum on an internal testnet."
   },
   {
    "slug": "azure-app-service",
@@ -4709,7 +4776,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Its post-quantum plan targets the Hegotá upgrade in Q1 2027 for quantum-safe user transactions, and every validator must preregister a post-quantum key (registration aimed around mid-January 2027) before the later Izar upgrade or be exited. Most holders have nothing to do.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Its post-quantum plan targets the Hegotá upgrade in Q1 2027 for quantum-safe user transactions, and core developers picked PQ Orbit on Dec 22, 2026 as the lead change for the later Izar upgrade, which has no date yet. Every validator must preregister a post-quantum key once registration opens (aimed around mid-January 2027) or be exited at Izar. Most holders have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -4724,14 +4791,21 @@
     "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister.",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister. Dec 22-23, 2026 (pq.ethereum.org updates log): ACDC #194 scheduled PQ Orbit as the lead change for Izar, agreed to stage Izar in two upgrades starting with a fork that stops processing key registrations, and agreed to drop the EIP-8483 registration fee (the published draft still says 0.0005 ETH). consensus-specs v1.7.2 (Dec 23) added PQ Orbit to Izar. PQ Orbit's final parameters and the Izar date remain open.",
     "announced": "2026-01",
-    "target": "Hegotá Q1 2027; Izar April 2027 (PQ Orbit) or August 2027 (PQ Gasper), not chosen"
+    "target": "Hegotá Q1 2027; Izar with PQ Orbit, no date yet"
    },
    "action_needed": false,
    "steps": "Most holders: nothing to do. Validators and staking providers: move off 0x00 withdrawal credentials and preregister a post-quantum key once registration opens (aimed around mid-January 2027), or the validator will be exited at Izar. Never share keys with anyone offering to 'migrate' a wallet.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Post-quantum Ethereum updates and decisions",
+     "url": "https://pq.ethereum.org/updates/",
+     "publisher": "Ethereum Foundation",
+     "date": "2026-12-23",
+     "first_party": true
+    },
     {
      "title": "Ethereum post-quantum plan",
      "url": "https://pq.ethereum.org/plan/",
@@ -4783,8 +4857,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added.",
-   "verified": "2026-12-23",
+   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added. Dec 24: Izar target set to PQ Orbit from pq.ethereum.org/updates; zero fee agreed but not yet in draft.",
+   "verified": "2026-12-24",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -4796,7 +4870,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 23, 2026: Ethereum's plan now says every validator must preregister a post-quantum key (aimed around mid-January 2027) before Izar or be exited; holders still have nothing to do."
+   "change_note": "Dec 24, 2026: Ethereum core developers picked PQ Orbit as the lead change for the Izar upgrade (no date yet) and agreed to drop the validator key registration fee."
   },
   {
    "slug": "expressvpn",

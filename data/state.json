@@ -1,8 +1,8 @@
 {
- "hash": "39cca6c8a32c017e69c16260a0df584104c0b79ee6356b557b86b8d54dbd6ebf",
- "built_at": "2026-12-24T04:17:01Z",
- "dataset_version": "2026-12-24.0417",
- "data_changed_at": "2026-12-24T04:17:01Z",
+ "hash": "8a9ca693016af15ad9cd1832e1a175a2fd38e587f454a08d5584b82fb8b957d0",
+ "built_at": "2026-12-24T11:18:39Z",
+ "dataset_version": "2026-12-24.1118",
+ "data_changed_at": "2026-12-24T11:18:39Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -157,6 +157,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "aztec": {
+   "name": "Aztec",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-24"
   },
   "azure-app-service": {
    "name": "Azure App Service and Azure Functions",
@@ -534,7 +541,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-23"
+   "verified": "2026-12-24"
   },
   "expressvpn": {
    "name": "ExpressVPN",
