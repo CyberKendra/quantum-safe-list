@@ -1,8 +1,8 @@
 {
- "hash": "32bc8e1b0409d7eb29193371567417dd6b30b935b306529b67b83e1adcf1f789",
- "built_at": "2026-12-24T14:20:38Z",
- "dataset_version": "2026-12-24.1420",
- "data_changed_at": "2026-12-24T14:20:38Z",
+ "hash": "3f30f887559fa39152c9d79569f245d28ddb6770a71e28a54be92a18422f915c",
+ "built_at": "2026-12-24T16:10:13Z",
+ "dataset_version": "2026-12-24.1610",
+ "data_changed_at": "2026-12-24T16:10:13Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -829,6 +829,13 @@
    "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "kaia": {
+   "name": "Kaia",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-24"
   },
   "kaspa": {
    "name": "Kaspa",

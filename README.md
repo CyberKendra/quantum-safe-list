@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-240-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2024%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-241-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2024%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
-Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **240 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
+Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **241 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 51 of 240 protect you by default today, 97 offer it partly or as an opt-in, 78 have announced plans, and 14 have no confirmed post-quantum protection yet. Data last changed Dec 24, 2026.
+> **At a glance:** 51 of 241 protect you by default today, 97 offer it partly or as an opt-in, 79 have announced plans, and 14 have no confirmed post-quantum protection yet. Data last changed Dec 24, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -211,6 +211,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
+| **Kaia** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 24, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/kaia?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/) |
 | **Kaspa** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 23, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/kaspa?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://beincrypto.com/kaspa-pqai-hard-fork-quantum-resistant/) |
 | **Keeper** | 🟡 Partly | Connections | Password managers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/keeper?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.keepersecurity.com/features/quantum-resistant-cryptography/) |
 | **Keyfactor (EJBCA, SignServer)** | 🟡 Off by default | Certificates | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/keyfactor?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.keyfactor.com/ejbca/9.6/post-quantum-cryptography-keys-and-signatures) |
@@ -442,6 +443,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 🔄 Recently changed
 
+- Dec 24, 2026: Added Kaia
 - Dec 24, 2026: Added Aztec
 - Dec 24, 2026: Added PLANET Technology (PQC gateways and switches)
 - Dec 24, 2026: X Layer (OKX): Signatures 🔵 Planned → 🟡 Off by default
@@ -451,7 +453,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 - Dec 23, 2026: Added Robinhood (crypto)
 - Dec 23, 2026: Added Litecoin
 - Dec 23, 2026: Starknet: Signatures ⚪ Unconfirmed → 🟡 Off by default
-- Dec 23, 2026: Added Stacks
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -474,7 +475,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1420). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1610). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

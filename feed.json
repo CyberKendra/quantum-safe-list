@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.1420",
- "generated_at": "2026-12-24T14:20:38Z",
+ "dataset_version": "2026-12-24.1610",
+ "generated_at": "2026-12-24T16:10:13Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7616,6 +7616,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "kaia",
+   "name": "Kaia",
+   "vendor": "Kaia Foundation",
+   "category": "crypto",
+   "website": "https://www.kaia.io/",
+   "summary": "Announced: Kaia, the blockchain formed from Kakao's Klaytn and LINE's Finschia, targets post-quantum account keys on mainnet by the end of Q1 2027 and post-quantum consensus by the end of 2027. It plans to use NIST algorithms such as ML-DSA and SLH-DSA. Holders have nothing to do now, and Kaia says they will later upgrade their address in their wallet without moving funds.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "NIST algorithms such as ML-DSA and SLH-DSA (final choice not stated)",
+    "since": "",
+    "scope": "User account keys first; then consensus (ECDSA block seals and BLS12-381 RANDAO randomness)",
+    "notes": "Kaia's Dec 10, 2026 post: 'post-quantum account keys live on mainnet' by end of Q1 2027, starting with user assets; consensus transition fully specified by end of Q1 2027 and activated by end of 2027. Testnet dates not yet given. Address upgrade in the wallet without moving funds is a plan, not yet live.",
+    "announced": "2026-12-10",
+    "target": "Account keys on mainnet by end of Q1 2027; consensus on mainnet by end of 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do now. When Kaia's post-quantum keys arrive, upgrade your address in your wallet; you won't need to move funds. Ignore any unsolicited 'migration' link.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "How Kaia becomes post-quantum ready by Q1 2027",
+     "url": "https://blog.kaia.io/how-kaia-becomes-post-quantum-ready-by-q1-2027/",
+     "publisher": "Kaia",
+     "date": "2026-12-10",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 24 on Vivek's 'Yes, add it'. Own blog read.",
+   "verified": "2026-12-24",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 24, 2026: added. Kaia targets post-quantum account keys on mainnet by end of Q1 2027 and post-quantum consensus by end of 2027; holders have nothing to do yet."
   },
   {
    "slug": "kaspa",
