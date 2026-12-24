@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T04:17:01Z",
+  "type": "added",
+  "slug": "planet-technology",
+  "name": "PLANET Technology (PQC gateways and switches)"
+ },
+ {
   "date": "2026-12-24T02:44:34Z",
   "type": "status",
   "slug": "x-layer",

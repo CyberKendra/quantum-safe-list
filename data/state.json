@@ -1,8 +1,8 @@
 {
- "hash": "793f6adacc39a8bd5d3f7030c6c5f8b9b84fcef86b1cc50b6cf1ee2549bbb0da",
- "built_at": "2026-12-24T02:44:34Z",
- "dataset_version": "2026-12-24.0244",
- "data_changed_at": "2026-12-24T02:44:34Z",
+ "hash": "39cca6c8a32c017e69c16260a0df584104c0b79ee6356b557b86b8d54dbd6ebf",
+ "built_at": "2026-12-24T04:17:01Z",
+ "dataset_version": "2026-12-24.0417",
+ "data_changed_at": "2026-12-24T04:17:01Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1229,6 +1229,13 @@
    "certs": "unknown",
    "verified": "2026-12-17"
   },
+  "planet-technology": {
+   "name": "PLANET Technology (PQC gateways and switches)",
+   "transport": "on",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-24"
+  },
   "planetscale": {
    "name": "PlanetScale",
    "transport": "partial",
@@ -1584,7 +1591,7 @@
    "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-22"
+   "verified": "2026-12-24"
   },
   "windows": {
    "name": "Windows 11 and Windows Server",

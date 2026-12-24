@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.0244",
- "generated_at": "2026-12-24T02:44:34Z",
+ "dataset_version": "2026-12-24.0417",
+ "generated_at": "2026-12-24T04:17:01Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -11096,6 +11096,59 @@
    "change_note": "Dec 17, 2026: added. Most Plaid API and bank-integration traffic already uses post-quantum key exchange; the rest follows by end of March 2027."
   },
   {
+   "slug": "planet-technology",
+   "name": "PLANET Technology (PQC gateways and switches)",
+   "vendor": "PLANET Technology",
+   "category": "network-security",
+   "website": "https://www.planet.com.tw/",
+   "summary": "Yes on the new gateways: PLANET Technology's PQCG-800BE and PQCG-800 network security gateways, on sale since Dec 23, 2026, support hybrid ML-KEM TLS key exchange. Five existing switches and gateways can get ML-KEM for HTTPS management through a firmware update with no date yet, and post-quantum firmware signatures are aimed for early 2027.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid ML-KEM (TLS)",
+    "since": "2026-12-23",
+    "scope": "PQCG-800BE and PQCG-800 gateways; HTTPS management on MGSW-24160F (hardware v4), IGS-6325-24P4X, IMGS-5215-16UP4X, WGS-5215-16UP4X and ICG-2515-NR via firmware (no date)",
+    "notes": "Per PLANET Technology USA's Dec 23, 2026 release: both gateways are available to order now; the five existing models need a firmware update, and owners should contact PLANET to check support.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "2026-12-23",
+    "target": "Early 2027 (post-quantum firmware signatures on the five models)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "New projects: pick the PQCG-800BE or PQCG-800. Owners of the five listed models: ask PLANET about the post-quantum firmware; put devices that can't be upgraded on separate VLANs.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "PLANET Technology USA Brings Post-Quantum Cryptography to Edge and OT Networks",
+     "url": "https://www.financialcontent.com/article/accwirecq-2026-12-23-planet-technology-usa-brings-post-quantum-cryptography-to-edge-and-ot-networks",
+     "publisher": "PLANET Technology USA via ACCESSWIRE",
+     "date": "2026-12-23",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 24 on Vivek's 'Add both'. Vendor's own wire release; no independent test; firmware date unknown.",
+   "verified": "2026-12-24",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 24, 2026: added. PLANET's PQCG-800BE and PQCG-800 gateways ship with hybrid ML-KEM TLS; five existing models get it by firmware (no date) and post-quantum firmware signatures are aimed for early 2027."
+  },
+  {
    "slug": "planetscale",
    "name": "PlanetScale",
    "vendor": "PlanetScale",
@@ -14238,8 +14291,8 @@
     "status": "partial",
     "algorithm": "Hybrid post-quantum (Meta names ML-KEM for key establishment; WhatsApp-specific algorithms not stated)",
     "since": "2026-12",
-    "scope": "App-to-server connections (on); end-to-end encryption for one-to-one chats on mobile and web (rolling out)",
-    "notes": "Meta engineering post, Dec 21, 2026 (Rafael Misoczki, Forrest Mertens): app-to-server transport is already hybrid post-quantum; hybrid post-quantum end-to-end encryption is rolling out, starting with one-to-one messages on mobile and web, with more in H1 2027. Groups and calls aren't mentioned. Meta plans to finish its planned mitigations by the end of 2027. Earlier: EFF (Dec 3) reported Meta confirming a rollout was under way.",
+    "scope": "App-to-server connections (on); end-to-end encryption for text in one-to-one chats on mobile and web (rolling out), and some group chats (reported)",
+    "notes": "Meta engineering post, Dec 21, 2026 (Rafael Misoczki, Forrest Mertens): app-to-server transport is already hybrid post-quantum; hybrid post-quantum end-to-end encryption is rolling out, starting with one-to-one messages on mobile and web, with more in H1 2027. Groups and calls aren't mentioned. Meta plans to finish its planned mitigations by the end of 2027. Earlier: EFF (Dec 3) reported Meta confirming a rollout was under way. Dec 24, 2026: WABetaInfo reports the hybrid layer rolling out by default for text in one-to-one chats and gradually in some group chats on Android, iOS and Web, with no atom icon; calls are expected over the coming months. Meta's own post names only one-to-one chats, so the group-chat part is reported, not confirmed.",
     "announced": "2026-12-21",
     "target": "More surfaces and platforms in H1 2027"
    },
@@ -14256,6 +14309,13 @@
    "steps": "Nothing to switch on; keep WhatsApp updated so new chats get post-quantum protection as it rolls out.",
    "min_version": "",
    "sources": [
+    {
+     "title": "WhatsApp is rolling out post-quantum encryption for messages",
+     "url": "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/",
+     "publisher": "WABetaInfo",
+     "date": "2026-12-24",
+     "first_party": false
+    },
     {
      "title": "Accelerating Meta's migration to post-quantum cryptography",
      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
@@ -14286,8 +14346,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "'announced' rests on Meta's statement as reported by EFF, not a Meta publication, and has no date; it may already be partially rolled out to some users. WhatsApp's security whitepaper PDF could not be fetched (robots blocked), so its current contents are unverified. A third-party page cited a 2024 Meta post on PQ for encrypted backups, but that URL failed to load, so it is not used. Dec 22: updated to partial, high, from Meta's own Dec 21 post on Vivek's yes; title paraphrased.",
-   "verified": "2026-12-22",
+   "internal_notes": "'announced' rests on Meta's statement as reported by EFF, not a Meta publication, and has no date; it may already be partially rolled out to some users. WhatsApp's security whitepaper PDF could not be fetched (robots blocked), so its current contents are unverified. A third-party page cited a 2024 Meta post on PQ for encrypted backups, but that URL failed to load, so it is not used. Dec 22: updated to partial, high, from Meta's own Dec 21 post on Vivek's yes; title paraphrased. Dec 24: group-chat scope added as reported (WABetaInfo), medium for that part; status and confidence unchanged.",
+   "verified": "2026-12-24",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -14299,7 +14359,7 @@
     "target": ""
    },
    "lead": "transport",
-   "change_note": "Dec 22, 2026: Meta says WhatsApp's app-to-server connections are hybrid post-quantum and post-quantum end-to-end encryption is rolling out for one-to-one chats on mobile and web; more in H1 2027."
+   "change_note": "Dec 24, 2026: WABetaInfo reports the post-quantum layer also reaching some WhatsApp group chats, on by default; Meta has confirmed only one-to-one chats so far."
   },
   {
    "slug": "windows",
