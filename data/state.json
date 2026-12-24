@@ -1,8 +1,8 @@
 {
- "hash": "8a9ca693016af15ad9cd1832e1a175a2fd38e587f454a08d5584b82fb8b957d0",
- "built_at": "2026-12-24T11:18:39Z",
- "dataset_version": "2026-12-24.1118",
- "data_changed_at": "2026-12-24T11:18:39Z",
+ "hash": "c3426257f96ed5b28bf0cf577fd2d4fdbc8f3928ebe1f4e6495c4a4babf6e346",
+ "built_at": "2026-12-24T13:24:01Z",
+ "dataset_version": "2026-12-24.1324",
+ "data_changed_at": "2026-12-24T13:24:01Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -772,7 +772,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-24"
   },
   "ibm": {
    "name": "IBM (Z, LinuxONE and Power servers)",

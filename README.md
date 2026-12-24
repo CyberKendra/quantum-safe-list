@@ -187,7 +187,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Hedera** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/hedera?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://hedera.com/blog/post-quantum-cryptography-and-blockchain/) |
 | **Hostinger** | 🟡 Partly | Connections | Cloud, hosting & CDN | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/hostinger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.hostinger.com/blog/post-quantum-encryption/) |
 | **Hugging Face** | 🟢 Protected | Signatures | Developer tools | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/hugging-face?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://huggingface.co/blog/ssh-post-quantum) |
-| **Hyperliquid** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/hyperliquid?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://thecryptobasic.com/2026/12/21/hyperliquid-activates-quantum-resistant-signatures-on-hypercore-testnet/) |
+| **Hyperliquid** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 24, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/hyperliquid?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://u.today/hyperliquid-hype-just-pushed-quantum-safe-hyperevm-code-with-no-announcement) |
 
 ### I
 
@@ -474,7 +474,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1118). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1324). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

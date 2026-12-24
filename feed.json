@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.1118",
- "generated_at": "2026-12-24T11:18:39Z",
+ "dataset_version": "2026-12-24.1324",
+ "generated_at": "2026-12-24T13:24:01Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7059,7 +7059,7 @@
    "vendor": "Hyperliquid",
    "category": "crypto",
    "website": "https://hyperliquid.xyz/",
-   "summary": "Not yet on mainnet: Hyperliquid's HyperCore testnet now lets users register an extra SLH-DSA post-quantum key, after which transactions need both signatures. There is no mainnet date, and users have nothing to do.",
+   "summary": "Not yet on mainnet: Hyperliquid's HyperCore testnet lets users register an extra SLH-DSA post-quantum key, after which transactions need both signatures, and a HyperEVM example on testnet now does the same for HyperEVM transfers. Trading bot wallets come later, there is no mainnet date, and users have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -7074,7 +7074,7 @@
     "algorithm": "SLH-DSA-SHA2-128s (testnet, added alongside the existing key)",
     "since": "",
     "scope": "User signatures on the Hyperliquid L1.",
-    "notes": "Hyperliquid says its consensus does not use BLS or other signature aggregation, which it says makes the move easier. Dec 21, 2026 (The Crypto Basic, citing Hyperliquid's updated docs): opt-in on HyperCore testnet; losing the extra key blocks the address; HyperEVM and CoreWriter don't support it yet.",
+    "notes": "Hyperliquid says its consensus does not use BLS or other signature aggregation, which it says makes the move easier. Dec 21, 2026 (The Crypto Basic, citing Hyperliquid's updated docs): opt-in on HyperCore testnet; losing the extra key blocks the address; HyperEVM: example code on testnet only (see Dec 24 note); CoreWriter not yet covered. Dec 24, 2026 (U.Today): new code in Hyperliquid's own example repo has testers sign a HyperEVM transaction twice, with their regular key and a post-quantum key, moving HYPE from HyperEVM to a spot account; testnet only. Testers are warned that a lost second key can't be removed and blocks the wallet. Jeff Yan said HyperEVM and trading bot wallets will get it later, with no dates; a technical proposal is promised in Q1 2027. Commit not read directly.",
     "announced": "2026-12-04",
     "target": "No mainnet date"
    },
@@ -7082,6 +7082,13 @@
    "steps": "Nothing to do now, per Hyperliquid.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Hyperliquid (HYPE) just pushed quantum-safe HyperEVM code with no announcement",
+     "url": "https://u.today/hyperliquid-hype-just-pushed-quantum-safe-hyperevm-code-with-no-announcement",
+     "publisher": "U.Today",
+     "date": "2026-12-24",
+     "first_party": false
+    },
     {
      "title": "Hyperliquid Activates Quantum-Resistant Signatures on HyperCore Testnet",
      "url": "https://thecryptobasic.com/2026/12/21/hyperliquid-activates-quantum-resistant-signatures-on-hypercore-testnet/",
@@ -7098,8 +7105,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Primary is Hyperliquid X post (x.com/HyperliquidX/status/2128757622732197970), not read directly. Dec 21: testnet SLH-DSA via The Crypto Basic citing Hyperliquid docs.",
-   "verified": "2026-12-21",
+   "internal_notes": "Primary is Hyperliquid X post (x.com/HyperliquidX/status/2128757622732197970), not read directly. Dec 21: testnet SLH-DSA via The Crypto Basic citing Hyperliquid docs. Dec 24: HyperEVM testnet example added (U.Today; GitHub commit link only in fetched text, not opened).",
+   "verified": "2026-12-24",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -7111,7 +7118,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 21, 2026: HyperCore testnet now supports an opt-in extra SLH-DSA key; no mainnet date."
+   "change_note": "Dec 24, 2026: Hyperliquid has HyperEVM example code on testnet that signs transactions with both a regular and a post-quantum key; bot wallets come later, no mainnet date."
   },
   {
    "slug": "ibm",
