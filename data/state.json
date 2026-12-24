@@ -1,8 +1,8 @@
 {
- "hash": "5c6e6f32d39b282244a076544c22340d4c9e3b31b2a8da3e99d49ac7b3cec852",
- "built_at": "2026-12-23T09:23:36Z",
- "dataset_version": "2026-12-23.0923",
- "data_changed_at": "2026-12-23T09:23:36Z",
+ "hash": "793f6adacc39a8bd5d3f7030c6c5f8b9b84fcef86b1cc50b6cf1ee2549bbb0da",
+ "built_at": "2026-12-24T02:44:34Z",
+ "dataset_version": "2026-12-24.0244",
+ "data_changed_at": "2026-12-24T02:44:34Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -130,6 +130,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "autocrypt-hsm": {
+   "name": "AutoCrypt HSM",
+   "transport": "on",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2026-12-24"
+  },
   "avalanche": {
    "name": "Avalanche (AVAX)",
    "transport": "unknown",
@@ -233,7 +240,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-24"
   },
   "boringssl": {
    "name": "BoringSSL",
@@ -339,6 +346,13 @@
    "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "cisco-secure-access": {
+   "name": "Cisco Secure Access",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "announced",
+   "verified": "2026-12-24"
   },
   "webex": {
    "name": "Cisco Webex",
@@ -1603,9 +1617,9 @@
   "x-layer": {
    "name": "X Layer (OKX)",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-15"
+   "verified": "2026-12-24"
   },
   "x-money": {
    "name": "X Money",
@@ -1626,7 +1640,7 @@
    "transport": "on",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-18"
+   "verified": "2026-12-24"
   },
   "yubico": {
    "name": "Yubico / YubiKey",

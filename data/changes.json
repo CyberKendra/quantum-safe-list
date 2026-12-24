@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-24T02:44:34Z",
+  "type": "status",
+  "slug": "x-layer",
+  "name": "X Layer (OKX)",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-24T02:44:34Z",
+  "type": "added",
+  "slug": "cisco-secure-access",
+  "name": "Cisco Secure Access"
+ },
+ {
+  "date": "2026-12-24T02:44:34Z",
+  "type": "added",
+  "slug": "autocrypt-hsm",
+  "name": "AutoCrypt HSM"
+ },
+ {
   "date": "2026-12-23T09:23:36Z",
   "type": "status",
   "slug": "steam",

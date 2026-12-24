@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-23.0923",
- "generated_at": "2026-12-23T09:23:36Z",
+ "dataset_version": "2026-12-24.0244",
+ "generated_at": "2026-12-24T02:44:34Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1152,6 +1152,59 @@
    ]
   },
   {
+   "slug": "autocrypt-hsm",
+   "name": "AutoCrypt HSM",
+   "vendor": "AutoCrypt",
+   "category": "network-security",
+   "website": "https://www.autocrypt.io/",
+   "summary": "Available to carmakers: AutoCrypt says its third-generation AutoCrypt HSM for vehicles now supports four NIST post-quantum algorithms (ML-KEM, ML-DSA, LMS and XMSS) for key exchange and signature checks, run inside the HSM core. It's sold to automakers and parts suppliers, so drivers have nothing to do, and no certification or shipping car is named.",
+   "transport": {
+    "status": "on",
+    "algorithm": "ML-KEM",
+    "since": "2026-12-22",
+    "scope": "Vehicle HSM key exchange, for carmakers that build it in",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "on",
+    "algorithm": "ML-DSA, LMS, XMSS",
+    "since": "2026-12-22",
+    "scope": "Signature verification (incl. firmware) inside the vehicle HSM",
+    "notes": "Launch reported Dec 23, 2026 (announced Tuesday Dec 22). No certification named; fourth-generation product targeted for H1 2027.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Drivers: nothing to do. Carmakers and suppliers: ask AutoCrypt about the post-quantum version of the third-generation HSM.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "AutoCrypt launches vehicle HSM using post-quantum cryptography",
+     "url": "https://www.digitaltoday.co.kr/en/view/142990/autocrypt-launches-vehicle-hsm-with-post-quantum-cryptography",
+     "publisher": "Digital Today",
+     "date": "2026-12-23",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 24 on Vivek's 'Add all five'. Digital Today (Korean IT outlet, not a security competitor); AutoCrypt's own release not found.",
+   "verified": "2026-12-24",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 24, 2026: added. AutoCrypt's vehicle HSM now supports ML-KEM, ML-DSA, LMS and XMSS for carmakers; based on one report."
+  },
+  {
    "slug": "avalanche",
    "name": "Avalanche (AVAX)",
    "vendor": "Ava Labs",
@@ -2044,7 +2097,7 @@
    "vendor": "BNB Chain",
    "category": "crypto",
    "website": "https://www.bnbchain.org/",
-   "summary": "Not yet on mainnet: BNB Chain's Hooke hard fork adds two post-quantum signature checks (BEP-736) to the BNB Smart Chain testnet on Dec 21, 2026, for smart accounts and custody systems that choose to use them. Existing wallets keep working unchanged, and there is no mainnet date.",
+   "summary": "Not yet on mainnet: BNB Chain's Hooke hard fork went live on the BNB Smart Chain testnet on Dec 21, 2026, adding ML-DSA-65 and SLH-DSA post-quantum signature checks (BEP-736) for smart accounts that choose to use them. Mainnet is targeted for mid to late January 2027. Existing wallets keep working unchanged.",
    "transport": {
     "status": "announced",
     "algorithm": "",
@@ -2059,14 +2112,21 @@
     "algorithm": "ML-DSA-65 and SLH-DSA-SHA2-128s (BEP-736 native verification); ML-DSA-44 tested in research",
     "since": "",
     "announced": "2026-12-03",
-    "target": "Testnet (Hooke hard fork) Dec 21, 2026; no mainnet date",
+    "target": "Mainnet mid to late January 2027 (target; exact time to be announced)",
     "scope": "Phase 0: verification tools for post-quantum smart accounts (ERC-4337). Phase 2: opt-in post-quantum keys for existing accounts, keeping the same address (needs a hard fork). Phase 3: validator votes and other verification (research).",
-    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions. Dec 11, 2026 (Blockchain.News; BNB Chain's own post not found): BNB Chain demonstrated an ERC-4337 smart-contract wallet that sent BNB with ML-DSA-44 or SLH-DSA-SHA-128s signatures, checked by built-in BSC verifiers (precompiles 0x71 and 0x72), without a hard fork or new address format. Whether it ran on mainnet or testnet isn't stated. Dec 17, 2026 (Crypto Briefing and crypto.news, citing BNB Chain's X post): the Hooke hard fork activates on the BSC testnet on Dec 21 with two native post-quantum signature-verification precompiles under BEP-736; current signature schemes keep working; mainnet activation is a later step. Release notes set the Hooke fork for Dec 21, 2026, 06:30 UTC on the Chapel testnet, adding ML-DSA-65 and SLH-DSA-SHA2-128s checks (BEP-736) for smart accounts that require them (crypto.news Dec 17)."
+    "notes": "BNB Chain calls BEP-713 a proposed roadmap and says it has not announced a mainnet activation date. A May 2026 test cut native-transfer throughput by about 40% across regions. Dec 11, 2026 (Blockchain.News; BNB Chain's own post not found): BNB Chain demonstrated an ERC-4337 smart-contract wallet that sent BNB with ML-DSA-44 or SLH-DSA-SHA-128s signatures, checked by built-in BSC verifiers (precompiles 0x71 and 0x72), without a hard fork or new address format. Whether it ran on mainnet or testnet isn't stated. Dec 17, 2026 (Crypto Briefing and crypto.news, citing BNB Chain's X post): the Hooke hard fork activates on the BSC testnet on Dec 21 with two native post-quantum signature-verification precompiles under BEP-736; current signature schemes keep working; mainnet activation is a later step. Release notes set the Hooke fork for Dec 21, 2026, 06:30 UTC on the Chapel testnet, adding ML-DSA-65 and SLH-DSA-SHA2-128s checks (BEP-736) for smart accounts that require them (crypto.news Dec 17). Confirmed by BNB Chain's Hooke page (Dec 23, 2026): activated on Chapel testnet Dec 21, 2026 at 06:30 UTC; ML-DSA-65 precompile 0x71 (9,000 gas), SLH-DSA-SHA2-128s precompile 0x72 (30,000 gas); opt-in for smart accounts; no asset migration or key changes required."
    },
    "action_needed": false,
    "steps": "Nothing to do now. BNB Chain says you don't need to move funds or change wallets; post-quantum protection will be opt-in once supported wallets are available.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Hooke hard fork (BSC)",
+     "url": "https://docs.bnbchain.org/announce/hooke-bsc/",
+     "publisher": "BNB Chain",
+     "date": "2026-12-23",
+     "first_party": true
+    },
     {
      "title": "BNB Chain's Next Steps in Post-Quantum Security",
      "url": "https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security",
@@ -2096,9 +2156,9 @@
      "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12. Dec 21: Hooke activation itself not confirmed in sources read.",
-   "verified": "2026-12-21",
+   "confidence": "high",
+   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12. Dec 21: Hooke activation itself not confirmed in sources read. Dec 24: testnet confirmed, mainnet target from own Hooke page.",
+   "verified": "2026-12-24",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -2110,7 +2170,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 21, 2026: the Hooke testnet fork was set for Dec 21, 06:30 UTC with ML-DSA-65 and SLH-DSA-SHA2-128s checks for opt-in smart accounts. No mainnet date."
+   "change_note": "Dec 24, 2026: BNB Chain's Hooke testnet went live Dec 21 with ML-DSA-65 and SLH-DSA checks; mainnet is targeted for mid to late January 2027."
   },
   {
    "slug": "boringssl",
@@ -3054,6 +3114,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "cisco-secure-access",
+   "name": "Cisco Secure Access",
+   "vendor": "Cisco Systems",
+   "category": "network-security",
+   "website": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html",
+   "summary": "Planned: Cisco Secure Access, Cisco's cloud security service, targets hybrid ML-KEM key exchange on TLS connections in January 2027, post-quantum protection for its Secure Client and IPsec tunnels in April 2027, and ML-DSA certificate checks in December 2027. A report showing which destinations use post-quantum key exchange is available now. Cisco says the dates may change.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid ML-KEM (TLS); post-quantum tunnels",
+    "since": "",
+    "scope": "",
+    "notes": "Secure Access would prefer hybrid ML-KEM on its own connection to destination servers that support it; the client-side leg stays classical if the app is classical, until the tunnel upgrade. The Top Destinations report already shows key exchange and certificate algorithm per destination.",
+    "announced": "2026-12-22",
+    "target": "TLS January 2027; Secure Client and IPsec tunnels April 2027"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "",
+    "notes": "Plans to verify ML-DSA server certificates and, for inspected traffic, sign the certificates it presents with ML-DSA to supporting clients.",
+    "announced": "2026-12-22",
+    "target": "December 2027"
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on yet. Admins can check the Top Destinations report now to see which sites already use post-quantum key exchange.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness",
+     "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness",
+     "publisher": "Cisco Blogs",
+     "date": "2026-12-22",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 24 on Vivek's 'Add all five'. Cisco blog Dec 22 read.",
+   "verified": "2026-12-24",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 24, 2026: added. Cisco targets hybrid ML-KEM TLS in Jan 2027, post-quantum tunnels in Apr 2027 and ML-DSA certificate checks in Dec 2027 for Secure Access."
   },
   {
    "slug": "webex",
@@ -14482,7 +14595,7 @@
    "vendor": "OKX",
    "category": "crypto",
    "website": "https://www.okx.com/xlayer",
-   "summary": "Not yet on mainnet: X Layer, OKX's blockchain, now verifies ML-DSA-65 and SLH-DSA post-quantum signatures on its test network, with a developer kit and a test page. OKX plans to test new post-quantum accounts and upgrades for existing ones on testnet from Dec 15 to 23, 2026. Mainnet and OKX Wallet have no dates, and users have nothing to do.",
+   "summary": "Opt-in on mainnet: since Dec 23, 2026, X Layer, OKX's blockchain, verifies ML-DSA-65 and SLH-DSA post-quantum signatures on mainnet, and new post-quantum wallets can be made through OKX Wallet. Existing wallets keep working unchanged and can upgrade in place later; OKX Wallet's one-click upgrade is still to come.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -14493,13 +14606,13 @@
     "target": ""
    },
    "auth": {
-    "status": "announced",
+    "status": "optin",
     "algorithm": "ML-DSA-65 and SLH-DSA (precompiled contracts)",
-    "since": "",
+    "since": "2026-12-23",
     "scope": "Testnet only: signature verification through precompiles, SDK and a test page. Phase 2 tests new post-quantum accounts and upgrades for existing accounts that keep the same address. Mainnet and the OKX Wallet app are unchanged.",
-    "notes": "OKX's own post (dated Dec 12, 2026) confirms ML-DSA-65 (FIPS 204) and SLH-DSA (FIPS 205) verification on testnet and says it does not yet enable post-quantum signing for existing accounts or in OKX Wallet. Phase 2 targets Dec 15 to 23, 2026 on testnet; Phase 3 (X Layer and OKX Wallet) has no date. SLH-DSA variant not stated.",
+    "notes": "OKX's own post (dated Dec 12, 2026) confirms ML-DSA-65 (FIPS 204) and SLH-DSA (FIPS 205) verification on testnet and says it does not yet enable post-quantum signing for existing accounts or in OKX Wallet. Phase 2 targets Dec 15 to 23, 2026 on testnet; Phase 3 (X Layer and OKX Wallet) has no date. SLH-DSA variant not stated. Dec 23, 2026: mainnet verification live for both schemes per OKX CEO Star Xu's X post (The Crypto Times, PANews); post-quantum transactions are labeled on the X Layer Explorer; smart contracts, apps and the SDK can use it. OKX's own mainnet write-up not yet read.",
     "announced": "2026-12-11",
-    "target": "Testnet account tests Dec 15 to 23, 2026 (target); mainnet and OKX Wallet: no dates"
+    "target": "OKX Wallet one-click upgrade: no date"
    },
    "certs": {
     "status": "unknown",
@@ -14511,9 +14624,23 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Nothing to do. Developers can try the testnet SDK and test page; mainnet wallets and funds are unchanged. Ignore any unsolicited 'migration' link or request to move funds.",
+   "steps": "Optional. You can create a post-quantum wallet on X Layer in OKX Wallet; existing wallets and funds are unchanged. Ignore any unsolicited 'migration' link or request to move funds.",
    "min_version": "",
    "sources": [
+    {
+     "title": "X Layer Mainnet Launches Post-Quantum Signature Verification, OKX Wallet Post-Quantum Support Coming Soon",
+     "url": "https://panews.io/articles/01a2a270-c505-730b-9eae-a1f0636fe5e2",
+     "publisher": "PANews",
+     "date": "2026-12-23",
+     "first_party": false
+    },
+    {
+     "title": "OKX's X Layer Activates Post-Quantum Signature Verification on Mainnet",
+     "url": "https://www.cryptotimes.io/2026/12/23/okxs-x-layer-activates-post-quantum-signature-verification-on-mainnet/",
+     "publisher": "The Crypto Times",
+     "date": "2026-12-23",
+     "first_party": false
+    },
     {
      "title": "Building X Layer for the Post-Quantum Era: First to Enable Onchain PQ Signature Verification on Testnet",
      "url": "https://www.okx.com/en-us/learn/x-layer-post-quantum-verifiable",
@@ -14536,12 +14663,12 @@
      "first_party": false
     }
    ],
-   "confidence": "high",
-   "internal_notes": "Dec 15: OKX's own post found (okx.com learn). Recheck after Dec 23 for Phase 2 results and any mainnet or OKX Wallet date.",
-   "verified": "2026-12-15",
+   "confidence": "medium",
+   "internal_notes": "Dec 15: OKX's own post found (okx.com learn). Recheck after Dec 23 for Phase 2 results and any mainnet or OKX Wallet date. Dec 24: testnet -> mainnet opt-in, medium (reports citing Star Xu X post).",
+   "verified": "2026-12-24",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Dec 15, 2026: OKX's own post confirms the testnet checks ML-DSA-65 and SLH-DSA, and sets Dec 15 to 23 for testnet tests of new post-quantum accounts and upgrades for existing ones. No mainnet or OKX Wallet date."
+   "change_note": "Dec 24, 2026: X Layer mainnet now checks ML-DSA-65 and SLH-DSA signatures (since Dec 23), and new post-quantum wallets can be made in OKX Wallet; existing wallets are unchanged."
   },
   {
    "slug": "x-money",
@@ -14662,7 +14789,7 @@
    "vendor": "Ripple",
    "category": "crypto",
    "website": "https://xrpl.org/",
-   "summary": "Not yet on mainnet: XRP Ledger accounts still use classical signatures. On its AlphaNet test network, validators have moved keys through ML-DSA-44, UOV, Falcon-512 and SHRINCS without stopping the network, and ML-DSA-65 and SLH-DSA accounts made payments on Dec 13, 2026. Server-to-server links already use hybrid X25519 + ML-KEM-768 from release 3.2.0. No mainnet algorithm is chosen, and holders have nothing to do.",
+   "summary": "Not yet on mainnet: XRP Ledger accounts still use classical signatures. Ripple and the XRPL Foundation said on Dec 23, 2026 that they will propose post-quantum signature code for a validator vote by the end of Q1 2027, with the full mainnet move through 2027 (earlier aim: no later than 2028). On the AlphaNet test network, validators have moved keys through ML-DSA-44, UOV, Falcon-512 and SHRINCS. Server-to-server links already use hybrid X25519 + ML-KEM-768 from release 3.2.0. No mainnet algorithm is chosen, and holders have nothing to do.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768",
@@ -14677,14 +14804,21 @@
     "algorithm": "Tested on AlphaNet: ML-DSA-44, UOV, Falcon-512, SHRINCS (validators); ML-DSA-65, SLH-DSA-SHA2-128s (accounts). No mainnet choice.",
     "since": "",
     "announced": "2026-04-20",
-    "target": "No later than 2028",
+    "target": "Validator vote by end of Q1 2027; full mainnet move through 2027",
     "scope": "Account signatures. Plan: testing in 2026, devnet integration in the second half of 2026, then an amendment for native post-quantum signatures.",
-    "notes": "XRP Ledger Foundation migration records (updated Dec 16, 2026): validator and list publisher keys moved one server at a time through ML-DSA-44 (Dec 3), UOV (Dec 5), Falcon-512 (Dec 7) and SHRINCS (Dec 11, current state). Dec 13: accounts paid with ML-DSA-65 and SLH-DSA-SHA2-128s after the QuantumMLDSA65 and QuantumSphincs amendments were enabled on AlphaNet. 'No decision has been made on which algorithm the XRP Ledger will adopt'; mainnet needs an amendment vote. Ripple targets full transition no later than 2028."
+    "notes": "XRP Ledger Foundation migration records (updated Dec 16, 2026): validator and list publisher keys moved one server at a time through ML-DSA-44 (Dec 3), UOV (Dec 5), Falcon-512 (Dec 7) and SHRINCS (Dec 11, current state). Dec 13: accounts paid with ML-DSA-65 and SLH-DSA-SHA2-128s after the QuantumMLDSA65 and QuantumSphincs amendments were enabled on AlphaNet. 'No decision has been made on which algorithm the XRP Ledger will adopt'; mainnet needs an amendment vote. Ripple targets full transition no later than 2028. Dec 23, 2026 (xrpl.org, Ripple + XRPL Foundation): signature code to be proposed for validator review and vote by end of Q1 2027, 'full mainnet PQ transition to follow through 2027'; a detailed roadmap is due in January 2027; holders 'do not need to take any action today'."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. The XRP Ledger already lets you rotate an account's signing key without changing the account, which will help when post-quantum keys arrive.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Accelerating post-quantum readiness on the XRP Ledger",
+     "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+     "publisher": "XRP Ledger (Ripple and XRPL Foundation)",
+     "date": "2026-12-23",
+     "first_party": true
+    },
     {
      "title": "XRP Ledger quantum migration",
      "url": "https://pages.xrpl.foundation/quantum-migration/",
@@ -14701,8 +14835,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Coordinator lead said 2027; Ripple's first-party page says 2028. Kept 2028.",
-   "verified": "2026-12-18",
+   "internal_notes": "Coordinator lead said 2027; Ripple's first-party page says 2028. Kept 2028. Dec 24: target replaced from xrpl.org Dec 23 blog.",
+   "verified": "2026-12-24",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -14714,7 +14848,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 18, 2026: XRP Ledger's AlphaNet has now tested ML-DSA-44, UOV, Falcon-512 and SHRINCS validator keys plus ML-DSA-65 and SLH-DSA accounts; server links use hybrid ML-KEM-768 from release 3.2.0. No mainnet pick yet."
+   "change_note": "Dec 24, 2026: Ripple and the XRPL Foundation now aim for a validator vote on post-quantum signatures by end of Q1 2027 and the full mainnet move through 2027, ahead of the earlier 2028 aim."
   },
   {
    "slug": "yubico",
