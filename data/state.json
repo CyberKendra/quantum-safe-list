@@ -1,8 +1,8 @@
 {
- "hash": "c3426257f96ed5b28bf0cf577fd2d4fdbc8f3928ebe1f4e6495c4a4babf6e346",
- "built_at": "2026-12-24T13:24:01Z",
- "dataset_version": "2026-12-24.1324",
- "data_changed_at": "2026-12-24T13:24:01Z",
+ "hash": "32bc8e1b0409d7eb29193371567417dd6b30b935b306529b67b83e1adcf1f789",
+ "built_at": "2026-12-24T14:20:38Z",
+ "dataset_version": "2026-12-24.1420",
+ "data_changed_at": "2026-12-24T14:20:38Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -429,7 +429,7 @@
    "transport": "unknown",
    "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-24"
   },
   "crates-io": {
    "name": "crates.io",

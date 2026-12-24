@@ -113,7 +113,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Commvault** | 🔵 Planned | Connections | Cloud & productivity apps | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/commvault?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.commvault.com/blogs/commvault-to-support-full-post-quantum-encryption-2027) |
 | **Confer** | 🟡 Partly | Connections | Cloud & productivity apps | Dec 16, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/confer?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://confer.to/blog/2026/12/hybrid-noise/) |
 | **Conflux** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 9, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/conflux?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://x.com/Conflux_Network/status/2130603422613372983) |
-| **Cosmos (Cosmos SDK)** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cosmos?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys.md) |
+| **Cosmos (Cosmos SDK)** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 24, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/cosmos?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cosmos.network/blog/preparing-cosmos-stack-for-post-quantum-keys) |
 | **crates.io** | 🟢 Protected | Connections | Developer tools | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/crates-io?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) |
 | **Crossmint** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/crossmint?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://crossmint.com/announcement/post-quantum-signers-stellar-moneygram) |
 | **CTERA** | 🟡 Partly | Connections | Cloud & productivity apps | Dec 13, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ctera?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://vmblog.com/news/ctera-brings-hybrid-pqc-protection-to-enterprise-file-data-in-transit-as-nsa-urges-immediate-post-quantum-transition/) |
@@ -474,7 +474,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1324). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-24.1420). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

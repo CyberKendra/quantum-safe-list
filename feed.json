@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.1324",
- "generated_at": "2026-12-24T13:24:01Z",
+ "dataset_version": "2026-12-24.1420",
+ "generated_at": "2026-12-24T14:20:38Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -3834,7 +3834,7 @@
    "vendor": "Cosmos Labs",
    "category": "crypto",
    "website": "https://cosmos.network/",
-   "summary": "Opt-in, chain by chain: Cosmos SDK v0.55 lets accounts and validators use ML-DSA-65 post-quantum keys, but each chain has to switch it on, and Cosmos advises chains that use IBC not to enable it for validators yet. A Cosmos Labs working group with Celestia, Cronos Labs and others plans a phased migration from early 2027.",
+   "summary": "Opt-in, chain by chain: Cosmos SDK v0.55 lets accounts and validators use ML-DSA-65 post-quantum keys, but each chain has to switch it on. Cosmos Labs plans its post-quantum release for Q1 2027, adding a way to rekey existing accounts, and says chains shouldn't turn on post-quantum validator keys until then.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -3849,9 +3849,9 @@
     "algorithm": "ML-DSA-65",
     "since": "",
     "scope": "Cosmos SDK v0.55 / CometBFT v0.40: user accounts (new ML-DSA account, funds moved in; no in-place migration) and validator consensus keys (via key rotation, once a chain allows ml_dsa_65). EVM chains: validators only.",
-    "notes": "Cosmos SDK docs: off by default (set through consensus params); don't enable ML-DSA consensus keys on chains that use IBC, as relayers and some light clients can't handle them; signatures are about 3.3 KB. TokenPost (Dec 12, 2026): Cosmos Labs, Cronos Labs, Lombard Labs, Celestia, Common Prefix and Iqlusion formed a working group; a phased migration plan comes before migration starts in early 2027, extending to wallets, custodians and exchanges; no action needed now.",
+    "notes": "Cosmos SDK docs: off by default (set through consensus params); don't enable ML-DSA consensus keys on chains that use IBC, as relayers and some light clients can't handle them; signatures are about 3.3 KB. TokenPost (Dec 12, 2026): Cosmos Labs, Cronos Labs, Lombard Labs, Celestia, Common Prefix and Iqlusion formed a working group; a phased migration plan comes before migration starts in early 2027, extending to wallets, custodians and exchanges; no action needed now. Cosmos Labs (Alex Johnson, Dec 21, 2026): the post-quantum release is planned for Q1 2027 and will add rekeying, since existing accounts must be rekeyed before a ledger can move to post-quantum keys; until then 'ledgers should not enable post-quantum consensus keys'. Older versions get security patches for three months after that release, then reach end of life. SDK v0.54 and CometBFT v0.39 are no longer patched.",
     "announced": "2026-12-12",
-    "target": "Phased ecosystem migration from early 2027"
+    "target": "Q1 2027 release, with account rekeying"
    },
    "certs": {
     "status": "unknown",
@@ -3863,9 +3863,16 @@
     "target": ""
    },
    "action_needed": false,
-   "steps": "Users: nothing required. You can create an ML-DSA account and move funds into it on chains running SDK v0.55 that allow it. Chain teams: enable ml_dsa_65 through consensus params only after checking IBC compatibility.",
+   "steps": "Users: nothing required. Chain teams: upgrade off SDK v0.54 / CometBFT v0.39 (no longer patched) and don't enable ML-DSA consensus keys until Cosmos Labs' Q1 2027 release; plan for the account rekeying step after it ships.",
    "min_version": "Cosmos SDK v0.55, CometBFT v0.40",
    "sources": [
+    {
+     "title": "Preparing the Cosmos stack for post-quantum keys",
+     "url": "https://cosmos.network/blog/preparing-cosmos-stack-for-post-quantum-keys",
+     "publisher": "Cosmos Labs",
+     "date": "2026-12-21",
+     "first_party": true
+    },
     {
      "title": "Post-quantum keys",
      "url": "https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys.md",
@@ -3881,12 +3888,12 @@
      "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "SDK docs read Dec 12 (no release date shown; July per watch, not confirmed). Working group from TokenPost only. Cosmos Hub enablement not checked.",
-   "verified": "2026-12-12",
+   "confidence": "high",
+   "internal_notes": "SDK docs read Dec 12 (no release date shown; July per watch, not confirmed). Working group from TokenPost only. Cosmos Hub enablement not checked. Dec 24: target Q1 2027 from Cosmos Labs Dec 21 post; confidence raised to high.",
+   "verified": "2026-12-24",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Cosmos: SDK v0.55 offers optional ML-DSA-65 keys for accounts and validators, switched on chain by chain; a Cosmos Labs working group plans a phased migration from early 2027."
+   "change_note": "Dec 24, 2026: Cosmos Labs dates its post-quantum release to Q1 2027, adding rekeying for existing accounts, and says chains shouldn't enable post-quantum validator keys before then."
   },
   {
    "slug": "crates-io",
