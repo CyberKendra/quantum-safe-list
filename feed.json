@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-24.1610",
- "generated_at": "2026-12-24T16:10:13Z",
+ "dataset_version": "2026-12-25.0512",
+ "generated_at": "2026-12-25T05:12:15Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2445,6 +2445,66 @@
    ]
   },
   {
+   "slug": "brale-nx",
+   "name": "Brale Nx",
+   "vendor": "Brale",
+   "category": "crypto",
+   "website": "https://brale.xyz/",
+   "summary": "Yes, when clients use it: Brale's Nx stablecoin clearing and settlement protocol signs every transfer with ML-DSA-87 post-quantum signatures. It is live in the Brale API for every client at no extra cost and settles to 30 blockchains; clients pick Nx as the transfer type, and a testnet is available.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA-87",
+    "since": "2026-12-23",
+    "scope": "Transfer signatures on Nx (Brale API transfer_type), settling to 30 blockchains",
+    "notes": "Brale's Dec 23, 2026 blog and Business Wire release: the validator checks each ML-DSA-87 signature, permissions and balance; the first Nx version used Ed25519 and was replaced; the holder's key stays with the holder. Key exchange not covered.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Brale clients: choose the Nx transfer type in the API (Nx-test on testnet) to get post-quantum signed transfers. Others: nothing to do.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Introducing Nx: post-quantum clearing and settlement",
+     "url": "https://brale.xyz/blog/introducing-nx",
+     "publisher": "Brale",
+     "date": "2026-12-23",
+     "first_party": true
+    },
+    {
+     "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+     "url": "https://www.businesswire.com/news/home/20261223354500/en/Brale-Launches-Nx-a-Post-Quantum-Protocol-for-Stablecoin-Clearing-and-Settlement",
+     "publisher": "Brale via Business Wire",
+     "date": "2026-12-23",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 25 on Vivek's 'Add all five'. Own blog read; listed opt-in because clients choose the transfer type.",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 25, 2026: added. Brale's Nx clearing protocol signs every transfer with ML-DSA-87; it is live in the Brale API for all clients at no cost, used by choosing the Nx transfer type."
+  },
+  {
    "slug": "brave",
    "name": "Brave",
    "vendor": "Brave Software",
@@ -4186,9 +4246,9 @@
    "min_version": "",
    "confidence": "high",
    "lead": "certs",
-   "verified": "2026-12-13",
+   "verified": "2026-12-25",
    "logo_url": "",
-   "internal_notes": "Blog post header shows 2026-05-28 but page metadata says 2026-09-22; used 2026-05-28. No date found for when ML-DSA first became available in Private CA, so 'since' left empty. Public ML-DSA and MTC issuance have no announced date. Transport status reflects DigiCert's own websites only. Dec 13: transport moved partial to on for DigiCert's own external systems per Dec 7 release; lead stays certs (partial). Release also offers 90 days of free Quantum Central access via account teams.",
+   "internal_notes": "Blog post header shows 2026-05-28 but page metadata says 2026-09-22; used 2026-05-28. No date found for when ML-DSA first became available in Private CA, so 'since' left empty. Public ML-DSA and MTC issuance have no announced date. Transport status reflects DigiCert's own websites only. Dec 13: transport moved partial to on for DigiCert's own external systems per Dec 7 release; lead stays certs (partial). Release also offers 90 days of free Quantum Central access via account teams. Dec 25: MTC early access from own Dec 17 release.",
    "transport": {
     "status": "on",
     "algorithm": "X25519MLKEM768",
@@ -4212,11 +4272,18 @@
     "algorithm": "ML-DSA-44/65/87, SLH-DSA",
     "since": "",
     "announced": "",
-    "target": "",
+    "target": "Production Merkle Tree Certificates in 2027 (planned)",
     "scope": "Private CA and Trust Lifecycle Manager only; CertCentral public certs are classical",
-    "notes": "Docs say CertCentral does not issue public certificates with PQC algorithms. Public ML-DSA certs wait for CA/B Forum and browser approval; DigiCert is building Merkle Tree Certificate prototypes. One of seven CAs with an ML-DSA-87 root in Microsoft's PQC TLS Pilot (Aug 2026), test only, not for public websites. Dec 7, 2026: DigiCert gives no date for publicly trusted PQ certificates for customers."
+    "notes": "Docs say CertCentral does not issue public certificates with PQC algorithms. Public ML-DSA certs wait for CA/B Forum and browser approval; DigiCert is building Merkle Tree Certificate prototypes. One of seven CAs with an ML-DSA-87 root in Microsoft's PQC TLS Pilot (Aug 2026), test only, not for public websites. Dec 7, 2026: DigiCert gives no date for publicly trusted PQ certificates for customers. Dec 17, 2026: early access to Merkle Tree Certificates through CertCentral, trusted under Chrome's Quantum-resistant Root Program and testable with a configured Chrome Canary build; for interoperability testing only, aimed at browser and technology providers and large PKI teams. DigiCert plans production MTCs in 2027, subject to standards and browser support."
    },
    "sources": [
+    {
+     "title": "DigiCert Opens Early Access to Merkle Tree Certificates for a Quantum-Safe Web",
+     "url": "https://www.digicert.com/news/digicert-opens-early-access-to-merkle-tree-certificates",
+     "publisher": "DigiCert",
+     "date": "2026-12-17",
+     "first_party": true
+    },
     {
      "title": "DigiCert Responds to NSA's Call to Accelerate Post-Quantum Migration",
      "url": "https://www.digicert.com/news/nsa-call-to-accelerate-post-quantum-migration",
@@ -4253,7 +4320,7 @@
      "first_party": false
     }
    ],
-   "change_note": "Updated DigiCert: hybrid ML-KEM key exchange now runs on all its public-facing systems and it has begun PQ certificates for its own servers; publicly trusted PQ certificates for customers still have no date."
+   "change_note": "Dec 25, 2026: DigiCert opened Merkle Tree Certificate early access on Dec 17 for testing with Chrome Canary only; production is planned for 2027."
   },
   {
    "transport": {
@@ -6842,6 +6909,66 @@
    "change_note": "Added Grok: xAI launched a post-quantum migration template in Grok Build (Dec 4); its own services' status is not stated."
   },
   {
+   "slug": "haedal",
+   "name": "Haedal",
+   "vendor": "Haedal",
+   "category": "crypto",
+   "website": "https://haedal.xyz/",
+   "summary": "Opt-in: Haedal, a liquid staking protocol on Sui, now accepts ML-DSA-65 post-quantum signatures from Sui accounts that use them. Users can create a new post-quantum account or, where eligible, switch an existing account's key. Automated staking, vaults and multisig protection are planned, with no dates.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA-65 (Sui post-quantum accounts)",
+    "since": "2026-12-23",
+    "scope": "User transaction signing on Haedal",
+    "notes": "Reported Dec 23-24, 2026 (TokenPost, PANews). Planned: automated staking, reward updates, vault management, protocol key management and multisig, no dates. Haedal's own post not read.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Optional. If your Sui wallet supports post-quantum accounts, you can use one with Haedal. Ignore unsolicited 'migration' links.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Haedal Adds Post-Quantum Transaction Signatures on Sui",
+     "url": "https://www.tokenpost.com/news/technology/81651",
+     "publisher": "TokenPost",
+     "date": "2026-12-23",
+     "first_party": false
+    },
+    {
+     "title": "Haedal completes full-stack post-quantum transaction upgrade with ML-DSA-65 signature support",
+     "url": "https://panews.io/articles/01a2a5ed-dec1-7166-a0cf-d9162260057a",
+     "publisher": "PANews",
+     "date": "2026-12-24",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 25 on Vivek's 'Add all five'. Reports only.",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 25, 2026: added. Haedal, a Sui staking protocol, accepts ML-DSA-65 signatures from post-quantum Sui accounts; based on reports."
+  },
+  {
    "slug": "hashkey",
    "name": "HashKey Group",
    "vendor": "HashKey Group",
@@ -8495,11 +8622,18 @@
      "publisher": "MEXC",
      "date": "2026-12-22",
      "first_party": true
+    },
+    {
+     "title": "MEXC Launches Post-Quantum Security Initiative, Targets Q1 2027 for First Phase of Cold Wallet Migration",
+     "url": "https://www.theblock.co/press-releases/mexc-launches-post-quantum-security-initiative-targets-q1-2027-for-first-phase-of-cold-wallet-migration-456639",
+     "publisher": "MEXC via The Block",
+     "date": "2026-12-23",
+     "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Added Dec 23 on Vivek's 'Add all'. MEXC's own release read; no algorithms.",
-   "verified": "2026-12-23",
+   "confidence": "high",
+   "internal_notes": "Added Dec 23 on Vivek's 'Add all'. MEXC's own release read; no algorithms. Dec 25: already in since Dec 23; confidence raised to high (own release on blog and The Block).",
+   "verified": "2026-12-25",
    "logo_url": "",
    "lead": "auth",
    "change_note": "Dec 23, 2026: added. MEXC targets the end of Q1 2027 for the first phase of moving cold wallets to post-quantum security."
@@ -12652,13 +12786,13 @@
    "website": "https://solana.com/",
    "summary": "Not yet: Solana wallets still use classical signatures. The Solana Foundation now targets February 2027 for native ML-DSA-44 signatures on mainnet and post-quantum protection of finalized blocks (SIMD-0772), with a public testnet and a backup-key registry opening in December 2026. Quantumglow consensus stays on track for end of 2027. Self-custody users will migrate with a wallet button; exchange users are moved automatically.",
    "transport": {
-    "status": "unknown",
-    "algorithm": "",
+    "status": "announced",
+    "algorithm": "Hybrid X25519MLKEM768",
     "since": "",
-    "announced": "",
+    "announced": "2026-12-24",
     "target": "",
-    "scope": "",
-    "notes": ""
+    "scope": "Validator (Votor QUIC) connections in Agave and Firedancer",
+    "notes": "Solana changelog Dec 24, 2026: Agave and Firedancer are adding X25519MLKEM768 to Votor QUIC connections (in progress, not released)."
    },
    "auth": {
     "status": "announced",
@@ -12667,12 +12801,19 @@
     "announced": "2026-04-27",
     "target": "February 2027 (native ML-DSA-44 signatures and finalized-block protection on mainnet); end of 2027 (Quantumglow)",
     "scope": "Wallet signatures that control funds. Planned in steps: post-quantum scheme for new wallets, then migration of existing wallets.",
-    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today. Dec 17, 2026 Foundation post: target moved forward to February 2027 for both asset security (native post-quantum signatures starting with ML-DSA-44) and consensus safety (SIMD-0772, finalized blocks can't be reverted even if elliptic curves break). Public Agave PQ testnet and PQ signature registry for backup keys open in December 2026. Dec 17, 2026: Edgenet, a public test cluster with ML-DSA-44 signing and 8 KB transactions, opened for developers for about a week (Solana Compass); Anza's reported schedule is 8 KB transactions on mainnet in January 2027, then ML-DSA-44 in February. Rome Protocol reported testing post-quantum transactions on it (test only)."
+    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today. Dec 17, 2026 Foundation post: target moved forward to February 2027 for both asset security (native post-quantum signatures starting with ML-DSA-44) and consensus safety (SIMD-0772, finalized blocks can't be reverted even if elliptic curves break). Public Agave PQ testnet and PQ signature registry for backup keys open in December 2026. Dec 17, 2026: Edgenet, a public test cluster with ML-DSA-44 signing and 8 KB transactions, opened for developers for about a week (Solana Compass); Anza's reported schedule is 8 KB transactions on mainnet in January 2027, then ML-DSA-44 in February. Rome Protocol reported testing post-quantum transactions on it (test only). Solana changelog, Dec 24, 2026: the proposal to use ML-DSA-44 public keys for validator voting was accepted; an experimental Web3.js release signs v2 transactions and offchain messages with ML-DSA-44 for testing on Edgenet; Agave and Firedancer are adding hybrid X25519MLKEM768 to validator (Votor QUIC) connections; a new proposal would raise the transaction size limit from 8 KB to 12 KB."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. When your wallet offers the post-quantum upgrade or backup-key registration, use only its official app. Exchange and custodian users will be migrated automatically. Never follow links sent to you.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Solana changelog: December 24, 2026",
+     "url": "https://solana.com/news/solana-changelog-december-24-2026",
+     "publisher": "Solana",
+     "date": "2026-12-24",
+     "first_party": true
+    },
     {
      "title": "Solana opens Edgenet, a public post-quantum test cluster with ML-DSA-44 signing and 8 KB transactions",
      "url": "https://solanacompass.com/news/solana-opens-edgenet-a-public-post-quantum-test-cluster-with-ml-dsa-44-signing-and-8-kb-transactions",
@@ -12717,8 +12858,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added. Dec 21: Edgenet via Solana Compass; Rome test via The Crypto Times only.",
-   "verified": "2026-12-21",
+   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added. Dec 21: Edgenet via Solana Compass; Rome test via The Crypto Times only. Dec 25: changelog Dec 24 added; transport set to announced (validator QUIC hybrid, in progress).",
+   "verified": "2026-12-25",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -12730,7 +12871,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 21, 2026: a public post-quantum test cluster, Edgenet, opened Dec 17 with ML-DSA-44 signing; mainnet still targeted for February 2027."
+   "change_note": "Dec 25, 2026: Solana accepted ML-DSA-44 keys for validator voting, released an experimental ML-DSA-44 Web3.js, and is adding hybrid ML-KEM to validator connections; the February 2027 target is unchanged."
   },
   {
    "slug": "sonic",

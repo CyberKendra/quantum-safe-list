@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-25T05:12:15Z",
+  "type": "status",
+  "slug": "solana",
+  "name": "Solana",
+  "part": "transport",
+  "from": "unknown",
+  "to": "announced"
+ },
+ {
+  "date": "2026-12-25T05:12:15Z",
+  "type": "added",
+  "slug": "haedal",
+  "name": "Haedal"
+ },
+ {
+  "date": "2026-12-25T05:12:15Z",
+  "type": "added",
+  "slug": "brale-nx",
+  "name": "Brale Nx"
+ },
+ {
   "date": "2026-12-24T16:10:13Z",
   "type": "added",
   "slug": "kaia",
