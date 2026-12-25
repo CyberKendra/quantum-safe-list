@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-25.0512",
- "generated_at": "2026-12-25T05:12:15Z",
+ "dataset_version": "2026-12-25.0716",
+ "generated_at": "2026-12-25T07:16:49Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -11537,6 +11537,59 @@
    "change_note": "Added Dec 5, 2026: Polygon's Dec 3 post says native post-quantum signature verification is live on devnet, with Amoy and mainnet next."
   },
   {
+   "slug": "popdex",
+   "name": "PopDEX",
+   "vendor": "PopDEX",
+   "category": "crypto",
+   "website": "https://popdex.xyz/",
+   "summary": "Announced: PopDEX, an on-chain perpetuals exchange on its own Layer 1, plans a post-quantum account framework on testnet in Q1 2027 that lets users choose among several quantum-resistant signature methods, with consensus-layer research in Q2 2027. It names no algorithms, and users have nothing to do.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named (multiple quantum-resistant signature options planned)",
+    "since": "",
+    "scope": "",
+    "notes": "Dec 24, 2026 press release (BeInCrypto, labeled advertorial and published substantially as received): joint initiative with Bitget Wallet, Morph, TraderChamber, Vesper, ARC Terminal and others. Targets only; nothing delivered yet.",
+    "announced": "2026-12-24",
+    "target": "Account framework on testnet Q1 2027; consensus research Q2 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Ignore unsolicited 'quantum migration' links.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure",
+     "url": "https://beincrypto.com/popdex-post-quantum-security-roadmap/",
+     "publisher": "PopDEX via BeInCrypto (sponsored)",
+     "date": "2026-12-24",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 25 on Vivek's 'Add both'. Sponsored release only.",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 25, 2026: added. PopDEX plans a post-quantum account framework on testnet in Q1 2027 and consensus research in Q2 2027; from a sponsored press release, no algorithms named."
+  },
+  {
    "slug": "prisma-browser",
    "name": "Prisma Browser",
    "vendor": "Palo Alto Networks",
@@ -14215,6 +14268,59 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "tuxcare-els",
+   "name": "TuxCare Extended Lifecycle Support",
+   "vendor": "TuxCare",
+   "category": "operating-systems",
+   "website": "https://tuxcare.com/",
+   "summary": "Planned: TuxCare plans hybrid ML-KEM key exchange in OpenSSH for its extended-support Linux releases (CentOS 6 to 8, RHEL 7 and 8, Oracle Linux 6 and 7, Ubuntu 16.04 to 20.04, Debian 10 and 11) in Q1 2027, on by default once the update is installed and SSH restarted. Hybrid TLS in OpenSSL 1.1.1, and a TLS 1.3 proxy for CentOS 6 and 7, have no dates yet.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid ML-KEM (OpenSSH; SSH algorithm name not stated); X25519MLKEM768 for TLS",
+    "since": "",
+    "scope": "SSH on all TuxCare ELS Linux releases; later TLS via OpenSSL 1.1.1 packages and a proxy for CentOS 6/7",
+    "notes": "TuxCare's Dec 7, 2026 post: 'It is on by default, so a server offers it once the update is installed and the SSH service is restarted'; connections use it only if the other side supports it. Prototypes exist for ML-KEM in OpenSSL 1.1.1 on CentOS 8 and in OpenSSH on CentOS 6-8. Interim CNSA 1.0 TLS profiles available to ELS customers now.",
+    "announced": "2026-12-07",
+    "target": "OpenSSH Q1 2027; OpenSSL/TLS no date"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "ELS customers: install the OpenSSH update when it ships in Q1 2027 and restart SSH; review custom SSH settings. Meanwhile, ask TuxCare for its interim CNSA 1.0 TLS profiles and inventory your TLS and SSH endpoints.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography for older Linux releases",
+     "url": "https://tuxcare.com/blog/post-quantum-cryptography-older-linux-releases/",
+     "publisher": "TuxCare",
+     "date": "2026-12-07",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 25 on Vivek's 'Add both'. Own blog read.",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 25, 2026: added. TuxCare plans hybrid ML-KEM SSH key exchange, on by default, for its extended-support Linux releases (CentOS, RHEL 7/8, older Ubuntu and Debian) in Q1 2027."
   },
   {
    "slug": "ubuntu",

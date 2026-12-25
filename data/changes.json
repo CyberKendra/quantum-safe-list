@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-25T07:16:49Z",
+  "type": "added",
+  "slug": "tuxcare-els",
+  "name": "TuxCare Extended Lifecycle Support"
+ },
+ {
+  "date": "2026-12-25T07:16:49Z",
+  "type": "added",
+  "slug": "popdex",
+  "name": "PopDEX"
+ },
+ {
   "date": "2026-12-25T05:12:15Z",
   "type": "status",
   "slug": "solana",
