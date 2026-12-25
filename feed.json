@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-25.1013",
- "generated_at": "2026-12-25T10:13:50Z",
+ "dataset_version": "2026-12-25.1118",
+ "generated_at": "2026-12-25T11:18:40Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -12303,6 +12303,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Added rustup: post-quantum by default coming in 1.29.4 (Rust Foundation, Dec 4)."
+  },
+  {
+   "slug": "safe-wallet",
+   "name": "Safe (Safe{Wallet})",
+   "vendor": "Safe Labs",
+   "category": "crypto",
+   "website": "https://safe.global/",
+   "summary": "Announced: Safe, the multi-signature crypto wallet, plans an optional post-quantum co-signer on testnet in January to February 2027 and in Safe{Wallet} in March 2027, then moving owners to leanSPHINCS hash-based keys around June 2027. Addresses, owners and assets stay the same. Safe calls these dates targets that depend on audits, and users have nothing to do yet.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "leanSPHINCS (hash-based, Ethereum Foundation)",
+    "since": "",
+    "scope": "Safe smart-account owner signatures, first via an optional co-signer through the Safe Policy Engine",
+    "notes": "Safe's post-quantum page (updated Dec 23, 2026): mainnet beta Feb-Mar 2027 starting with Safe Labs' own Safes; owner migration needs an audited verifier and post-quantum-capable signing devices; leanSPHINCS 'is not yet for production use'. 'These dates are targets, not commitments'; nothing reaches mainnet before independent audits. Feedback on the draft plan is open until Jan 8, 2027.",
+    "announced": "2026-12-23",
+    "target": "Co-signer testnet Jan-Feb 2027; Safe{Wallet} March 2027; owners to leanSPHINCS ~June 2027 (targets)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to switch on yet, and don't rush key or asset changes. Review token allowances, spending limits and recovery settings. Safe says it will never ask for your seed phrase or ask you to move to a new address.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Keep your Safe. Add post-quantum protection.",
+     "url": "https://safe.global/pq",
+     "publisher": "Safe",
+     "date": "2026-12-23",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 25 on Vivek's 'Yes, add it'. Own page read.",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 25, 2026: added. Safe targets an optional post-quantum co-signer on testnet in Jan-Feb 2027 and in Safe{Wallet} in March, with owners moving to leanSPHINCS keys around June 2027; all dates are targets."
   },
   {
    "slug": "salesforce",

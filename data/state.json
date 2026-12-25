@@ -1,8 +1,8 @@
 {
- "hash": "5ec48edf304bb9c4ef112c9ea0b4a5723240b02b812330d68e94fa488998a674",
- "built_at": "2026-12-25T10:13:50Z",
- "dataset_version": "2026-12-25.1013",
- "data_changed_at": "2026-12-25T10:13:50Z",
+ "hash": "d28deaf9ce1ddd2a54db366d715935f179e75ca1ffb596f07562214644205643",
+ "built_at": "2026-12-25T11:18:40Z",
+ "dataset_version": "2026-12-25.1118",
+ "data_changed_at": "2026-12-25T11:18:40Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1361,6 +1361,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-05"
+  },
+  "safe-wallet": {
+   "name": "Safe (Safe{Wallet})",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-25"
   },
   "salesforce": {
    "name": "Salesforce",

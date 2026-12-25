@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T11:18:40Z",
+  "type": "added",
+  "slug": "safe-wallet",
+  "name": "Safe (Safe{Wallet})"
+ },
+ {
   "date": "2026-12-25T10:13:50Z",
   "type": "added",
   "slug": "vperp",
