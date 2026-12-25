@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-25.0716",
- "generated_at": "2026-12-25T07:16:49Z",
+ "dataset_version": "2026-12-25.0914",
+ "generated_at": "2026-12-25T09:14:08Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -2167,12 +2167,12 @@
    "summary": "Not yet on mainnet: BNB Chain's Hooke hard fork went live on the BNB Smart Chain testnet on Dec 21, 2026, adding ML-DSA-65 and SLH-DSA post-quantum signature checks (BEP-736) for smart accounts that choose to use them. Mainnet is targeted for mid to late January 2027. Existing wallets keep working unchanged.",
    "transport": {
     "status": "announced",
-    "algorithm": "",
+    "algorithm": "Hybrid post-quantum key exchange for node links (BEP-708; ML-KEM per BNB Chain's roadmap, exact scheme not stated)",
     "since": "",
     "announced": "2026-12-03",
-    "target": "No date (Phase 1)",
+    "target": "Phase 1 started (reported Dec 24, 2026); no release date",
     "scope": "Phase 1 upgrades node-to-node connection security through client releases, without a hard fork or user action.",
-    "notes": ""
+    "notes": "Dec 24, 2026: BNB Chain said on X that Phase 1 has started, adding hybrid key exchange (BEP-708) to peer-to-peer transport and node discovery, with no hard fork or user action (Crypto Briefing via KuCoin). BNB Chain's own roadmap page (statuses checked Dec 17) still lists BEP-708 as a draft with an open pull request, citing FIPS 203 (ML-KEM); node discovery and operator transport sub-items not started. Neither gives a release date."
    },
    "auth": {
     "status": "announced",
@@ -2187,6 +2187,20 @@
    "steps": "Nothing to do now. BNB Chain says you don't need to move funds or change wallets; post-quantum protection will be opt-in once supported wallets are available.",
    "min_version": "",
    "sources": [
+    {
+     "title": "BNB Chain Launches Post-Quantum Security Roadmap on Testnet, Begins Phase 1",
+     "url": "https://www.kucoin.com/news/flash/bnb-chain-launches-post-quantum-security-roadmap-on-testnet-begins-phase-1",
+     "publisher": "KuCoin News (from Crypto Briefing)",
+     "date": "2026-12-24",
+     "first_party": false
+    },
+    {
+     "title": "BNB Chain Post-Quantum Roadmap",
+     "url": "https://pqc.bnbchain.org/",
+     "publisher": "BNB Chain",
+     "date": "2026-12-17",
+     "first_party": true
+    },
     {
      "title": "Hooke hard fork (BSC)",
      "url": "https://docs.bnbchain.org/announce/hooke-bsc/",
@@ -2224,8 +2238,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12. Dec 21: Hooke activation itself not confirmed in sources read. Dec 24: testnet confirmed, mainnet target from own Hooke page.",
-   "verified": "2026-12-24",
+   "internal_notes": "Algorithms for BEP-736 not named in the Dec 3 post; ML-DSA-44 comes from the May research report. Dec 12: added ERC-4337 PQ wallet demo from Blockchain.News (medium confidence; no first-party post found). Dec 13: Vivek approved noting CZ's Dec 13 'testnet coming soon' remark, but no source for it was found by search; not added. Demo note already present since Dec 12. Dec 21: Hooke activation itself not confirmed in sources read. Dec 24: testnet confirmed, mainnet target from own Hooke page. Dec 25: Phase 1 noted as started (reported, medium); transport status stays announced since roadmap says draft.",
+   "verified": "2026-12-25",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -2237,7 +2251,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 24, 2026: BNB Chain's Hooke testnet went live Dec 21 with ML-DSA-65 and SLH-DSA checks; mainnet is targeted for mid to late January 2027."
+   "change_note": "Dec 25, 2026: BNB Chain says Phase 1, hybrid post-quantum key exchange between nodes (BEP-708), has started; no release date, and its roadmap still lists BEP-708 as a draft."
   },
   {
    "slug": "boringssl",

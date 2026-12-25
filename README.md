@@ -82,7 +82,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Bittensor (TAO)** | 🟡 Partly | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bittensor?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch) |
 | **Bitwarden** | 🟡 Partly | Connections | Password managers | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitwarden?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://bitwarden.com/en-gb/help/what-encryption-is-used/) |
 | **Block (Cash App, Square, Bitkey)** | 🔵 Planned | Connections | Cloud & productivity apps | Dec 11, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/block?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://block.xyz/inside/preparing-for-post-quantum-block-s-approach-to-long-term-security) |
-| **BNB Chain** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 24, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.bnbchain.org/announce/hooke-bsc/) |
+| **BNB Chain** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 25, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.kucoin.com/news/flash/bnb-chain-launches-post-quantum-security-roadmap-on-testnet-begins-phase-1) |
 | **BoringSSL** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/boringssl?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://boringssl.googlesource.com/boringssl/+/7fb4d3da5082225c7180267e9daad291887ce982) |
 | **Bouncy Castle** | 🟡 Off by default | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bouncy-castle?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://bouncycastle.org/resources/latest-nist-pqc-standards-and-more-bouncy-castle-java-1-79/) |
 | **Box** | ⚪ Not yet | Connections | Cloud & productivity apps | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/box?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.box.com/hc/en-us/articles/360044194533-Data-Encryption-at-Box) |
@@ -420,6 +420,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | When | Who | What |
 |---|---|---|
 | 2026-12-22 | [Aviatrix Cloud Native Security Fabric](https://www.cyberkendra.com/quantum-safe/aviatrix?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
+| Phase 1 started (reported Dec 24, 2026); no release date | [BNB Chain](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | December 2026 (rollout starts, some platforms first) | [Proton VPN](https://www.cyberkendra.com/quantum-safe/proton-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | About two weeks after the announcement (late December 2026) | [TON (The Open Network)](https://www.cyberkendra.com/quantum-safe/ton?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Mainnet mid to late January 2027 (target; exact time to be announced) | [BNB Chain](https://www.cyberkendra.com/quantum-safe/bnb-chain?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
@@ -443,7 +444,6 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Q1 2027 (first free MTCs) | [Cloudflare](https://www.cyberkendra.com/quantum-safe/cloudflare?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
 | 2027-Q1 | [Espresso PQAI Accounts](https://www.cyberkendra.com/quantum-safe/espresso-pqai-accounts?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Hegotá Q1 2027; Izar with PQ Orbit, no date yet | [Ethereum](https://www.cyberkendra.com/quantum-safe/ethereum?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
-| Accounts early 2027; full network end of 2027 | [Filecoin](https://www.cyberkendra.com/quantum-safe/filecoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 
 ## 🔄 Recently changed
 
@@ -479,7 +479,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-25.0716). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-25.0914). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

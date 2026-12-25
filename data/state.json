@@ -1,8 +1,8 @@
 {
- "hash": "e6e7aa095e0d15fe859856d0639a1bdf46df5f8b5eba7dc5ac432865b565722a",
- "built_at": "2026-12-25T07:16:49Z",
- "dataset_version": "2026-12-25.0716",
- "data_changed_at": "2026-12-25T07:16:49Z",
+ "hash": "27c8b8a70ee96d1b06dbc2c7b201a6fca9ecec44316e2fad6e87dc927b497ceb",
+ "built_at": "2026-12-25T09:14:08Z",
+ "dataset_version": "2026-12-25.0914",
+ "data_changed_at": "2026-12-25T09:14:08Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -247,7 +247,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-24"
+   "verified": "2026-12-25"
   },
   "boringssl": {
    "name": "BoringSSL",
