@@ -1,8 +1,8 @@
 {
- "hash": "27c8b8a70ee96d1b06dbc2c7b201a6fca9ecec44316e2fad6e87dc927b497ceb",
- "built_at": "2026-12-25T09:14:08Z",
- "dataset_version": "2026-12-25.0914",
- "data_changed_at": "2026-12-25T09:14:08Z",
+ "hash": "5ec48edf304bb9c4ef112c9ea0b4a5723240b02b812330d68e94fa488998a674",
+ "built_at": "2026-12-25T10:13:50Z",
+ "dataset_version": "2026-12-25.1013",
+ "data_changed_at": "2026-12-25T10:13:50Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1620,6 +1620,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-13"
+  },
+  "vperp": {
+   "name": "VPERP",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-25"
   },
   "warpgate": {
    "name": "Warpgate",

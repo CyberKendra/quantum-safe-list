@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-25.0914",
- "generated_at": "2026-12-25T09:14:08Z",
+ "dataset_version": "2026-12-25.1013",
+ "generated_at": "2026-12-25T10:13:50Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -14628,6 +14628,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Added Verge: wallet v27.1.0 brings post-quantum addresses at block 9,759,120 and post-quantum staking from block 9,780,000; users must upgrade, then use 'Move legacy balance to PQ'."
+  },
+  {
+   "slug": "vperp",
+   "name": "VPERP",
+   "vendor": "VPERP",
+   "category": "crypto",
+   "website": "https://vperp.io/",
+   "summary": "Testnet only: VPERP, a crypto futures (perpetuals) trading platform on its own blockchain, opened a public test network on Dec 22, 2026 that signs orders with ML-DSA, uses SLH-DSA keys for account recovery and encrypts validator links with hybrid X25519 + ML-KEM-768. A closed mainnet alpha is planned for January 2027, and VPERP says existing wallets can be upgraded to post-quantum sign-in without changing address.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid X25519 + ML-KEM-768",
+    "since": "",
+    "scope": "Validator network encryption (testnet)",
+    "notes": "",
+    "announced": "2026-12-22",
+    "target": "Closed mainnet alpha January 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (order signing; parameter set not stated); SLH-DSA (recovery and governance cold keys)",
+    "since": "",
+    "scope": "Order authentication and account recovery (testnet)",
+    "notes": "VPERP's Dec 22, 2026 release (GlobeNewswire, marked sponsored): testnet live with faucet tokens, no real funds; existing wallets 'can' upgrade to post-quantum authentication without changing addresses. Not independently checked.",
+    "announced": "2026-12-22",
+    "target": "Closed mainnet alpha January 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do unless you use VPERP's testnet. Mainnet is not live yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3426307/0/en/vperp-raises-15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading.html",
+     "publisher": "VPERP via GlobeNewswire (sponsored)",
+     "date": "2026-12-22",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 25 on Vivek's 'Yes, add it'. Sponsored release only; wallet upgrade is optional per release (watch said required).",
+   "verified": "2026-12-25",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 25, 2026: added. VPERP's public testnet signs orders with ML-DSA, uses SLH-DSA recovery keys and hybrid ML-KEM-768 between validators; closed mainnet alpha planned January 2027. Sponsored release."
   },
   {
    "slug": "warpgate",
