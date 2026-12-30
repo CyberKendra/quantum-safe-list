@@ -1,12 +1,12 @@
 # 🔐 Is it quantum-safe? The A–Z post-quantum status list
 
-[![Entries](https://img.shields.io/badge/entries-247-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2025%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
+[![Entries](https://img.shields.io/badge/entries-251-0969da)](https://cyberkendra.github.io/quantum-safe-list/) [![Data changed](https://img.shields.io/badge/data%20changed-Dec%2030%202026-1a7f37)](CHANGELOG.md) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA) [![By Cyber Kendra](https://img.shields.io/badge/by-Cyber%20Kendra-111)](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-badge)
 
-Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **247 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
+Which apps, services and vendors already protect you with **post-quantum cryptography**? This list tracks **251 products A–Z** across three parts (connections, signatures, certificates), with first-party sources and the date each entry was last checked.
 
 **🔎 [Search and filter the list](https://cyberkendra.github.io/quantum-safe-list/)** · **📰 [Full breakdowns on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-hub)** · **🗓️ [What changed](https://cyberkendra.github.io/quantum-safe-list/changes.html)** · **📦 [JSON feed](feed.json)** · **📄 [CSV](https://cyberkendra.github.io/quantum-safe-list/pq-status.csv)**
 
-> **At a glance:** 51 of 247 protect you by default today, 99 offer it partly or as an opt-in, 83 have announced plans, and 14 have no confirmed post-quantum protection yet. Data last changed Dec 25, 2026.
+> **At a glance:** 51 of 251 protect you by default today, 100 offer it partly or as an opt-in, 86 have announced plans, and 14 have no confirmed post-quantum protection yet. Data last changed Dec 30, 2026.
 
 ## 📰 From Cyber Kendra
 
@@ -197,6 +197,8 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **IBM (Z, LinuxONE and Power servers)** | 🔵 Planned | Connections | Cloud, hosting & CDN | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ibm?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography) |
 | **iMessage** | 🟢 Protected | Connections | Messaging & chat | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/imessage?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://security.apple.com/blog/imessage-pq3/) |
+| **Injective** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 30, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/injective?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://bsc.news/news/injective-inj-frontier-post-quantum-testnet) |
+| **InterLink** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 30, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/interlink?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.coingabbar.com/en/interlink-post-quantum-roadmap-devnet-2027) |
 | **iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)** | 🟢 Protected | Connections | Operating systems | Dec 15, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/apple-os?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.apple.com/en-mt/122756) |
 | **IPVanish** | 🟡 Partly | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ipvanish?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://quantumzeitgeist.com/?p=375619) |
 | **iroh** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 16, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/iroh?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.iroh.computer/blog/iroh-1-7-0) |
@@ -227,6 +229,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Le VPN** | 🟡 Off by default | Connections | VPNs | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/le-vpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.le-vpn.com/post-quantum-encryption/) |
 | **Ledger (hardware wallets)** | 🔵 Planned | Connections | Crypto & blockchains | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ledger?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.ledger.com/blog-preparing-post-quantum-cryptography) |
 | **Let's Encrypt** | 🔵 Planned | Certificates | Cloud, hosting & CDN | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/lets-encrypt?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://community.letsencrypt.org/t/post-quantum-hybrid-tls-for-let-s-encrypt-api/254706) |
+| **Lido** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 30, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/lido?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://unchainedcrypto.com/lido-lays-out-a-plan-to-protect-9-6-million-staked-eth-from-quantum-computers/) |
 | **Litecoin** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 23, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/litecoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cryptonews.net/news/security/33937659/) |
 
 ### M
@@ -254,7 +257,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
 | **.NET** | 🟡 Partly | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/dotnet?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://devblogs.microsoft.com/dotnet/post-quantum-cryptography-in-dotnet/) |
-| **NEAR Protocol** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/near-protocol?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blocktempo.com/near-accelerates-hybrid-consensus-q1-2027-ml-dsa/) |
+| **NEAR Protocol** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 30, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/near-protocol?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.near.org/blog/near-2026-milestones) |
 | **Neo** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/neo?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://github.com/r3e-network/neo-os-aa/blob/main/docs/proposals/SMARTACCOUNT-POST-QUANTUM.md) |
 | **Neon** | 🟡 Partly | Connections | Developer tools | Dec 12, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/neon?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://neon.com/blog/post-quantum-tls-for-postgres) |
 | **Netlify** | 🟢 Protected | Connections | Cloud, hosting & CDN | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/netlify?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.netlify.com/blog/netlify-post-quantum-posture/) |
@@ -289,6 +292,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Name | Status | Covers | Category | Checked | Details |
 |---|---|---|---|---|---|
 | **Palo Alto Networks (PAN-OS NGFW)** | 🟡 Off by default | Connections | Firewalls & network security | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/palo-alto-networks?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/support-for-quantum-features) |
+| **PARAMETA Parasta Wallet** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 30, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/parameta-parasta?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://en.edaily.co.kr/news/eda202612305125/) |
 | **Paxos** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 10, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/paxos?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.paxos.com/blog/accelerating-the-move-to-post-quantum-cryptography) |
 | **Pega Cloud (Pega Infinity)** | 🟡 Partly | Connections | Cloud & productivity apps | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/pega-cloud?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://cloudnews.tech/pega-infinity-26-post-quantum-outbound-connections-pega-cloud/) |
 | **Pera Wallet (Algorand)** | 🟡 Off by default | Signatures | Crypto & blockchains | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/pera-wallet?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://support.perawallet.app/en/article/create-or-upgrade-to-a-quantum-account-on-pera-wallet-19d53rn/) |
@@ -432,6 +436,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Test endpoint January 2027; production soon after | [Google Trust Services](https://www.cyberkendra.com/quantum-safe/google-trust-services?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum certificates |
 | Late January 2027 (aim) | [Kaspa](https://www.cyberkendra.com/quantum-safe/kaspa?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Production early January 2027 | [Let's Encrypt](https://www.cyberkendra.com/quantum-safe/lets-encrypt?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
+| DAO vote from Jan 11, 2027; migration tied to Ethereum Izar (no date) | [Lido](https://www.cyberkendra.com/quantum-safe/lido?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Protocol upgrades 2027; wallet migration by 2029 (per Floersch, governance approval needed); roadmap page still says January 2036 | [Optimism (OP Stack)](https://www.cyberkendra.com/quantum-safe/optimism?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Co-signer testnet Jan-Feb 2027; Safe{Wallet} March 2027; owners to leanSPHINCS ~June 2027 (targets) | [Safe (Safe{Wallet})](https://www.cyberkendra.com/quantum-safe/safe-wallet?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Closed mainnet alpha January 2027 | [VPERP](https://www.cyberkendra.com/quantum-safe/vperp?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
@@ -445,20 +450,19 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | Q1 2027 | [Bitget](https://www.cyberkendra.com/quantum-safe/bitget?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum connections |
 | Scheme chosen Q1 2027; deployed for the most sensitive keys by end of 2027 | [Bitget](https://www.cyberkendra.com/quantum-safe/bitget?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 | Automated migration Q1 2027; PQ signing production-ready Q2 2027 | [BitGo](https://www.cyberkendra.com/quantum-safe/bitgo?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
-| Possibly as early as Q1 2027 (Hoskinson's ambition; no official schedule) | [Cardano](https://www.cyberkendra.com/quantum-safe/cardano?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-coming) | Post-quantum signatures |
 
 ## 🔄 Recently changed
 
+- Dec 30, 2026: Added PARAMETA Parasta Wallet
+- Dec 30, 2026: NEAR Protocol: Signatures 🔵 Planned → 🟡 Off by default
+- Dec 30, 2026: Added Lido
+- Dec 30, 2026: Added InterLink
+- Dec 30, 2026: Added Injective
 - Dec 25, 2026: Added Safe (Safe{Wallet})
 - Dec 25, 2026: Added VPERP
 - Dec 25, 2026: Added TuxCare Extended Lifecycle Support
 - Dec 25, 2026: Added PopDEX
 - Dec 25, 2026: Solana: Connections ⚪ Unknown → 🔵 Planned
-- Dec 25, 2026: Added Haedal
-- Dec 25, 2026: Added Brale Nx
-- Dec 24, 2026: Added Kaia
-- Dec 24, 2026: Added Aztec
-- Dec 24, 2026: Added PLANET Technology (PQC gateways and switches)
 
 Full history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -481,7 +485,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-25.1118). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-30.0611). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 
@@ -489,4 +493,4 @@ Please link to the list or to the entry's Cyber Kendra page when you quote it. M
 
 Data: [CC BY 4.0](LICENSE-DATA), attribution to Cyber Kendra with a link. Code: [MIT](LICENSE). Maintained by [Cyber Kendra](https://www.cyberkendra.com/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-footer). This list is informational; check the linked sources before making security decisions.
 
-<sub>Generated from `feed.json` by `scripts/build.py`. Do not edit this file by hand. Data last changed Dec 25, 2026.</sub>
+<sub>Generated from `feed.json` by `scripts/build.py`. Do not edit this file by hand. Data last changed Dec 30, 2026.</sub>

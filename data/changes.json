@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-30T06:10:59Z",
+  "type": "added",
+  "slug": "parameta-parasta",
+  "name": "PARAMETA Parasta Wallet"
+ },
+ {
+  "date": "2026-12-30T06:10:59Z",
+  "type": "status",
+  "slug": "near-protocol",
+  "name": "NEAR Protocol",
+  "part": "auth",
+  "from": "announced",
+  "to": "optin"
+ },
+ {
+  "date": "2026-12-30T06:10:59Z",
+  "type": "added",
+  "slug": "lido",
+  "name": "Lido"
+ },
+ {
+  "date": "2026-12-30T06:10:59Z",
+  "type": "added",
+  "slug": "interlink",
+  "name": "InterLink"
+ },
+ {
+  "date": "2026-12-30T06:10:59Z",
+  "type": "added",
+  "slug": "injective",
+  "name": "Injective"
+ },
+ {
   "date": "2026-12-25T11:18:40Z",
   "type": "added",
   "slug": "safe-wallet",

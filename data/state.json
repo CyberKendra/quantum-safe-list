@@ -1,8 +1,8 @@
 {
- "hash": "d28deaf9ce1ddd2a54db366d715935f179e75ca1ffb596f07562214644205643",
- "built_at": "2026-12-25T11:18:40Z",
- "dataset_version": "2026-12-25.1118",
- "data_changed_at": "2026-12-25T11:18:40Z",
+ "hash": "b870c9b42b0f03dbd9e142a1a2db9d69e151e8bdd5f84f92c8d30c9a6bfd877e",
+ "built_at": "2026-12-30T06:11:14Z",
+ "dataset_version": "2026-12-30.0611",
+ "data_changed_at": "2026-12-30T06:11:14Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -802,6 +802,20 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "injective": {
+   "name": "Injective",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-30"
+  },
+  "interlink": {
+   "name": "InterLink",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-30"
+  },
   "apple-os": {
    "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
    "transport": "on",
@@ -906,6 +920,13 @@
    "auth": "unknown",
    "certs": "announced",
    "verified": "2026-12-21"
+  },
+  "lido": {
+   "name": "Lido",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-30"
   },
   "litecoin": {
    "name": "Litecoin",
@@ -1022,9 +1043,9 @@
   "near-protocol": {
    "name": "NEAR Protocol",
    "transport": "unknown",
-   "auth": "announced",
+   "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2026-12-30"
   },
   "neo": {
    "name": "Neo",
@@ -1193,6 +1214,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "parameta-parasta": {
+   "name": "PARAMETA Parasta Wallet",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-30"
   },
   "paxos": {
    "name": "Paxos",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-25.1118",
- "generated_at": "2026-12-25T11:18:40Z",
+ "dataset_version": "2026-12-30.0611",
+ "generated_at": "2026-12-30T06:11:14Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7388,6 +7388,119 @@
    "lead": ""
   },
   {
+   "slug": "injective",
+   "name": "Injective",
+   "vendor": "Injective Labs",
+   "category": "crypto",
+   "website": "https://injective.com/",
+   "summary": "Testnet only: Injective opened Frontier, its first public post-quantum test network, on Dec 29, 2026. Accounts there sign with ML-DSA-65, validators sign with both Ed25519 and ML-DSA-65, and an optional rekey swaps an account's key without changing its address or moving funds. No mainnet date is set.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA-65 (user accounts); Ed25519 + ML-DSA-65 dual signing (validators)",
+    "since": "",
+    "scope": "Account and validator signatures on the Frontier testnet",
+    "notes": "Launched Dec 29, 2026 after governance proposal IIP-729 passed (BSC News, Crypto Briefing). Migration is optional and keeps the wallet address. Injective's own launch post not opened here.",
+    "announced": "2026-12-29",
+    "target": "No mainnet date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do on mainnet. Developers and users can try post-quantum accounts and rekeying on the Frontier testnet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Injective (INJ) Frontier Testnet Is Live, 100% Post-Quantum Validators",
+     "url": "https://bsc.news/news/injective-inj-frontier-post-quantum-testnet",
+     "publisher": "BSC News",
+     "date": "2026-12-29",
+     "first_party": false
+    },
+    {
+     "title": "Injective launches Frontier, its first public post-quantum testnet",
+     "url": "https://cryptobriefing.com/injective-frontier-post-quantum-testnet/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-29",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 30 on Vivek's 'Add all five'. Own blog post link appeared only inside a report and didn't come up in search, so not opened; medium until read.",
+   "verified": "2026-12-30",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 30, 2026: added. Injective's Frontier public testnet (live Dec 29) uses ML-DSA-65 for accounts and dual Ed25519 + ML-DSA-65 validator signing; no mainnet date."
+  },
+  {
+   "slug": "interlink",
+   "name": "InterLink",
+   "vendor": "InterLink Labs",
+   "category": "crypto",
+   "website": "",
+   "summary": "Announced: InterLink plans a post-quantum devnet in January 2027 to test validator signatures, smart contract checks and post-quantum smart accounts, then a hybrid ECDSA plus ML-DSA mode on mainnet targeted for Q1 2027, subject to an audit and a governance vote. Addresses and balances are meant to stay the same, and users have nothing to do.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (ML-DSA-65 for validators), hybrid with ECDSA",
+    "since": "",
+    "scope": "Validator signatures, smart contract verification and smart accounts on InterLink Chain",
+    "notes": "CoinGabbar, Dec 28, 2026, citing InterLink Labs' Dec 27 update, an official X post and its Foundation roadmap v1.0. Targets only; mainnet activation depends on an independent audit and governance approval.",
+    "announced": "2026-12-27",
+    "target": "Devnet January 2027; hybrid mainnet mode Q1 2027 (conditional)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Ignore unsolicited 'migration' links.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "InterLink Post-Quantum Roadmap: Is A Devnet Due In Jan 2027?",
+     "url": "https://www.coingabbar.com/en/interlink-post-quantum-roadmap-devnet-2027",
+     "publisher": "CoinGabbar",
+     "date": "2026-12-28",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 30 on Vivek's 'Add all five'. No first-party page found.",
+   "verified": "2026-12-30",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 30, 2026: added. InterLink plans a post-quantum devnet in January 2027 and a hybrid ECDSA plus ML-DSA mainnet mode in Q1 2027, subject to audit and governance."
+  },
+  {
    "slug": "apple-os",
    "name": "iPhone, iPad and Mac (iOS 26, macOS Tahoe 26)",
    "vendor": "Apple",
@@ -8267,6 +8380,59 @@
    "verified": "2026-12-21",
    "logo_url": "",
    "change_note": "Dec 21, 2026: Let's Encrypt enabled hybrid ML-KEM key exchange on its staging ACME API, with production planned for early January 2027."
+  },
+  {
+   "slug": "lido",
+   "name": "Lido",
+   "vendor": "Lido DAO",
+   "category": "crypto",
+   "website": "https://lido.fi/",
+   "summary": "Proposed: Lido contributors posted a plan on Dec 28, 2026 to move Lido's Ethereum validators to post-quantum keys before Ethereum's Izar upgrade, by registering new keys, merging validators or exiting them; a DAO vote is expected to start Jan 11, 2027. stETH holders have nothing to do.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Ethereum's post-quantum validator keys (hash-based; per Ethereum's Izar plan)",
+    "since": "",
+    "scope": "Lido validator keys across its staking modules",
+    "notes": "Unchained, Dec 28, 2026, on a Lido research forum post by contributors led by Dmitry Gusakov ('not a DAO decision'): Simple DVT validators would exit before the deposit cutoff; older curated module validators merge or exit; community modules register a new key or exit; the newer curated module registers new keys. Unregistered validators would be forced out at Izar. Depends on Izar timing and 8,192 ETH consolidation, which Ethereum says is not committed. LIP number not confirmed.",
+    "announced": "2026-12-28",
+    "target": "DAO vote from Jan 11, 2027; migration tied to Ethereum Izar (no date)"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "stETH holders: nothing to do. Node operators: follow Lido's plan to register post-quantum keys or exit validators once the DAO votes.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Lido lays out a plan to protect 9.6 million staked ETH from quantum computers",
+     "url": "https://unchainedcrypto.com/lido-lays-out-a-plan-to-protect-9-6-million-staked-eth-from-quantum-computers/",
+     "publisher": "Unchained",
+     "date": "2026-12-28",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 30 on Vivek's 'Add all five'. Forum post link only inside a report; not opened.",
+   "verified": "2026-12-30",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 30, 2026: added. Lido contributors propose moving its validators to post-quantum keys before Ethereum's Izar upgrade; a DAO vote is expected from Jan 11, 2027."
   },
   {
    "slug": "litecoin",
@@ -9331,7 +9497,7 @@
    "vendor": "NEAR Foundation",
    "category": "crypto",
    "website": "https://near.org/",
-   "summary": "Not yet for the network: NEAR plans hybrid post-quantum consensus, with validators adding an ML-DSA key in nearcore 2.16 (mainnet expected early February 2027) and hybrid signing required from 2.18 around March. Fully post-quantum consensus is set for late 2027. Reports say users can already choose ML-DSA account keys.",
+   "summary": "Opt-in for accounts: since nearcore 2.13 on July 20, 2026, NEAR accounts can choose ML-DSA post-quantum signing keys. Consensus is next: validators add an ML-DSA key in nearcore 2.16 (mainnet expected early February 2027), hybrid signing becomes required around March, and fully post-quantum consensus is set for late 2027.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -9342,11 +9508,11 @@
     "target": ""
    },
    "auth": {
-    "status": "announced",
+    "status": "optin",
     "algorithm": "ML-DSA alongside existing elliptic-curve keys (hybrid); ML-DSA-65 account keys",
-    "since": "",
+    "since": "2026-07-20",
     "scope": "Validator consensus signatures (hybrid from Q1 2027, fully post-quantum late 2027); optional post-quantum account keys for users",
-    "notes": "NEAR's Dec 8, 2026 announcement as reported by BlockTempo (Dec 9) and Bitcoin.com News (Dec 10): nearcore 2.16 adds hardened hybrid consensus, with validators registering an ML-DSA key alongside their current key; mainnet expected early February 2027 (an estimate). Post-quantum signatures collected about every 1,000 blocks (about 10 minutes) at first. nearcore 2.18 (around March 2027) makes hybrid signing mandatory. Both reports say opt-in ML-DSA account signatures have been live since July 2026; not confirmed on a NEAR page here.",
+    "notes": "NEAR's Dec 8, 2026 announcement as reported by BlockTempo (Dec 9) and Bitcoin.com News (Dec 10): nearcore 2.16 adds hardened hybrid consensus, with validators registering an ML-DSA key alongside their current key; mainnet expected early February 2027 (an estimate). Post-quantum signatures collected about every 1,000 blocks (about 10 minutes) at first. nearcore 2.18 (around March 2027) makes hybrid signing mandatory. Both reports say opt-in ML-DSA account signatures have been live since July 2026; confirmed by NEAR's own Dec 18, 2026 recap: 'On July 20, NEAR's 2.13 upgrade brought dynamic resharding and post-quantum signing to mainnet', giving accounts an ML-DSA signing option. NEAR notes quantum-safe accounts don't make the whole chain or its cross-chain infrastructure quantum-safe.",
     "announced": "2026-12-08",
     "target": "Hybrid consensus Q1 2027; full post-quantum consensus late 2027"
    },
@@ -9360,9 +9526,16 @@
     "target": ""
    },
    "action_needed": true,
-   "steps": "Validators: upgrade to nearcore 2.16 when released and register an ML-DSA key alongside your existing key, before 2.18 makes hybrid signing mandatory (around March 2027). Holders: nothing required; post-quantum account keys are reported to be optional today.",
+   "steps": "Optional: if your NEAR wallet supports it, add an ML-DSA key to your account; no asset move needed. Validators: register an ML-DSA key when nearcore 2.16 ships.",
    "min_version": "nearcore 2.16 (validators)",
    "sources": [
+    {
+     "title": "NEAR Shipped: A 2026 Recap",
+     "url": "https://www.near.org/blog/near-2026-milestones",
+     "publisher": "NEAR",
+     "date": "2026-12-18",
+     "first_party": true
+    },
     {
      "title": "NEAR accelerates hybrid consensus to Q1 2027 with ML-DSA",
      "url": "https://blocktempo.com/near-accelerates-hybrid-consensus-q1-2027-ml-dsa/",
@@ -9378,12 +9551,12 @@
      "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "NEAR's own X post and near.org roadmap blog not opened (links only in press). Account ML-DSA live since July 2026 per two reports; if confirmed first-party, switch auth to optin. Recheck when nearcore 2.16 ships.",
-   "verified": "2026-12-12",
+   "confidence": "high",
+   "internal_notes": "NEAR's own X post and near.org roadmap blog not opened (links only in press). Account ML-DSA live since July 2026 per two reports; if confirmed first-party, switch auth to optin. Recheck when nearcore 2.16 ships. Dec 30: auth -> optin, high, from near.org Dec 18 recap.",
+   "verified": "2026-12-30",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added NEAR: validators add an ML-DSA key in nearcore 2.16 (mainnet expected early February 2027), hybrid signing becomes mandatory in 2.18 around March, and fully post-quantum consensus is set for late 2027."
+   "change_note": "Dec 30, 2026: NEAR's own recap confirms ML-DSA account keys have been an opt-in on mainnet since nearcore 2.13 (July 20, 2026); hybrid consensus follows in Q1 2027."
   },
   {
    "slug": "neo",
@@ -10899,6 +11072,59 @@
      "first_party": true
     }
    ]
+  },
+  {
+   "slug": "parameta-parasta",
+   "name": "PARAMETA Parasta Wallet",
+   "vendor": "PARAMETA",
+   "category": "crypto",
+   "website": "",
+   "summary": "Testnet only: PARAMETA, a Korean blockchain company, has tested its Parasta Wallet signing each transfer with both a normal and a quantum-resistant signature, accepted only if both check out. It runs only on PARAMETA's own test network, with no release date and no algorithm named, and users wouldn't change any setting.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Hybrid: existing signature plus an unnamed quantum-resistant signature",
+    "since": "",
+    "scope": "Wallet transaction signatures (PARAMETA DevNet)",
+    "notes": "Edaily, Dec 30, 2026: the phone's security chip makes the existing signature and the app makes the quantum-resistant one; both go in one transaction. A PARAMETA Checkpoint Service bundles transaction records, notarizes them with a NIST-standard post-quantum signature and records them on Bitcoin, with a certificate per transaction. PARAMETA's own announcement not found.",
+    "announced": "2026-12-30",
+    "target": "No release date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. The feature isn't released yet.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Edaily report on PARAMETA Parasta Wallet quantum-resistant signatures",
+     "url": "https://en.edaily.co.kr/news/eda202612305125/",
+     "publisher": "Edaily",
+     "date": "2026-12-30",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 30 on Vivek's 'Add all five'. Edaily only.",
+   "verified": "2026-12-30",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 30, 2026: added. PARAMETA's Parasta Wallet signs transfers with both a normal and a quantum-resistant signature on its own test network; no release date or algorithm."
   },
   {
    "slug": "paxos",
