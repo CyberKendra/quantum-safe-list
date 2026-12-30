@@ -1,8 +1,8 @@
 {
- "hash": "337ea8118b0ce27cda47e6c89ef35cfad6190c7b9d9a3f7fe9d402a13096334e",
- "built_at": "2026-12-30T09:11:06Z",
- "dataset_version": "2026-12-30.0911",
- "data_changed_at": "2026-12-30T09:11:06Z",
+ "hash": "6caeaa5fce776749fec161dae6f96a2175ec73be0f8c3e32745485959ac57ae1",
+ "built_at": "2026-12-30T10:10:34Z",
+ "dataset_version": "2026-12-30.1010",
+ "data_changed_at": "2026-12-30T10:10:34Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -58,7 +58,7 @@
    "transport": "announced",
    "auth": "partial",
    "certs": "announced",
-   "verified": "2026-12-18"
+   "verified": "2026-12-30"
   },
   "anthropic": {
    "name": "Anthropic (Claude and API)",
@@ -758,7 +758,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-21"
+   "verified": "2026-12-30"
   },
   "hedera": {
    "name": "Hedera",

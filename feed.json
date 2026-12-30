@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-30.0911",
- "generated_at": "2026-12-30T09:11:06Z",
+ "dataset_version": "2026-12-30.1010",
+ "generated_at": "2026-12-30T10:10:34Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -451,15 +451,15 @@
    "vendor": "Google",
    "category": "operating-systems",
    "website": "https://www.android.com/",
-   "summary": "Partly: Android 17 uses ML-DSA post-quantum signatures in Verified Boot and Keystore, and Google Play signs new apps with a hybrid post-quantum scheme by default. Pixel 11's Tensor G6 and Titan M3 chips add post-quantum secure boot from ROM. Post-quantum TLS for apps has no official date, though Android 18 Beta 1's code reportedly switches it on by default.",
+   "summary": "Partly: Android 17 uses ML-DSA post-quantum signatures in Verified Boot and Keystore, and Google Play signs new apps with a hybrid post-quantum scheme by default. Post-quantum TLS for apps (hybrid X25519MLKEM768) rolls out to Android 12 and newer through Google Play system updates in January 2027, with nothing for users to change. Pixel 11's chips add post-quantum secure boot.",
    "transport": {
     "status": "announced",
     "algorithm": "X25519MLKEM768 (recommended for app backends)",
     "since": "",
-    "scope": "Platform TLS and Keystore key agreement",
-    "notes": "Google's Dec 10, 2026 post: Android is adding post-quantum TLS upgrades and ML-KEM in Keystore, plus Merkle Tree Certificates and post-quantum attestation chains. No dates. Google's overall migration timeline is 2029. Unconfirmed (medium confidence): Android Authority's Dec 14, 2026 teardown of Android 18 Beta 1 (Pixel 9 Pro XL) found hybrid X25519MLKEM768 switched on by default for apps using Conscrypt, Android's built-in TLS library, with classical key exchange kept as a fallback. Existing apps would get it without developer changes if the server supports it; Chrome and WebView already use their own post-quantum TLS. Not in Android 17. Google hasn't announced it, and it could change before Android 18's stable release.",
+    "scope": "App TLS 1.3 connections through Conscrypt (HttpsURLConnection, OkHttp default TLS) on Android 12+; WebView, HttpEngine, Cronet and Chrome already support ML-KEM",
+    "notes": "Google Android Developers Blog, Dec 29, 2026: hybrid X25519MLKEM768 becomes the preferred TLS 1.3 key exchange on supported Android 12+ devices through January 2027, delivered via Google Play system updates; Conscrypt's default order changes from X25519, P-256, P-384 to X25519MLKEM768, P-384, X25519, P-256. Users change nothing; servers must also support it. Earlier: Google's Dec 10 post announced the plan without dates, and Android Authority's Dec 14 teardown of Android 18 Beta 1 found it on by default.",
     "announced": "2026-12-10",
-    "target": "No date; Google's migration timeline 2029"
+    "target": "January 2027 (rolling out to Android 12+ via Google Play system updates)"
    },
    "auth": {
     "status": "partial",
@@ -475,14 +475,21 @@
     "algorithm": "Merkle Tree Certificates; moving off ECDSA P-256 CA keys",
     "since": "",
     "scope": "",
-    "notes": "Android is adding Merkle Tree Certificates and is working to follow Chrome's plan to stop trusting ECDSA P-256 CA keys on March 15, 2027.",
+    "notes": "Dec 29, 2026: Android plans to distrust public CA root and intermediate certificates using ECDSA P-256 shortly after Chrome's March 2027 change (leaf certificates stay accepted), add private ML-DSA trust anchors in early 2027, and a post-quantum trust store based on Merkle Tree Certificates later in 2027.",
     "announced": "",
-    "target": ""
+    "target": "P-256 CA distrust shortly after March 2027; ML-DSA private trust anchors early 2027; MTC trust store later 2027"
    },
    "action_needed": true,
-   "steps": "Users: keep your phone on the latest Android version. Developers: adopt hybrid APK signing through Google Play App Signing (or apksigner outside Play), use ML-DSA Keystore keys on supported hardware, put X25519MLKEM768 first if your app sets key exchange, and don't pin root or intermediate certificates.",
+   "steps": "Users: keep Google Play system updates and Android current; nothing to switch on. Developers: deploy X25519MLKEM768 on your backends and CDNs, use Android's default TLS (avoid custom SSLSocketFactory or TrustManager overrides), move server chains off P-256 CAs to P-384 or RSA, adopt hybrid APK signing, and don't pin root or intermediate certificates.",
    "min_version": "Android 17",
    "sources": [
+    {
+     "title": "Securing Android's network connections for the quantum era",
+     "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+     "publisher": "Android Developers Blog (Google)",
+     "date": "2026-12-29",
+     "first_party": true
+    },
     {
      "title": "Post-quantum security on Android: From hardware to applications",
      "url": "https://blog.google/security/post-quantum-security-on-android/",
@@ -499,11 +506,11 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Read Google's own post via WebFetch (Dec 10 copy). Android 17 shipped March 2026 per the post. No dates for PQ TLS / ML-KEM Keystore. Dec 18: added Android 18 Beta 1 teardown finding on Vivek's yes; transport kept at announced; finding marked unconfirmed in notes (overall entry stays high, rests on Google's post).",
-   "verified": "2026-12-18",
+   "internal_notes": "Read Google's own post via WebFetch (Dec 10 copy). Android 17 shipped March 2026 per the post. No dates for PQ TLS / ML-KEM Keystore. Dec 18: added Android 18 Beta 1 teardown finding on Vivek's yes; transport kept at announced; finding marked unconfirmed in notes (overall entry stays high, rests on Google's post). Dec 30: dated rollout from Android Developers Blog Dec 29; transport stays announced until rollout confirmed.",
+   "verified": "2026-12-30",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Dec 18, 2026: Android 18 Beta 1's code reportedly turns on hybrid X25519MLKEM768 by default for apps using Android's built-in TLS library (Android Authority teardown, Dec 14). Google hasn't confirmed it."
+   "change_note": "Dec 30, 2026: Google says hybrid X25519MLKEM768 becomes Android's preferred TLS key exchange on Android 12+ in January 2027 via Google Play system updates; P-256 CA distrust follows Chrome's March 2027 change."
   },
   {
    "slug": "anthropic",
@@ -6988,7 +6995,7 @@
    "vendor": "HashKey Group",
    "category": "crypto",
    "website": "https://group.hashkey.com",
-   "summary": "Not yet: HashKey Group has started a phased post-quantum program covering custody and wallets, its core systems and on-chain finance on HSK Chain. It has begun auditing its cryptography and testing key-rotation and migration, but gives no dates or algorithms, and clients have nothing to do yet.",
+   "summary": "Not yet: HashKey Group is running a phased post-quantum program covering custody and wallets, its core systems and on-chain finance on HSK Chain. HashKey Exchange finished the first phase of moving high-balance cold wallets (about 80,000 ETH and 8,000 BTC) on Dec 23 and Dec 28, 2026 to cut public-key exposure. It names no algorithms or dates for later phases, and clients have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -7003,7 +7010,7 @@
     "algorithm": "Not named (benchmarking against NIST PQC standards)",
     "since": "",
     "scope": "Custody and wallets; identity, communications and transaction signing; HSK Chain on-chain finance",
-    "notes": "HashKey's Dec 21, 2026 release: four pillars (custody, core systems, on-chain finance, industry collaboration); audit of current cryptography under way; clients will get advance instructions if any migration needs their action.",
+    "notes": "HashKey's Dec 21, 2026 release: four pillars (custody, core systems, on-chain finance, industry collaboration); audit of current cryptography under way; clients will get advance instructions if any migration needs their action. Dec 30, 2026: HashKey Exchange completed phase one of moving high-balance cold wallets, about 80,000 ETH and 4,000 BTC by Dec 23 plus 4,000 BTC on Dec 28, covering address management, key rotation and reducing public-key exposure; all moves were internal and no customer funds left the platform. Later phases follow per blockchain, with no dates; no algorithm named.",
     "announced": "2026-12-21",
     "target": "No dates; milestones to be shared later"
    },
@@ -7021,6 +7028,13 @@
    "min_version": "",
    "sources": [
     {
+     "title": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
+     "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats-302976297.html",
+     "publisher": "HashKey via PR Newswire",
+     "date": "2026-12-30",
+     "first_party": false
+    },
+    {
      "title": "HashKey Group Launches Phased Post-Quantum Security Initiative to Safeguard Digital Assets and Financial Infrastructure",
      "url": "https://www.einpresswire.com/article/964008327/hashkey-group-launches-phased-post-quantum-security-initiative-to-safeguard-digital-assets-and-financial-infrastructure",
      "publisher": "HashKey Group via EIN Presswire",
@@ -7028,12 +7042,12 @@
      "first_party": false
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Added Dec 21 on Vivek's 'check and add all'. Company press release (wire copy), no dates.",
-   "verified": "2026-12-21",
+   "confidence": "high",
+   "internal_notes": "Added Dec 21 on Vivek's 'check and add all'. Company press release (wire copy), no dates. Dec 30: phase one done per own PR Newswire release; confidence raised to high.",
+   "verified": "2026-12-30",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Dec 21, 2026: added. HashKey Group started a phased post-quantum program for custody, core systems and HSK Chain, with no dates or algorithms yet."
+   "change_note": "Dec 30, 2026: HashKey Exchange finished phase one of its cold wallet move (about 80,000 ETH and 8,000 BTC, Dec 23 and Dec 28); later phases have no dates."
   },
   {
    "slug": "hedera",
