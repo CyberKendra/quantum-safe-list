@@ -1,8 +1,8 @@
 {
- "hash": "6caeaa5fce776749fec161dae6f96a2175ec73be0f8c3e32745485959ac57ae1",
- "built_at": "2026-12-30T10:10:34Z",
- "dataset_version": "2026-12-30.1010",
- "data_changed_at": "2026-12-30T10:10:34Z",
+ "hash": "e36a93173b93501b43614936939fe13027e767c80dbb7db5254f99ebe3c596e2",
+ "built_at": "2026-12-30T16:43:25Z",
+ "dataset_version": "2026-12-30.1643",
+ "data_changed_at": "2026-12-30T16:43:25Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -44,7 +44,7 @@
    "transport": "partial",
    "auth": "unknown",
    "certs": "unknown",
-   "verified": "2026-12-17"
+   "verified": "2026-12-30"
   },
   "anchorage-digital": {
    "name": "Anchorage Digital",
@@ -774,6 +774,13 @@
    "certs": "announced",
    "verified": "2026-12-12"
   },
+  "htx": {
+   "name": "HTX",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-30"
+  },
   "hugging-face": {
    "name": "Hugging Face",
    "transport": "on",
@@ -1493,7 +1500,7 @@
    "transport": "unknown",
    "auth": "optin",
    "certs": "unknown",
-   "verified": "2026-12-23"
+   "verified": "2026-12-30"
   },
   "steam": {
    "name": "Steam",

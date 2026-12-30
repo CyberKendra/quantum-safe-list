@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-30.1010",
- "generated_at": "2026-12-30T10:10:34Z",
+ "dataset_version": "2026-12-30.1643",
+ "generated_at": "2026-12-30T16:43:25Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -345,8 +345,8 @@
     "since": "",
     "announced": "",
     "target": "No date for the remaining services",
-    "scope": "AWS deploys server-side support on its public service endpoints and enforces hybrid post-quantum key exchange for any client that advertises ML-KEM. CloudFront has it on by default for viewer-to-edge connections. Opt-in by policy or version: API Gateway (REST), Cognito custom domains, ALB and NLB listeners, OpenSearch custom domains, RDS for MariaDB 12.3.3+, MySQL 8.4.11+ and PostgreSQL 18+, Aurora MySQL 8.4.8+ and PostgreSQL 18, DocumentDB 8.0.3+, Direct Connect MACsec and Site-to-Site VPN (IKEv2 tunnel option). Coming soon: CloudFront origin connections and DynamoDB Accelerator (DAX). No plan for Classic Load Balancer.",
-    "notes": "AWS says customers are responsible for updating the clients that call AWS APIs. Several services cover the control plane only so far. Hybrid key exchange is planned to move to pure post-quantum later. Status from AWS's service table, last updated 2026-12-14."
+    "scope": "AWS deploys server-side support on its public service endpoints and enforces hybrid post-quantum key exchange for any client that advertises ML-KEM. CloudFront has it on by default for viewer-to-edge connections. Amazon SES (since Dec 22, 2026) supports it on its API, SMTP sending, email receiving, feedback and Mail Manager ingress endpoints in all commercial and GovCloud regions, FIPS endpoints included. Opt-in by policy or version: API Gateway (REST), Cognito custom domains, ALB and NLB listeners, OpenSearch custom domains, RDS for MariaDB 12.3.3+, MySQL 8.4.11+ and PostgreSQL 18+, Aurora MySQL 8.4.8+ and PostgreSQL 18, DocumentDB 8.0.3+, Direct Connect MACsec and Site-to-Site VPN (IKEv2 tunnel option). Coming soon: CloudFront origin connections and DynamoDB Accelerator (DAX). No plan for Classic Load Balancer.",
+    "notes": "AWS says customers are responsible for updating the clients that call AWS APIs. Several services cover the control plane only so far. Hybrid key exchange is planned to move to pure post-quantum later. Status from AWS's service table, last updated 2026-12-14. Dec 22, 2026: Amazon SES added hybrid ML-KEM key exchange over TLS 1.3; clients that offer ML-KEM (recent AWS SDKs, OpenSSL 3.5+) use it automatically with no SES changes; others stay classical."
    },
    "auth": {
     "status": "unknown",
@@ -361,6 +361,13 @@
    "steps": "Update the AWS SDKs and tools you use to versions that support ML-KEM. Switch load balancer listeners, API Gateway and custom domains to a post-quantum TLS policy, and upgrade RDS, Aurora and DocumentDB to the listed versions to turn it on for database connections.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+     "publisher": "AWS",
+     "date": "2026-12-22",
+     "first_party": true
+    },
     {
      "title": "AWS post-quantum readiness: confidentiality",
      "url": "https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/",
@@ -377,8 +384,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "No endpoint count published, so 'most endpoints' was not used. Re-check the service table monthly. Dec 17: rechecked against Dec 14 table. Site-to-Site VPN now opt-in (was coming soon); RDS rows now list versions. Ignored Crypto Briefing 'full ML-KEM coverage' claim (not on AWS's page).",
-   "verified": "2026-12-17",
+   "internal_notes": "No endpoint count published, so 'most endpoints' was not used. Re-check the service table monthly. Dec 17: rechecked against Dec 14 table. Site-to-Site VPN now opt-in (was coming soon); RDS rows now list versions. Ignored Crypto Briefing 'full ML-KEM coverage' claim (not on AWS's page). Dec 30: SES added from AWS What's New Dec 22.",
+   "verified": "2026-12-30",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -390,7 +397,7 @@
     "target": ""
    },
    "lead": "",
-   "change_note": "Dec 17, 2026: rechecked AWS's Dec 14 readiness table. Site-to-Site VPN now offers post-quantum key exchange as an option, and RDS and Aurora list the database versions needed; CloudFront origins are still coming soon."
+   "change_note": "Dec 30, 2026: Amazon SES now supports hybrid ML-KEM key exchange on its API, SMTP, receiving, feedback and Mail Manager endpoints (since Dec 22); clients need ML-KEM support."
   },
   {
    "slug": "anchorage-digital",
@@ -7163,6 +7170,66 @@
    "change_note": "Added Hostinger: hybrid X25519MLKEM768 on its CDN since November 2025, now also CDN-to-server and hostinger.com login and webmail; email, SSH, FTP and non-CDN sites follow, with everything due by Dec 31, 2027."
   },
   {
+   "slug": "htx",
+   "name": "HTX",
+   "vendor": "HTX",
+   "category": "crypto",
+   "website": "https://www.htx.com/",
+   "summary": "Announced: HTX, the crypto exchange, plans hybrid classical plus post-quantum key exchange for connections to its website, app and APIs in Q1 2027, and to move its directly managed Bitcoin cold reserves to addresses whose public keys have never been exposed, in batches, by the end of March 2027. It names no algorithm for either, and customers have nothing to do.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid classical + post-quantum key exchange (algorithm not named)",
+    "since": "",
+    "scope": "Website, mobile app and API connections",
+    "notes": "",
+    "announced": "2026-12-30",
+    "target": "Q1 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named",
+    "since": "",
+    "scope": "Custodial (cold) wallets; post-quantum signatures as chains add them",
+    "notes": "HTX's Dec 30, 2026 announcement (HTX Square and a sponsored GlobeNewswire release): migration in batches, then an updated Proof of Reserves; HTX has verified post-quantum transaction signatures on two testnets and performance-tested ML-KEM for internal wallet key exchange. Moving to unexposed addresses reduces exposure but isn't post-quantum signing.",
+    "announced": "2026-12-30",
+    "target": "Bitcoin cold reserves to unexposed addresses by end of March 2027"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. You can follow the reserve transfers on-chain and through HTX's Proof of Reserves.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "HTX Unveils Post-Quantum Security Roadmap: Custodial Wallets, Platform Communications, and Public Blockchain Collaboration",
+     "url": "https://square.htx.com/htx-unveils-post-quantum-security-roadmap-custodial-wallets-platform-communications-and-public-blockchain-collaboration/",
+     "publisher": "HTX Square",
+     "date": "2026-12-30",
+     "first_party": true
+    },
+    {
+     "title": "HTX Unveils Post-Quantum Security Roadmap, Sets Key Targets for 2027",
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428413/0/en/htx-unveils-post-quantum-security-roadmap-sets-key-targets-for-2027.html",
+     "publisher": "HTX via GlobeNewswire (sponsored)",
+     "date": "2026-12-30",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 30 on Vivek's 'Add all three'. Own HTX Square post read.",
+   "verified": "2026-12-30",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Dec 30, 2026: added. HTX plans hybrid post-quantum key exchange on its website, app and APIs in Q1 2027 and to move Bitcoin cold reserves to unexposed addresses by end of March 2027."
+  },
+  {
    "slug": "hugging-face",
    "name": "Hugging Face",
    "vendor": "Hugging Face",
@@ -13458,7 +13525,7 @@
    "vendor": "StarkWare",
    "category": "crypto",
    "website": "https://www.starknet.io/",
-   "summary": "Opt-in, experimental: Starknet accounts can switch to post-quantum signing through the Starknet Foundation's Bramble wallet, either adding an SLH-DSA signature alongside the current one or replacing it with Falcon-512, on the same address. The account code is unaudited, the switch can't be undone, and the network-wide move to post-quantum (aimed for 2027) still needs governance votes.",
+   "summary": "Opt-in, experimental: Starknet accounts can switch to post-quantum signing through the Starknet Foundation's Bramble wallet (SLH-DSA alongside, or Falcon-512 replacing, the current key), but the code is unaudited and the switch can't be undone. Starknet is also building Starknet L1, a base network secured only by hash-based signatures and proofs, with a public testnet reported for mid-January 2027 and mainnet in Q1 2027.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -13473,14 +13540,28 @@
     "algorithm": "SLH-DSA (added alongside) or Falcon-512 (replaces), via Bramble; STARK proofs already post-quantum",
     "since": "2026-12-17",
     "announced": "",
-    "target": "2027 for every component (StarkWare aim; L1 move needs a vote)",
+    "target": "Starknet L1 public testnet mid-January 2027 and mainnet Q1 2027 (reported); settlement moves off Ethereum after launch",
     "scope": "Account signatures and the network itself; Starknet's STARK proofs are hash-based.",
-    "notes": "In October 2026 over 93.5% of voting power backed researching a move from an Ethereum layer 2 to an independent post-quantum layer 1. Any actual move needs another STRK holder vote. Dec 17-21, 2026: Bramble (Starknet Foundation) lets accounts enable post-quantum signing in one transaction without changing address; Starknet says enabling it is irreversible and the account implementation is unaudited and experimental (crypto.news, citing Starknet's Dec 21 X post). StarkWare's Nov 2026 post: STARK proofs are post-quantum; a Falcon-512 account transferred on mainnet in July 2026."
+    "notes": "In October 2026 over 93.5% of voting power backed researching a move from an Ethereum layer 2 to an independent post-quantum layer 1. Any actual move needs another STRK holder vote. Dec 17-21, 2026: Bramble (Starknet Foundation) lets accounts enable post-quantum signing in one transaction without changing address; Starknet says enabling it is irreversible and the account implementation is unaudited and experimental (crypto.news, citing Starknet's Dec 21 X post). StarkWare's Nov 2026 post: STARK proofs are post-quantum; a Falcon-512 account transferred on mainnet in July 2026. Dec 29, 2026: Starknet described Starknet L1, a new base network secured only by hash-based signatures and proofs, with mandatory transaction delays and optional watchtowers; Starknet's settlement would move off Ethereum to it gradually. Reports say the official roadmap targets a public testnet in mid-January 2027 and L1 mainnet in Q1 2027 (DailyCoin Dec 30; StarkWare open-sourced the L1 code Dec 9, per CoinMarketCap Academy). Starknet's own Dec 29 post not opened here."
    },
    "action_needed": false,
    "steps": "Optional and experimental. If you switch in Bramble, know it can't be reversed and the account code isn't audited yet.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Starknet Confirms Ethereum Exit Plans. STRK Rallies 17%.",
+     "url": "https://dailycoin.com/starknet-ethereum-exit-post-quantum-l1-strk-price-rally",
+     "publisher": "DailyCoin",
+     "date": "2026-12-30",
+     "first_party": false
+    },
+    {
+     "title": "StarkWare Open-Sources Post-Quantum Starknet L1 Code Ahead of Testnet",
+     "url": "https://coinmarketcap.com/academy/article/starkware-open-sources-starknet-l1-code",
+     "publisher": "CoinMarketCap Academy",
+     "date": "2026-12-09",
+     "first_party": false
+    },
     {
      "title": "Is Starknet post-quantum secure? What's live, what's next",
      "url": "https://starkware.co/blog/is-starknet-post-quantum-secure/",
@@ -13511,8 +13592,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Q1 2027 lead not found in any source. Find StarkWare's own roadmap post before promoting to announced. Dec 23: Bramble via crypto.news/Crypto Briefing; StarkWare blog read.",
-   "verified": "2026-12-23",
+   "internal_notes": "Q1 2027 lead not found in any source. Find StarkWare's own roadmap post before promoting to announced. Dec 23: Bramble via crypto.news/Crypto Briefing; StarkWare blog read. Dec 30: L1 dates medium (reports); own Dec 29 post link only inside DailyCoin, not opened.",
+   "verified": "2026-12-30",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -13524,7 +13605,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 23, 2026: Starknet accounts can opt into SLH-DSA or Falcon-512 signing through the Bramble wallet; experimental, unaudited and irreversible."
+   "change_note": "Dec 30, 2026: Starknet detailed Starknet L1, a hash-based-only base network that Starknet's settlement will move to; reports put its testnet in mid-January 2027 and mainnet in Q1 2027."
   },
   {
    "slug": "steam",
