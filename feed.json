@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-31.0211",
- "generated_at": "2026-12-31T02:11:07Z",
+ "dataset_version": "2026-12-31.0446",
+ "generated_at": "2026-12-31T04:46:23Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -1717,7 +1717,7 @@
    "vendor": "Bitcoin (open-source network)",
    "category": "crypto",
    "website": "https://bitcoin.org",
-   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. On Dec 17, 2026 Pieter Wuille's team revised its design as Waystone: a new P2MR output type with P-521, hash-based SHRINCS or a hybrid of the two, and no Tripwire switch-off. No activation date exists.",
+   "summary": "Not yet: Bitcoin still uses classical ECDSA and Schnorr signatures, and there is no agreed upgrade. The leading Waystone design adds a new output type with P-521, hash-based SHRINCS or a hybrid, and since Dec 30, 2026 also allows plain secp256k1 keys in it, though its authors strongly recommend stronger options. Its three draft BIPs have no numbers yet, and no activation date exists.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -1732,7 +1732,7 @@
     "algorithm": "",
     "since": "",
     "scope": "Transaction signatures (ECDSA and Schnorr).",
-    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date. Dec 11, 2026: developer James O'Beirne and others proposed Hashcover, a smaller opt-in alternative: P2MR (BIP 360) outputs plus SHRINCS hash-based signatures, keeping secp256k1, so wallets could require secp256k1, SHRINCS or both; it would also bring SHRINCS to Taproot script paths. It leaves out the Dec 7 design's P-521 paths and tripwire. Early: the SHRINCS draft BIP is unnumbered, no activation date, and holders would have to move coins to use it. Dec 17, 2026: the Dec 7 team posted a revised proposal, Waystone, on Delving Bitcoin. It adds a P2MR output type (as in BIP 360) whose keys are P-521 Schnorr, SHRINCS (BIP 363 draft), or a hybrid where the SHRINCS signature also covers the P-521 one; each can add a secp256k1 key alongside, but standalone secp256k1 is not an option. It removes the Tripwire and expected disabling of P-521 (an opt-in tripwire could come later) and no longer requires backup SHRINCS branches. Still no dates for drafts or activation.",
+    "notes": "Dec 7, 2026: Antoine Poinsot and nine collaborators, among them Pieter Wuille and Matt Corallo, posted a design on the Delving Bitcoin forum for a new output type committing to a Merkle tree of scripts, like P2MR. Its post-quantum leaves use SHRINCS, a hash-based signature, alone or as a hybrid with P-521; a separate P-521-only leaf keeps small signatures and HD derivation, with a consensus tripwire that can switch P-521 paths off if that curve breaks. It drops secp256k1 for the new type, sets no dates and takes no stance on freezing vulnerable coins. This follows their Dec 3 pledge to deliver draft BIPs by end of January 2027. Crypto.news reports that Blockstream's Adam Back pointed to a possible 2028 rollout (reported, his X post not checked). BIP 360 (P2MR) remains a separate Draft. None has consensus or an activation date. Dec 11, 2026: developer James O'Beirne and others proposed Hashcover, a smaller opt-in alternative: P2MR (BIP 360) outputs plus SHRINCS hash-based signatures, keeping secp256k1, so wallets could require secp256k1, SHRINCS or both; it would also bring SHRINCS to Taproot script paths. It leaves out the Dec 7 design's P-521 paths and tripwire. Early: the SHRINCS draft BIP is unnumbered, no activation date, and holders would have to move coins to use it. Dec 17, 2026: the Dec 7 team posted a revised proposal, Waystone, on Delving Bitcoin. It adds a P2MR output type (as in BIP 360) whose keys are P-521 Schnorr, SHRINCS (BIP 363 draft), or a hybrid where the SHRINCS signature also covers the P-521 one; each can add a secp256k1 key alongside (standalone secp256k1 was later allowed, see Dec 30 note). It removes the Tripwire and expected disabling of P-521 (an opt-in tripwire could come later) and no longer requires backup SHRINCS branches. Still no dates for drafts or activation. Dec 30, 2026: Matt Corallo posted on Delving Bitcoin that Waystone adds the option of standalone secp256k1 in its new output type and 'will no longer move away from secp256k1 entirely', while the authors 'continue to strongly recommend wallets adopt cryptography with a larger safety margin'. Three draft BIPs (Wayscript, Waystone, Schnorr signatures for secp521r1) are pull requests on GitHub with no numbers; no activation timeline.",
     "announced": "2026-12-03",
     "target": "Draft BIPs by end of January 2027; possible 2028 rollout reported (no activation date)"
    },
@@ -1749,6 +1749,13 @@
    "steps": "Nothing to switch on. Coins at addresses whose public key has never been revealed (you haven't spent from them) are less exposed; avoid reusing addresses.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Waystone Updates",
+     "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+     "publisher": "Delving Bitcoin (Matt Corallo)",
+     "date": "2026-12-30",
+     "first_party": true
+    },
     {
      "title": "Waystone: Bitcoin cryptography upgrade proposal",
      "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
@@ -1800,11 +1807,11 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement. Dec 12: Hashcover added from The Defiant's report; hashcover.org itself not opened (not in search results). Dec 18: Waystone (sipa, Dec 17) added on Vivek's yes; read the post directly.",
-   "verified": "2026-12-18",
+   "internal_notes": "Bankless title paraphrased. 2028 is crypto.news's summary of Back's X post, no quoted year. Dec 7 post gives no BIP date itself; Jan 2027 is from the Dec 3 statement. Dec 12: Hashcover added from The Defiant's report; hashcover.org itself not opened (not in search results). Dec 18: Waystone (sipa, Dec 17) added on Vivek's yes; read the post directly. Dec 31: secp256k1 standalone allowed per Corallo Delving post Dec 30; status none unchanged.",
+   "verified": "2026-12-31",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Dec 17, 2026: the developer team behind the Dec 7 design revised it as Waystone, a P2MR output type with P-521, SHRINCS or a hybrid, dropping the Tripwire switch-off. Still no activation date."
+   "change_note": "Dec 31, 2026: Waystone now allows standalone secp256k1 keys in its new output type, while still recommending stronger cryptography; its three draft BIPs are unnumbered and there's no activation date."
   },
   {
    "slug": "bitget",
@@ -4878,7 +4885,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Its post-quantum plan targets the Hegotá upgrade in Q1 2027 for quantum-safe user transactions, and core developers picked PQ Orbit on Dec 22, 2026 as the lead change for the later Izar upgrade, which has no date yet. Every validator must preregister a post-quantum key once registration opens (aimed around mid-January 2027) or be exited at Izar. Most holders have nothing to do.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Validator post-quantum key registration (EIP-8483) now ships in its own fork alongside Heze, and the frame transactions that let wallets move to post-quantum keys come in a later fork, Bogotá; neither has a mainnet date. Core developers picked PQ Orbit as the lead change for the Izar upgrade, also undated. Every validator must preregister a post-quantum key once registration opens or be exited at Izar. Most holders have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -4893,12 +4900,12 @@
     "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister. Dec 22-23, 2026 (pq.ethereum.org updates log): ACDC #194 scheduled PQ Orbit as the lead change for Izar, agreed to stage Izar in two upgrades starting with a fork that stops processing key registrations, and agreed to drop the EIP-8483 registration fee (the published draft still says 0.0005 ETH). consensus-specs v1.7.2 (Dec 23) added PQ Orbit to Izar. PQ Orbit's final parameters and the Izar date remain open.",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister. Dec 22-23, 2026 (pq.ethereum.org updates log): ACDC #194 scheduled PQ Orbit as the lead change for Izar, agreed to stage Izar in two upgrades starting with a fork that stops processing key registrations, and agreed to drop the EIP-8483 registration fee (the published draft still says 0.0005 ETH). consensus-specs v1.7.2 (Dec 23) added PQ Orbit to Izar. PQ Orbit's final parameters and the Izar date remain open. Dec 28-29, 2026 (pq.ethereum.org updates log): ACDE #252 moved post-quantum key registration (EIP-8483) into a separate execution fork accompanying Heze (name pending), and confirmed Bogotá as the later fork for frame transactions; Ansgar Dietrichs put Frame fork work 'end of Q1, early Q2' on track. Heze about Jan 27 and Izar late Jan or early Feb were floated, but 'Mainnet dates remain open'. The joint hegota-devnet-1 launched Dec 29. Reported (medium): Vitalik Buterin wrote on X that users move to leanSPHINCS keys with one upgrade transaction and keep their address (The Block, Dec 30).",
     "announced": "2026-01",
-    "target": "Hegotá Q1 2027; Izar with PQ Orbit, no date yet"
+    "target": "Key registration fork with Heze and Bogotá (frame transactions): no mainnet dates; Izar with PQ Orbit, no date"
    },
    "action_needed": false,
-   "steps": "Most holders: nothing to do. Validators and staking providers: move off 0x00 withdrawal credentials and preregister a post-quantum key once registration opens (aimed around mid-January 2027), or the validator will be exited at Izar. Never share keys with anyone offering to 'migrate' a wallet.",
+   "steps": "Most holders: nothing to do; your wallet should handle the later move to post-quantum keys. Validators and staking providers: move off 0x00 withdrawal credentials and preregister a post-quantum key once the registration fork opens, or the validator will be exited at Izar. Never share keys with anyone offering to 'migrate' a wallet.",
    "min_version": "",
    "sources": [
     {
@@ -4959,8 +4966,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added. Dec 24: Izar target set to PQ Orbit from pq.ethereum.org/updates; zero fee agreed but not yet in draft.",
-   "verified": "2026-12-24",
+   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added. Dec 24: Izar target set to PQ Orbit from pq.ethereum.org/updates; zero fee agreed but not yet in draft. Dec 31: fork split from pq.ethereum.org/updates (Dec 29); Hegotá Q1 2027 target replaced.",
+   "verified": "2026-12-31",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -4972,7 +4979,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 24, 2026: Ethereum core developers picked PQ Orbit as the lead change for the Izar upgrade (no date yet) and agreed to drop the validator key registration fee."
+   "change_note": "Dec 31, 2026: Ethereum moved validator post-quantum key registration into its own fork with Heze and put frame transactions in the later Bogotá fork; no mainnet dates are set."
   },
   {
    "slug": "expressvpn",

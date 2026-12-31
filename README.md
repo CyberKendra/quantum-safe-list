@@ -75,7 +75,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 |---|---|---|---|---|---|
 | **Base** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 18, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/base?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.base.org/blog/post-quantum-roadmap) |
 | **Binance** | 🟡 Partly | Connections | Crypto & blockchains | Dec 18, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/binance?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a) |
-| **Bitcoin** | ⚪ Not yet | Signatures | Crypto & blockchains | Dec 18, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitcoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789) |
+| **Bitcoin** | ⚪ Not yet | Signatures | Crypto & blockchains | Dec 31, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitcoin?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://delvingbitcoin.org/t/waystone-updates/4108) |
 | **Bitget** | 🔵 Planned | Connections | Crypto & blockchains | Dec 14, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitget?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://techbullion.com/bitget-unveils-post-quantum-roadmap-completing-bitcoin-cold-storage-migration-by-year-end/) |
 | **BitGo** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bitgo?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.stocktitan.net/news/BTGO/bit-go-publishes-post-quantum-security-roadmap-and-sets-2027-t8tjor854itl.html) |
 | **Bithumb** | 🔵 Planned | Connections | Crypto & blockchains | Dec 8, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/bithumb?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.cio.com/article/4135044/빗썸-양자내성암호-도입해-보안-강화국내-거래.html) |
@@ -140,7 +140,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **Ente** | 🟢 Protected | Connections | Cloud & productivity apps | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ente?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://ente.com/blog/post-quantum-sharing/) |
 | **Entrust** | 🟡 Partly | Certificates | Certificates, identity & keys | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/entrust?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.entrust.com/de/company/newsroom/entrust-introduces-first-commercially-available-post-quantum-ready-pki-platform) |
 | **Espresso PQAI Accounts** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/espresso-pqai-accounts?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://medium.com/@espressosys/introducing-pqai-accounts-practical-post-quantum-security-for-ethereum-and-beyond-5c3c43440327) |
-| **Ethereum** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 24, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ethereum?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://pq.ethereum.org/updates/) |
+| **Ethereum** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 31, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/ethereum?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://pq.ethereum.org/updates/) |
 | **ExpressVPN** | 🟡 Partly | Connections | VPNs | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/expressvpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.expressvpn.com/product-features/quantum-resistant-encryption) |
 
 ### F
@@ -490,7 +490,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-31.0211). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-31.0446). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 
