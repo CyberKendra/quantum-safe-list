@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-31.0715",
- "generated_at": "2026-12-31T07:15:31Z",
+ "dataset_version": "2026-12-31.0854",
+ "generated_at": "2026-12-31T08:54:17Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -5819,6 +5819,59 @@
    "logo_url": "",
    "lead": "",
    "change_note": "Dec 15, 2026: added. FreeBSD 15.2 ships OpenSSH 10.6p2 with hybrid ML-KEM key exchange by default and creates hybrid ML-DSA-44/Ed25519 SSH host keys automatically."
+  },
+  {
+   "slug": "gate",
+   "name": "Gate",
+   "vendor": "Gate",
+   "category": "crypto",
+   "website": "https://www.gate.com/",
+   "summary": "Announced: Gate, the crypto exchange, says a quantum-resistant upgrade of its cold storage is underway, according to founder Dr. Han's Dec 31, 2026 year-end letter. It gives no timeline, algorithm or list of assets, and customers have nothing to do.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Not named",
+    "since": "",
+    "scope": "Gate's cold storage (custody) signatures",
+    "notes": "crypto.news, Dec 31, 2026, quoting Dr. Han's open letter: 'Gate is currently advancing the quantum-resistant upgrade of its cold storage infrastructure.' He said there's no reason for panic, and that the bigger problem is networks agreeing on new standards and handling funds whose owners may never return. Gate's own letter page appeared only as a link inside the report and wasn't opened.",
+    "announced": "2026-12-31",
+    "target": "No timeline"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing to do. Ignore unsolicited 'quantum migration' messages asking you to move funds.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "Gate founder confirms quantum-resistant upgrade for crypto cold storage",
+     "url": "https://crypto.news/gate-founder-quantum-resistant-cold-storage/",
+     "publisher": "crypto.news",
+     "date": "2026-12-31",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 31 on Vivek's 'Add Gate'. Gate's own announcement page not reached from a search result; medium until read.",
+   "verified": "2026-12-31",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 31, 2026: added. Gate's founder says a quantum-resistant upgrade of its cold storage is underway, with no timeline, algorithm or asset list; customers have nothing to do. Based on a report."
   },
   {
    "slug": "gemini-exchange",

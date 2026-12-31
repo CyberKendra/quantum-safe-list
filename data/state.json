@@ -1,8 +1,8 @@
 {
- "hash": "5675daed346e0229379c81e770335378900a030f1821cc053a36cd567901d980",
- "built_at": "2026-12-31T07:15:31Z",
- "dataset_version": "2026-12-31.0715",
- "data_changed_at": "2026-12-31T07:15:31Z",
+ "hash": "f1eccda63830f8aeb19bb4b8076aa878ff25041a86e5814e70886a12d42bc2bd",
+ "built_at": "2026-12-31T08:54:17Z",
+ "dataset_version": "2026-12-31.0854",
+ "data_changed_at": "2026-12-31T08:54:17Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -640,6 +640,13 @@
    "auth": "partial",
    "certs": "unknown",
    "verified": "2026-12-15"
+  },
+  "gate": {
+   "name": "Gate",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-31"
   },
   "gemini-exchange": {
    "name": "Gemini (crypto exchange)",

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T08:54:17Z",
+  "type": "added",
+  "slug": "gate",
+  "name": "Gate"
+ },
+ {
   "date": "2026-12-31T07:15:31Z",
   "type": "added",
   "slug": "qanplatform",
