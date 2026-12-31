@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T07:15:31Z",
+  "type": "added",
+  "slug": "qanplatform",
+  "name": "QANplatform"
+ },
+ {
   "date": "2026-12-31T02:11:07Z",
   "type": "added",
   "slug": "zksync",

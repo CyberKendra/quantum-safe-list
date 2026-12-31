@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-31.0446",
- "generated_at": "2026-12-31T04:46:23Z",
+ "dataset_version": "2026-12-31.0715",
+ "generated_at": "2026-12-31T07:15:31Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -12416,6 +12416,59 @@
    "logo_url": "",
    "lead": "auth",
    "change_note": "Dec 14, 2026: added. David Chaum's opt-in app links bitcoin to SLH-DSA shadow keys without a fork; it only protects coins if wallets and buyers check for the shadow signature."
+  },
+  {
+   "slug": "qanplatform",
+   "name": "QANplatform",
+   "vendor": "QANplatform",
+   "category": "crypto",
+   "website": "",
+   "summary": "Partly, in alpha: QANplatform, a blockchain designed to resist quantum attacks, launched its mainnet as an alpha on Dec 30, 2026 and plans to keep it running unless an audit finds problems with its starting state. Its XLINK post-quantum signing tool uses ML-DSA-65 today, and a new version based on ML-DSA-87 is planned, with no date.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "ML-DSA-65 (XLINK today); ML-DSA-87 planned",
+    "since": "2026-12-30",
+    "scope": "Mainnet alpha; XLINK post-quantum signatures",
+    "notes": "TokenPost, Dec 30, 2026: the alpha includes a full on-chain governance engine, nodes can rebuild themselves from source-code patches, and governance will address any audit findings. Account and validator algorithms beyond XLINK aren't stated. QANplatform's own X post couldn't be opened, and no announcement page was found.",
+    "announced": "",
+    "target": "XLINK on ML-DSA-87: no date"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "steps": "Nothing required. The mainnet is an alpha, so treat it as early software.",
+   "min_version": "",
+   "sources": [
+    {
+     "title": "QANplatform Launches Alpha Version of QAN Mainnet",
+     "url": "https://www.tokenpost.com/news/technology/84511",
+     "publisher": "TokenPost",
+     "date": "2026-12-30",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 31 on Vivek's 'Add QANplatform'. Own announcement not found; X post blocked; ChainCatcher page failed to load, TokenPost used.",
+   "verified": "2026-12-31",
+   "logo_url": "",
+   "lead": "auth",
+   "change_note": "Dec 31, 2026: added. QANplatform's mainnet is live as an alpha (since Dec 30); its XLINK post-quantum signing tool uses ML-DSA-65, with an ML-DSA-87 version planned. Based on reports."
   },
   {
    "slug": "rhel",
