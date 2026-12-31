@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-30.1643",
- "generated_at": "2026-12-30T16:43:25Z",
+ "dataset_version": "2026-12-31.0211",
+ "generated_at": "2026-12-31T02:11:07Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -5513,6 +5513,59 @@
    "logo_url": "",
    "lead": "transport",
    "change_note": "Dec 21, 2026: added. Fiserv launched a Post-Quantum Security Practice for banks; rollout details are due in early 2027."
+  },
+  {
+   "category": "crypto",
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2026-12-31",
+   "logo_url": "",
+   "slug": "flare",
+   "name": "Flare",
+   "vendor": "Flare",
+   "website": "https://flare.network/",
+   "summary": "Announced: Flare plans to move its data providers and core protocols to post-quantum signatures, and to offer hybrid accounts that carry both an ECDSA and a post-quantum signature, by Q2 2027. Links between validators move to post-quantum TLS 1.3 as soon as possible. It will start with ML-DSA and SLH-DSA, users have nothing to do yet, and post-quantum-only accounts would need a later hard fork.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Post-quantum TLS 1.3 (scheme not named)",
+    "since": "",
+    "scope": "Validator node-to-node connections",
+    "notes": "",
+    "announced": "2026-12-14",
+    "target": "As soon as possible (no date)"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA and SLH-DSA to start (modular precompiles)",
+    "since": "",
+    "scope": "Data providers, FCC nodes, contract checks via new precompiles, and user accounts (post-quantum key linked to the existing address)",
+    "notes": "Flare's Dec 14, 2026 plan as reported by HackerNoon (Dec 15): a transition period accepts both ECDSA and post-quantum signatures; if standards aren't ready by Q2 2027 Flare will ship its own versions. Flare's own post link appeared only inside reports and didn't come up in a search, so it isn't read here.",
+    "announced": "2026-12-14",
+    "target": "Q2 2027 for core protocols and hybrid accounts (subject to wallet support); post-quantum-only accounts need a hard fork, no date"
+   },
+   "steps": "Users: nothing to do yet; register a post-quantum key once your wallet supports hybrid accounts. Builders: move contracts that check ECDSA signatures to Flare's post-quantum precompiles.",
+   "sources": [
+    {
+     "title": "Flare plans post-quantum migration by Q2 2027, moving heavy signature checks into TEEs",
+     "url": "https://hackernoon.com/flare-plans-post-quantum-migration-by-q2-2027-moving-heavy-signature-checks-into-tees",
+     "publisher": "HackerNoon",
+     "date": "2026-12-15",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 31 on Vivek's 'Add all three'. Medium (not high) because Flare's own post couldn't be opened from a search result.",
+   "lead": "auth",
+   "change_note": "Dec 31, 2026: added. Flare targets Q2 2027 for post-quantum core protocols and hybrid ECDSA plus post-quantum accounts, and post-quantum TLS between validators as soon as possible."
   },
   {
    "slug": "fly-io",
@@ -11540,6 +11593,59 @@
    "change_note": "Added Phantom: about 90% of requests to its services already use post-quantum key exchange; wallet signatures follow Solana's post-quantum backup keys, targeted for March 31, 2027 and added in the app."
   },
   {
+   "category": "crypto",
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2026-12-31",
+   "logo_url": "",
+   "slug": "pharos",
+   "name": "Pharos Network",
+   "vendor": "Pharos",
+   "website": "",
+   "summary": "Testnet only: Pharos, a Layer 1 blockchain for real-world assets, launched a post-quantum devnet on Dec 30, 2026 with ML-DSA and leanSPHINCS signatures for transactions and consensus, and hybrid X25519MLKEM768 key exchange for node traffic. There's no mainnet date, and the source is a sponsored release.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid X25519MLKEM768",
+    "since": "",
+    "scope": "Node-to-node traffic (devnet)",
+    "notes": "",
+    "announced": "2026-12-30",
+    "target": "No mainnet date"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA and leanSPHINCS (transactions via precompiles; ML-DSA validator voting; leanSPHINCS finality proofs)",
+    "since": "",
+    "scope": "Transactions, consensus and node authentication on the devnet",
+    "notes": "Pharos' Dec 30, 2026 release (GlobeNewswire, marked sponsored): account abstraction based on draft EIP-8141 Frame Transactions; ZAN (Ant Digital Technologies) joined as technical advisor. Not independently checked.",
+    "announced": "2026-12-30",
+    "target": "No mainnet date"
+   },
+   "steps": "Nothing to do. Mainnet isn't covered yet.",
+   "sources": [
+    {
+     "title": "Pharos launches post-quantum devnet spanning transactions, consensus and networking",
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428643/0/en/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking.html",
+     "publisher": "Pharos via GlobeNewswire (sponsored)",
+     "date": "2026-12-30",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Dec 31 on Vivek's 'Add all three'. Sponsored release only; names leanSPHINCS, not SLH-DSA.",
+   "lead": "auth",
+   "change_note": "Dec 31, 2026: added. Pharos runs a post-quantum devnet with ML-DSA and leanSPHINCS signatures and hybrid ML-KEM node traffic; no mainnet date. Sponsored release."
+  },
+  {
    "slug": "phemex",
    "name": "Phemex",
    "vendor": "Phemex",
@@ -15953,6 +16059,59 @@
    },
    "lead": "auth",
    "change_note": "Dec 30, 2026: Zcash developers announced Hinoki, a hash-based post-quantum proof system for the Ironwood shielded pool in NU9, targeted for January 2027 with no firm date."
+  },
+  {
+   "category": "crypto",
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2026-12-31",
+   "logo_url": "",
+   "slug": "zksync",
+   "name": "ZKsync",
+   "vendor": "Matter Labs",
+   "website": "https://www.zksync.io/",
+   "summary": "Partly: since Dec 23, 2026, ZKsync Era and Matter Labs' Prividium check a second, fully hash-based proof (Airbender Prime) on every batch alongside the existing proof, so settlement no longer rests only on elliptic curves. Other ZKsync chains can upgrade when their operators choose. Transaction signatures are still classical and will follow Ethereum's post-quantum roadmap.",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "partial",
+    "algorithm": "Hash-based proofs (Airbender Prime; no elliptic curves, pairings or trusted setup); account signatures still classical",
+    "since": "2026-12-23",
+    "scope": "Batch validity proofs on ZKsync Era and Prividium (others when upgraded); not transaction signatures",
+    "notes": "Matter Labs' Dec 23, 2026 post: each batch must pass both the existing proof and Airbender Prime before it settles, 'a quarter ahead of plan'. The existing proof is retired only after an external audit and formal verification assessment.",
+    "announced": "",
+    "target": "Retire the old proof on Prividium Q1 2027 (after audit); signatures follow Ethereum, no date"
+   },
+   "steps": "Users: nothing to do. Chain operators: upgrade to verify Airbender Prime proofs.",
+   "sources": [
+    {
+     "title": "Post-Quantum Proofs Are Live on Mainnet",
+     "url": "https://www.zksync.io/blog/post-quantum-proofs-live-mainnet",
+     "publisher": "ZKsync",
+     "date": "2026-12-23",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Dec 31 on Vivek's 'Add all three'. Own blog read; raised to high.",
+   "lead": "auth",
+   "change_note": "Dec 31, 2026: added. ZKsync Era and Prividium now check a hash-based Airbender Prime proof on every batch (since Dec 23); transaction signatures are still classical."
   },
   {
    "slug": "zoom",

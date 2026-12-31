@@ -1,8 +1,8 @@
 {
- "hash": "e36a93173b93501b43614936939fe13027e767c80dbb7db5254f99ebe3c596e2",
- "built_at": "2026-12-30T16:43:25Z",
- "dataset_version": "2026-12-30.1643",
- "data_changed_at": "2026-12-30T16:43:25Z",
+ "hash": "48acde034712e951e3d9edec85a83ff7dac5b1deaf81b95a4a76c124c2cb0a26",
+ "built_at": "2026-12-31T02:11:07Z",
+ "dataset_version": "2026-12-31.0211",
+ "data_changed_at": "2026-12-31T02:11:07Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -605,6 +605,13 @@
    "auth": "unknown",
    "certs": "unknown",
    "verified": "2026-12-21"
+  },
+  "flare": {
+   "name": "Flare",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-31"
   },
   "fly-io": {
    "name": "Fly.io",
@@ -1271,6 +1278,13 @@
    "certs": "unknown",
    "verified": "2026-12-12"
   },
+  "pharos": {
+   "name": "Pharos Network",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2026-12-31"
+  },
   "phemex": {
    "name": "Phemex",
    "transport": "announced",
@@ -1760,6 +1774,13 @@
    "auth": "optin",
    "certs": "unknown",
    "verified": "2026-12-30"
+  },
+  "zksync": {
+   "name": "ZKsync",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2026-12-31"
   },
   "zoom": {
    "name": "Zoom",

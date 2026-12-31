@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-31T02:11:07Z",
+  "type": "added",
+  "slug": "zksync",
+  "name": "ZKsync"
+ },
+ {
+  "date": "2026-12-31T02:11:07Z",
+  "type": "added",
+  "slug": "pharos",
+  "name": "Pharos Network"
+ },
+ {
+  "date": "2026-12-31T02:11:07Z",
+  "type": "added",
+  "slug": "flare",
+  "name": "Flare"
+ },
+ {
   "date": "2026-12-30T16:43:25Z",
   "type": "added",
   "slug": "htx",
