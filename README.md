@@ -282,7 +282,7 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 | **OKX (exchange)** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/okx?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://crypto.news/okx-ceo-post-quantum-security-wallet-migration/) |
 | **Open Quantum Safe liboqs** | 🟡 Off by default | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/liboqs?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://github.com/Open-Quantum-Safe/liboqs/releases) |
 | **OpenAI (ChatGPT and API)** | 🔵 Planned | Connections | Cloud & productivity apps | Dec 6, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/openai?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://openai.com/index/joint-statement-recent-advances-cryptography/) |
-| **OpenSSH** | 🟡 Off by default | Signatures | Crypto libraries & languages | Dec 7, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/openssh?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.openssh.org/txt/release-10.6) |
+| **OpenSSH** | 🟡 Off by default | Signatures | Crypto libraries & languages | Dec 31, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/openssh?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://www.openwall.com/lists/oss-security/2026/12/28/5) |
 | **OpenSSL** | 🟢 Protected | Connections | Crypto libraries & languages | Dec 4, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/openssl?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://openssl-library.org/news/openssl-3.5-notes) |
 | **OpenVPN** | 🟡 Partly | Connections | VPNs | Dec 5, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/openvpn?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://blog.openvpn.net/ai-threat-to-encryption-post-quantum) |
 | **Optimism (OP Stack)** | 🔵 Planned | Signatures | Crypto & blockchains | Dec 21, 2026 | [Read on Cyber Kendra](https://www.cyberkendra.com/quantum-safe/optimism?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme) · [Source](https://coincentral.com/optimism-moves-quantum-safe-wallet-migration-up-to-2029-seven-years-ahead-of-plan/) |
@@ -492,7 +492,7 @@ Spotted a change or a missing company? [Open an issue](https://github.com/CyberK
 
 ## Cite this list
 
-> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-31.0854). Detailed entries: https://www.cyberkendra.com/quantum-safe/
+> Cyber Kendra. *Is it quantum-safe? The A–Z post-quantum status list.* https://cyberkendra.github.io/quantum-safe-list/ (data version 2026-12-31.0916). Detailed entries: https://www.cyberkendra.com/quantum-safe/
 
 Please link to the list or to the entry's Cyber Kendra page when you quote it. Machine-readable citation: [CITATION.cff](CITATION.cff).
 

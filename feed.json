@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-31.0854",
- "generated_at": "2026-12-31T08:54:17Z",
+ "dataset_version": "2026-12-31.0916",
+ "generated_at": "2026-12-31T09:16:48Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -10719,15 +10719,15 @@
    "vendor": "OpenBSD Project",
    "category": "libraries",
    "website": "https://www.openssh.org/",
-   "summary": "Yes for connections, opt-in for keys: OpenSSH 10.0 (April 2025) uses hybrid mlkem768x25519-sha256 key exchange by default, and since 10.6 (October 2026) you can use hybrid post-quantum ssh-mldsa44-ed25519 keys. Development code added ML-DSA-87 + ECDSA P-384 signatures on Dec 5, 2026 (not on by default) and made ssh-keygen create ECDSA P-384 keys by default.",
-   "steps": "Keep client and server on OpenSSH 10.0 or later for post-quantum key exchange. For post-quantum keys, update both sides to 10.6 or later and generate an ssh-mldsa44-ed25519 key; regenerate any keys made with the old experimental version. From 10.1 the client warns when a connection isn't post-quantum.",
+   "summary": "Yes for connections, opt-in for keys: OpenSSH 10.0 (April 2025) uses hybrid mlkem768x25519-sha256 key exchange by default. Since 10.6 you can make hybrid post-quantum ssh-mldsa44-ed25519 keys, and 10.7 (Dec 28, 2026) adds ssh-mldsa87-p384 and prefers these post-quantum signatures by default when both sides have such keys. Existing keys stay classical until you create new post-quantum ones.",
+   "steps": "Keep client and server on OpenSSH 10.0 or later for post-quantum key exchange. For post-quantum keys, update both sides to 10.6 or later (10.7 for ssh-mldsa87-p384) and generate a key with ssh-keygen -t ssh-mldsa44-ed25519 or ssh-mldsa87-p384; ssh-keygen's default in 10.7 is classical ECDSA P-384. Regenerate any keys made with the old experimental version.",
    "action_needed": false,
    "min_version": "9.0",
    "confidence": "high",
    "lead": "auth",
-   "verified": "2026-12-07",
+   "verified": "2026-12-31",
    "logo_url": "",
-   "internal_notes": "9.0 (2022-04) made sntrup761x25519-sha512 default; 9.9 added mlkem768x25519-sha256; 10.0 (2025-04-09) made it default. OpenSSH says PQ signatures will come 'in the future' with no date. Certs here = SSH certificates, also classical.",
+   "internal_notes": "9.0 (2022-04) made sntrup761x25519-sha512 default; 9.9 added mlkem768x25519-sha256; 10.0 (2025-04-09) made it default. OpenSSH says PQ signatures will come 'in the future' with no date. Certs here = SSH certificates, also classical. Dec 31: 10.7 release announcement read (oss-security). Auth stays optin since keys must be generated.",
    "transport": {
     "status": "on",
     "algorithm": "mlkem768x25519-sha256",
@@ -10739,12 +10739,12 @@
    },
    "auth": {
     "status": "optin",
-    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519); ssh-mldsa87-p384 in development",
+    "algorithm": "ssh-mldsa44-ed25519 (hybrid ML-DSA-44 + Ed25519); ssh-mldsa87-p384 (composite ML-DSA-87 + ECDSA P-384, since 10.7)",
     "since": "2026-10-06",
-    "scope": "Host and user keys you generate with the new key type; regular Ed25519 and ECDSA keys stay classical.",
-    "notes": "OpenSSH 10.6 release notes: 'enable hybrid post-quantum ssh-mldsa44-ed25519 signature algorithm'; keys from the earlier experimental @openssh.com version must be regenerated or removed. Dec 5, 2026 commit adds composite ssh-mldsa87-p384 keys and certificates, 'not yet enabled by default'. Dec 3 commit switches ssh-keygen's default key type to ECDSA P-384 (classical). Neither commit is released yet.",
+    "scope": "Host and user keys you generate with a post-quantum key type; 10.7 prefers these algorithms when both sides have them. Regular Ed25519 and ECDSA keys stay classical.",
+    "notes": "OpenSSH 10.6 release notes: 'enable hybrid post-quantum ssh-mldsa44-ed25519 signature algorithm'; keys from the earlier experimental @openssh.com version must be regenerated or removed. OpenSSH 10.7 (Dec 28, 2026, release announcement by Damien Miller): adds composite ML-DSA-87 / ECDSA P-384 signatures and certificates (ssh-mldsa87-p384, per draft-ietf-sshm-composite-sigs-01) and changes the default public-key signature preference order to prefer the post-quantum hybrids ssh-mldsa44-ed25519 and ssh-mldsa87-p384. ssh-keygen's default new key type changes from Ed25519 to ECDSA P-384 (classical), so post-quantum keys still have to be generated explicitly. Adds ES384 FIDO keys; default non-PQ key exchange now prefers P-384/P-521 ECDH; the next release will disable finite-field DH in the client and sub-384-bit ECDH in the server by default.",
     "announced": "2026-12-05",
-    "target": "ssh-mldsa87-p384 in the next release (no date)"
+    "target": ""
    },
    "certs": {
     "status": "none",
@@ -10756,6 +10756,13 @@
     "notes": "No PQ certificate algorithms."
    },
    "sources": [
+    {
+     "title": "Announce: OpenSSH 10.7 released",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/28/5",
+     "publisher": "OpenSSH (oss-security list)",
+     "date": "2026-12-28",
+     "first_party": true
+    },
     {
      "title": "OpenSSH 10.6 release notes",
      "url": "https://www.openssh.org/txt/release-10.6",
@@ -10792,7 +10799,7 @@
      "first_party": true
     }
    ],
-   "change_note": "OpenSSH: hybrid ssh-mldsa44-ed25519 keys available since 10.6 (Oct 2026); ML-DSA-87 + P-384 added in development code (Dec 5)."
+   "change_note": "Dec 31, 2026: OpenSSH 10.7 (Dec 28) adds ML-DSA-87 + P-384 signatures and certificates and prefers post-quantum hybrid signatures by default; you still have to create post-quantum keys yourself."
   },
   {
    "slug": "openssl",
