@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-01.1030",
- "generated_at": "2027-01-01T10:30:27Z",
+ "dataset_version": "2027-01-01.1417",
+ "generated_at": "2027-01-01T14:17:38Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -7693,6 +7693,66 @@
     "target": ""
    },
    "lead": ""
+  },
+  {
+   "slug": "infisical",
+   "name": "Infisical",
+   "vendor": "Infisical",
+   "category": "developer",
+   "website": "https://infisical.com/",
+   "summary": "Partly: Infisical Cloud (US and EU) and dedicated instances have used hybrid X25519MLKEM768 key exchange on TLS 1.3 by default since Dec 3, 2026, while older clients fall back to classical encryption. Self-hosted owners turn it on at their load balancer. Legacy end-to-end encrypted projects still use X25519 and are moving to KMS encryption; Enterprise plans can use ML-KEM keys and ML-DSA certificates.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "X25519MLKEM768 (TLS 1.3)",
+    "since": "2026-12-03",
+    "scope": "On by default for Infisical Cloud (US, EU) and dedicated instances; self-hosted v0.167.21+ must enable it at the TLS load balancer or ingress; gateway SSH uses hybrid key exchange with CLI v0.45.18+",
+    "notes": "Infisical's Dec 14, 2026 post: 'Older clients can still connect with classical key exchange.' Legacy end-to-end encrypted projects protect project keys with X25519 (not post-quantum) and move to KMS encryption; on Cloud, owners of projects that can't move automatically get 60 days to migrate or export before deletion. Stored secrets use AES-256-GCM.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "optin",
+    "algorithm": "ML-DSA-44/65/87; ML-KEM-512/768/1024 in KMS",
+    "since": "",
+    "scope": "Certificate authorities, certificates and KMS signing/encapsulation on the Enterprise plan",
+    "notes": "Infisical docs: ML-DSA CAs and certificates and ML-KEM KMS keys require the Enterprise plan; the CA wizard now defaults to ECDSA P-384.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "optin",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "Certificates issued by Infisical PKI (Enterprise)",
+    "notes": "Check that every system verifying the certificates supports ML-DSA first.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Cloud: nothing to do. Self-hosted: upgrade to v0.167.21+ (Helm infisical-standalone 1.12.11+), offer X25519MLKEM768 at your load balancer or ingress, upgrade gateways to CLI v0.45.18+, and rotate a 128-bit ENCRYPTION_KEY. Legacy end-to-end projects on Cloud: migrate or export within 60 days.",
+   "min_version": "v0.167.21 (self-hosted)",
+   "sources": [
+    {
+     "title": "Infisical's response to the post-quantum advisories",
+     "url": "https://infisical.com/blog/post-quantum-advisories",
+     "publisher": "Infisical",
+     "date": "2026-12-14",
+     "first_party": true
+    },
+    {
+     "title": "Post-quantum cryptography (docs)",
+     "url": "https://infisical.com/docs/internals/post-quantum",
+     "publisher": "Infisical",
+     "date": "",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Jan 1 on Vivek's 'Add Infisical'. Own blog + docs read.",
+   "verified": "2027-01-01",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Jan 1, 2027: added. Infisical Cloud and dedicated instances use hybrid X25519MLKEM768 by default since Dec 3, 2026; self-hosted owners turn it on at their load balancer, and legacy end-to-end projects move off X25519."
   },
   {
    "slug": "injective",

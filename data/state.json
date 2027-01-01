@@ -1,8 +1,8 @@
 {
- "hash": "a7b1901cc98ae8ff31cc9d8cdf6da6567cc726d6925f868c09b0951d142ab24d",
- "built_at": "2027-01-01T10:30:27Z",
- "dataset_version": "2027-01-01.1030",
- "data_changed_at": "2027-01-01T10:30:27Z",
+ "hash": "5d29f340ed3a3067bcd65dacb73c6d0a48fdac0a25f988b7e84f5af23791dac6",
+ "built_at": "2027-01-01T14:17:38Z",
+ "dataset_version": "2027-01-01.1417",
+ "data_changed_at": "2027-01-01T14:17:38Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -836,6 +836,13 @@
    "auth": "none",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "infisical": {
+   "name": "Infisical",
+   "transport": "partial",
+   "auth": "optin",
+   "certs": "optin",
+   "verified": "2027-01-01"
   },
   "injective": {
    "name": "Injective",

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T14:17:23Z",
+  "type": "added",
+  "slug": "infisical",
+  "name": "Infisical"
+ },
+ {
   "date": "2027-01-01T10:30:27Z",
   "type": "added",
   "slug": "elastic",
