@@ -1,8 +1,8 @@
 {
- "hash": "1dffba8505ce8a4139fc675732e2f5f933f72f5947bf5a2b9c3999e158192ae9",
- "built_at": "2027-01-01T02:11:50Z",
- "dataset_version": "2027-01-01.0211",
- "data_changed_at": "2027-01-01T02:11:50Z",
+ "hash": "a7b1901cc98ae8ff31cc9d8cdf6da6567cc726d6925f868c09b0951d142ab24d",
+ "built_at": "2027-01-01T10:30:27Z",
+ "dataset_version": "2027-01-01.1030",
+ "data_changed_at": "2027-01-01T10:30:27Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -514,6 +514,13 @@
    "auth": "unknown",
    "certs": "none",
    "verified": "2026-12-04"
+  },
+  "elastic": {
+   "name": "Elastic (Elasticsearch, Kibana, Elastic Cloud)",
+   "transport": "on",
+   "auth": "none",
+   "certs": "none",
+   "verified": "2027-01-01"
   },
   "elevenlabs": {
    "name": "ElevenLabs",

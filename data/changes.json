@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T10:30:27Z",
+  "type": "added",
+  "slug": "elastic",
+  "name": "Elastic (Elasticsearch, Kibana, Elastic Cloud)"
+ },
+ {
   "date": "2027-01-01T02:11:50Z",
   "type": "added",
   "slug": "quantus",

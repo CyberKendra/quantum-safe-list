@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-01.0211",
- "generated_at": "2027-01-01T02:11:50Z",
+ "dataset_version": "2027-01-01.1030",
+ "generated_at": "2027-01-01T10:30:27Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4646,6 +4646,59 @@
      "first_party": false
     }
    ]
+  },
+  {
+   "slug": "elastic",
+   "name": "Elastic (Elasticsearch, Kibana, Elastic Cloud)",
+   "vendor": "Elastic",
+   "category": "cloud-apps",
+   "website": "https://www.elastic.co/",
+   "summary": "Mostly: Elastic says hybrid post-quantum key exchange is on by default in most of its products, including Elasticsearch, Kibana and Elastic Cloud (Hosted and Serverless). It works only when the client also supports it, and otherwise falls back to classical encryption. Other components and post-quantum signatures are next, with no dates.",
+   "transport": {
+    "status": "on",
+    "algorithm": "Hybrid ML-KEM key exchange (exact group not named)",
+    "since": "2025-12",
+    "scope": "Kibana from 8.19.9, 9.1.9 and 9.2.3 (Dec 2025); Elastic Cloud Hosted and Serverless for Elasticsearch, Kibana and ingest endpoints (Apr 2026); Elasticsearch 8.19.22, 9.4.8, 9.5.5 (Sep-Oct 2026) and 9.6 (Dec 7, 2026) on JDK 27",
+    "notes": "Elastic's Dec 18, 2026 blog: 'already on by default in most Elastic products, including Elasticsearch and Kibana'; on Elastic Cloud 'compatible clients started using it automatically, with nothing to change on the customer side'. Elastic Agent and other Go components moved to PQC-ready libraries in Apr 2025; default not stated. Remaining components next, no dates.",
+    "announced": "",
+    "target": "Remaining components next, no date"
+   },
+   "auth": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "No post-quantum signature or certificate plans or dates in the Dec 18 post; certificates unchanged.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "none",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Hybrid key exchange needs no certificate change; no PQ certificate plan given.",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Self-managed: upgrade to Kibana 8.19.9/9.1.9/9.2.3 or later and Elasticsearch 8.19.22, 9.4.8, 9.5.5 or 9.6+. Make sure clients and integrations support hybrid post-quantum key exchange, since both sides must. Elastic Cloud users change nothing.",
+   "min_version": "Elasticsearch 9.6 / Kibana 9.2.3",
+   "sources": [
+    {
+     "title": "Post-quantum security: How Elastic is prepared, and what to do next",
+     "url": "https://www.elastic.co/blog/post-quantum-security-how-elastic-is-prepared",
+     "publisher": "Elastic",
+     "date": "2026-12-18",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Jan 1 on Vivek's 'Add Elastic'. Own post read; algorithm group not named; Beats/Logstash not mentioned.",
+   "verified": "2027-01-01",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Jan 1, 2027: added. Elastic says hybrid post-quantum key exchange is on by default in most of its products, including Elasticsearch 9.6, Kibana and Elastic Cloud; other components and signatures come later."
   },
   {
    "slug": "elevenlabs",
