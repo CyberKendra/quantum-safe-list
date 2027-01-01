@@ -1,8 +1,8 @@
 {
- "hash": "6d9ddf0b7fe316b301e3c8b3dacac5b5a1ff95ea5f65460cde9998c3d95f20a6",
- "built_at": "2026-12-31T09:16:48Z",
- "dataset_version": "2026-12-31.0916",
- "data_changed_at": "2026-12-31T09:16:48Z",
+ "hash": "1dffba8505ce8a4139fc675732e2f5f933f72f5947bf5a2b9c3999e158192ae9",
+ "built_at": "2027-01-01T02:11:50Z",
+ "dataset_version": "2027-01-01.0211",
+ "data_changed_at": "2027-01-01T02:11:50Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -38,6 +38,13 @@
    "auth": "announced",
    "certs": "unknown",
    "verified": "2026-12-04"
+  },
+  "algorand": {
+   "name": "Algorand",
+   "transport": "unknown",
+   "auth": "optin",
+   "certs": "unknown",
+   "verified": "2027-01-01"
   },
   "aws": {
    "name": "Amazon Web Services (AWS)",
@@ -998,6 +1005,13 @@
    "certs": "unknown",
    "verified": "2026-12-18"
   },
+  "metamui": {
+   "name": "MetaMUI",
+   "transport": "unknown",
+   "auth": "partial",
+   "certs": "unknown",
+   "verified": "2027-01-01"
+  },
   "mexc": {
    "name": "MEXC",
    "transport": "unknown",
@@ -1390,6 +1404,13 @@
    "certs": "unknown",
    "verified": "2026-12-31"
   },
+  "quantus": {
+   "name": "Quantus (QTC)",
+   "transport": "unknown",
+   "auth": "on",
+   "certs": "unknown",
+   "verified": "2027-01-01"
+  },
   "rhel": {
    "name": "Red Hat Enterprise Linux (RHEL)",
    "transport": "on",
@@ -1500,7 +1521,7 @@
    "transport": "announced",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-25"
+   "verified": "2027-01-01"
   },
   "sonic": {
    "name": "Sonic",

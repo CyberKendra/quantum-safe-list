@@ -1,5 +1,23 @@
 [
  {
+  "date": "2027-01-01T02:11:50Z",
+  "type": "added",
+  "slug": "quantus",
+  "name": "Quantus (QTC)"
+ },
+ {
+  "date": "2027-01-01T02:11:50Z",
+  "type": "added",
+  "slug": "metamui",
+  "name": "MetaMUI"
+ },
+ {
+  "date": "2027-01-01T02:11:50Z",
+  "type": "added",
+  "slug": "algorand",
+  "name": "Algorand"
+ },
+ {
   "date": "2026-12-31T08:54:17Z",
   "type": "added",
   "slug": "gate",

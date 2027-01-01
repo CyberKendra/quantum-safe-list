@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2026-12-31.0916",
- "generated_at": "2026-12-31T09:16:48Z",
+ "dataset_version": "2027-01-01.0211",
+ "generated_at": "2027-01-01T02:11:50Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -331,6 +331,66 @@
    "verified": "2026-12-04",
    "logo_url": "",
    "lead": ""
+  },
+  {
+   "category": "crypto",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2027-01-01",
+   "logo_url": "",
+   "lead": "auth",
+   "slug": "algorand",
+   "name": "Algorand",
+   "vendor": "Algorand Foundation",
+   "website": "https://algorand.co/",
+   "summary": "Opt-in: Algorand mainnet has native Falcon-1024 post-quantum accounts, supported across its SDKs, smart contracts and wallets, and reports say over 6 million post-quantum transactions ran in 2026. Existing accounts stay classical unless their owners switch. Post-quantum multisig, hybrid signing, more Falcon sizes and post-quantum consensus are planned, with a protocol-wide target reported for the end of 2027.",
+   "auth": {
+    "status": "optin",
+    "algorithm": "Falcon-1024 (accounts); Falcon-512 and other schemes planned",
+    "since": "2026",
+    "scope": "User accounts; consensus and VRF later",
+    "notes": "Algorand's post-quantum technology page: 'Native Falcon-1024 accounts launched on Algorand Mainnet with support across SDKs, smart contracts, and wallets'; next come more Falcon parameterizations, post-quantum multisig, hardware-wallet and custody support, hybrid signing and post-quantum VRF/consensus (no dates on that page). Reports (PANews, BSC News, late Dec 2026) cite over 6 million post-quantum transactions in 2026 and an end-2027 full-protocol target. Algorand's Dec 27 blog post wasn't found by search.",
+    "announced": "",
+    "target": "Protocol-wide post-quantum security by end of 2027 (reported)"
+   },
+   "steps": "Optional: create a Falcon post-quantum account in a wallet that supports it, or rekey an existing account. Nothing happens automatically.",
+   "sources": [
+    {
+     "title": "Post-quantum",
+     "url": "https://algorand.co/technology/post-quantum",
+     "publisher": "Algorand",
+     "date": "",
+     "first_party": true
+    },
+    {
+     "title": "Algorand (ALGO) Just Passed 6 Million Post-Quantum Transactions",
+     "url": "https://bsc.news/news/algorand-algo-6-million-post-quantum-transactions",
+     "publisher": "BSC News",
+     "date": "2026-12",
+     "first_party": false
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Jan 1 on Vivek's 'Add all six'. Own tech page read (says Falcon-1024, not just 'Falcon'); v5.0/Aug date and rekey detail not confirmed first-party, left out of headline.",
+   "change_note": "Jan 1, 2027: added. Algorand mainnet has opt-in Falcon-1024 post-quantum accounts, with over 6 million post-quantum transactions reported in 2026; consensus comes later."
   },
   {
    "slug": "aws",
@@ -9013,6 +9073,59 @@
    "change_note": "Dec 18, 2026: added. MetaMask says it is preparing post-quantum upgrades with Ethereum, Solana and Monad developers; no dates, and users won't need to change anything."
   },
   {
+   "category": "crypto",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "min_version": "",
+   "verified": "2027-01-01",
+   "logo_url": "",
+   "lead": "auth",
+   "slug": "metamui",
+   "name": "MetaMUI",
+   "vendor": "SovereignWallet",
+   "website": "",
+   "summary": "Partly: MetaMUI's Falcon-512 hard fork went live on mainnet on Sep 13, 2026 (block 35,499,408), adding post-quantum signatures to transaction signing, identity and consensus. Users get a Falcon key by updating and unlocking their wallet, with no asset move or fee; wallets never reopened keep their classical keys.",
+   "auth": {
+    "status": "partial",
+    "algorithm": "Falcon-512",
+    "since": "2026-09-13",
+    "scope": "Transaction signing, identity and consensus; each user's key switches when they open an updated wallet",
+    "notes": "Startup Researcher (Sep 18, 2026), citing the project's announcement carried by The Block and Cointelegraph as a press release: no new account, transfer or fee; dormant wallets keep legacy classical keys until activated. MetaMUI's own announcement not opened.",
+    "announced": "",
+    "target": ""
+   },
+   "steps": "Update the MetaMUI wallet and unlock it once to register a Falcon key for your existing identity.",
+   "sources": [
+    {
+     "title": "MetaMUI Completes Quantum-Resistant Hard Fork Without Moving User Assets",
+     "url": "https://www.startupresearcher.com/news/metamui-completes-quantum-resistant-hard-fork-without-moving-user-assets",
+     "publisher": "Startup Researcher",
+     "date": "2026-09-18",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Jan 1 on Vivek's 'Add all six'. Press-release based.",
+   "change_note": "Jan 1, 2027: added. MetaMUI's Falcon-512 hard fork has been live since Sep 13, 2026; users register a Falcon key by updating and unlocking their wallet."
+  },
+  {
    "slug": "mexc",
    "name": "MEXC",
    "vendor": "MEXC",
@@ -12531,6 +12644,59 @@
    "change_note": "Dec 31, 2026: added. QANplatform's mainnet is live as an alpha (since Dec 30); its XLINK post-quantum signing tool uses ML-DSA-65, with an ML-DSA-87 version planned. Based on reports."
   },
   {
+   "category": "crypto",
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2027-01-01",
+   "logo_url": "",
+   "lead": "auth",
+   "slug": "quantus",
+   "name": "Quantus (QTC)",
+   "vendor": "Quantus",
+   "website": "https://www.quantus.com/",
+   "summary": "Yes, by design: Quantus says every signature on its network has been post-quantum since its mainnet launched on Sep 9, 2026, using lattice-based cryptography, so there's nothing to migrate. It doesn't name the exact scheme. Crossbeam, a second type of post-quantum signature, is planned for Q1 2027.",
+   "auth": {
+    "status": "on",
+    "algorithm": "Lattice-based (scheme not named; ML-DSA mentioned)",
+    "since": "2026-09-09",
+    "scope": "All transaction signatures since the first block",
+    "notes": "Quantus' Dec 31, 2026 '2026 Wrapped' post: 'Every signature has been post-quantum since the first block.' Also planned for Q1 2027: a desktop wallet, Zero Point private transactions and Project Eleven custody support. Key exchange and network encryption aren't addressed.",
+    "announced": "",
+    "target": "Crossbeam second signature type Q1 2027"
+   },
+   "steps": "Nothing to do; signatures are post-quantum by default.",
+   "sources": [
+    {
+     "title": "Quantus 2026 Wrapped: Post-Quantum Private Money Goes Live",
+     "url": "https://www.quantus.com/blog/quantus-2026-wrapped/",
+     "publisher": "Quantus",
+     "date": "2026-12-31",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Jan 1 on Vivek's 'Add all six'. Own post read; medium because the signature scheme isn't named.",
+   "change_note": "Jan 1, 2027: added. Quantus says all its signatures have been lattice-based post-quantum since its Sep 9, 2026 mainnet launch; a second signature type is planned for Q1 2027."
+  },
+  {
    "slug": "rhel",
    "name": "Red Hat Enterprise Linux (RHEL)",
    "vendor": "Red Hat",
@@ -13514,12 +13680,19 @@
     "announced": "2026-04-27",
     "target": "February 2027 (native ML-DSA-44 signatures and finalized-block protection on mainnet); end of 2027 (Quantumglow)",
     "scope": "Wallet signatures that control funds. Planned in steps: post-quantum scheme for new wallets, then migration of existing wallets.",
-    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today. Dec 17, 2026 Foundation post: target moved forward to February 2027 for both asset security (native post-quantum signatures starting with ML-DSA-44) and consensus safety (SIMD-0772, finalized blocks can't be reverted even if elliptic curves break). Public Agave PQ testnet and PQ signature registry for backup keys open in December 2026. Dec 17, 2026: Edgenet, a public test cluster with ML-DSA-44 signing and 8 KB transactions, opened for developers for about a week (Solana Compass); Anza's reported schedule is 8 KB transactions on mainnet in January 2027, then ML-DSA-44 in February. Rome Protocol reported testing post-quantum transactions on it (test only). Solana changelog, Dec 24, 2026: the proposal to use ML-DSA-44 public keys for validator voting was accepted; an experimental Web3.js release signs v2 transactions and offchain messages with ML-DSA-44 for testing on Edgenet; Agave and Firedancer are adding hybrid X25519MLKEM768 to validator (Votor QUIC) connections; a new proposal would raise the transaction size limit from 8 KB to 12 KB."
+    "notes": "Solana's X account, Dec 9, 2026: announced the Post-Quantum Working Group (62 initial members incl. Anza, Firedancer, Phantom, Ledger, Coinbase, Binance, Kraken, Mastercard, Stripe, Circle, Tether, Google Cloud) and said every member is committed to meeting the March 31, 2027 timeline to upgrade their cryptography, and 'no user will be left behind'. An end-of-2027 consensus target appears only in press reports, not in what we could read from Solana. The Foundation's April 2026 roadmap picked Falcon. A third-party Winternitz Vault program offers quantum-resistant storage on Solana. Dec 3, 2026 Foundation post: a recovery-key native program (Q1 2027) lets users pre-register post-quantum backup keys; Ed25519-PoKoS lets seed-phrase wallets prove ownership after a curve break; SIMD-0579 Keccak syscall in Q1 2027; Quantumglow consensus live by end of 2027. No action needed today. Dec 17, 2026 Foundation post: target moved forward to February 2027 for both asset security (native post-quantum signatures starting with ML-DSA-44) and consensus safety (SIMD-0772, finalized blocks can't be reverted even if elliptic curves break). Public Agave PQ testnet and PQ signature registry for backup keys open in December 2026. Dec 17, 2026: Edgenet, a public test cluster with ML-DSA-44 signing and 8 KB transactions, opened for developers for about a week (Solana Compass); Anza's reported schedule is 8 KB transactions on mainnet in January 2027, then ML-DSA-44 in February. Rome Protocol reported testing post-quantum transactions on it (test only). Solana changelog, Dec 24, 2026: the proposal to use ML-DSA-44 public keys for validator voting was accepted; an experimental Web3.js release signs v2 transactions and offchain messages with ML-DSA-44 for testing on Edgenet; Agave and Firedancer are adding hybrid X25519MLKEM768 to validator (Votor QUIC) connections; a new proposal would raise the transaction size limit from 8 KB to 12 KB. Dec 31, 2026: Blueshift released Afterglow, an opt-in validator sidecar that signs Falcon-512 post-quantum checkpoints of finalized blocks every 64 slots (about 13 seconds), live on all clusters; experimental and unaudited, an interim step until Quantumglow. Users have nothing to do; custodians and exchanges could use it for settlement finality (Solana Compass)."
    },
    "action_needed": false,
    "steps": "Nothing to do yet. When your wallet offers the post-quantum upgrade or backup-key registration, use only its official app. Exchange and custodian users will be migrated automatically. Never follow links sent to you.",
    "min_version": "",
    "sources": [
+    {
+     "title": "Blueshift's Afterglow brings opt-in post-quantum finality checkpoints to Solana (unaudited)",
+     "url": "https://solanacompass.com/news/blueshifts-afterglow-brings-opt-in-post-quantum-finality-checkpoints-to-solana-unaudited",
+     "publisher": "Solana Compass",
+     "date": "2026-12-31",
+     "first_party": false
+    },
     {
      "title": "Solana changelog: December 24, 2026",
      "url": "https://solana.com/news/solana-changelog-december-24-2026",
@@ -13571,8 +13744,8 @@
     }
    ],
    "confidence": "high",
-   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added. Dec 21: Edgenet via Solana Compass; Rome test via The Crypto Times only. Dec 25: changelog Dec 24 added; transport set to announced (validator QUIC hybrid, in progress).",
-   "verified": "2026-12-25",
+   "internal_notes": "Dec 10: read both Solana X posts in the browser. solana.com/news/announcing-solanas-post-quantum-working-group blocked our fetch and browser (Vercel check), so not cited. End-2027 consensus date not confirmed first-party; left out of target. Dropped Coin Gabbar (first-party only). Dec 17: end-2027 Quantumglow now confirmed first-party (Dec 3 post). SIMD-0759 named in brief not in post (post cites SIMD-0579). Yakovenko Dec 17 X remark via The Block not added. Dec 21: Edgenet via Solana Compass; Rome test via The Crypto Times only. Dec 25: changelog Dec 24 added; transport set to announced (validator QUIC hybrid, in progress). Jan 1: Afterglow note (Solana Compass; Blueshift's own post link only inside report).",
+   "verified": "2027-01-01",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -13584,7 +13757,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 25, 2026: Solana accepted ML-DSA-44 keys for validator voting, released an experimental ML-DSA-44 Web3.js, and is adding hybrid ML-KEM to validator connections; the February 2027 target is unchanged."
+   "change_note": "Jan 1, 2027: Blueshift's Afterglow adds opt-in, unaudited Falcon-512 post-quantum finality checkpoints on all Solana clusters, run by validators; nothing for users to do."
   },
   {
    "slug": "sonic",
