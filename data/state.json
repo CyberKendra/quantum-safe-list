@@ -1,8 +1,8 @@
 {
- "hash": "01d47bb7a6d78d3a74cf4505e4151d78d541301077f013ce909cfafe4307fdc8",
- "built_at": "2027-01-02T09:33:32Z",
- "dataset_version": "2027-01-02.0933",
- "data_changed_at": "2027-01-02T09:33:32Z",
+ "hash": "df2825daa17a59a571089701db467f1c44354439d4f403c7634cc47011c7da89",
+ "built_at": "2027-01-02T14:11:51Z",
+ "dataset_version": "2027-01-02.1411",
+ "data_changed_at": "2027-01-02T14:11:51Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1703,7 +1703,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-06"
+   "verified": "2027-01-02"
   },
   "trezor-safe-7": {
    "name": "Trezor Safe 7",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-02.0933",
- "generated_at": "2027-01-02T09:33:32Z",
+ "dataset_version": "2027-01-02.1411",
+ "generated_at": "2027-01-02T14:11:51Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -15296,7 +15296,7 @@
    "vendor": "TON Core",
    "category": "crypto",
    "website": "https://ton.org/",
-   "summary": "Planned: TON Core says popular TON wallets will let users create post-quantum keys within about two weeks of its early-December 2026 post, with validator tools to follow. Algorithm details are still to be published, and there's nothing to do yet.",
+   "summary": "Announced: TON Core's Jan 1, 2027 roadmap targets post-quantum signatures for validator consensus and governance votes on testnet on Feb 28 and mainnet on Mar 31, 2027, after a validator vote planned for Mar 15. A new wallet for post-quantum transfers is due with the mainnet upgrade. Existing wallets keep working and switching is optional; users can already register post-quantum backup key fingerprints (TEP-911) in supporting wallets.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -15308,12 +15308,12 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "",
+    "algorithm": "ML-DSA-44 and SLH-DSA-SHA2-192s (TEP-911 backup keys); consensus scheme not named",
     "since": "",
-    "scope": "Wallet and validator keys: users will be able to create post-quantum keys and link them to existing keys on-chain",
-    "notes": "TON Core says algorithm details and message formats will be published soon. If current cryptography is found vulnerable, it plans to halt the chain and hard fork, moving wallets with registered post-quantum keys and their funds as of the fork.",
+    "scope": "Validator block agreement and governance voting first; new post-quantum wallet for transfers; optional TEP-911 backup key fingerprints derived from the recovery phrase",
+    "notes": "TON Core says algorithm details and message formats will be published soon. If current cryptography is found vulnerable, it plans to halt the chain and hard fork, moving wallets with registered post-quantum keys and their funds as of the fork. Jan 1, 2027 (crypto.news, citing TON Core's Telegram roadmap): 'We are targeting February 28th for Testnet and March 31st for Mainnet'; validator voting tests in January, staking-pool tests from Feb 14, a public testnet wallet in February, wallet and smart-contract adoption testing through Apr 30. 'Existing wallets will continue to work after the mainnet upgrade.' Direct smart-contract signature checks are still under review; recovering funds with TEP-911 keys is deferred to a later upgrade. TON Core's own post wasn't opened.",
     "announced": "2026-12-05",
-    "target": "About two weeks after the announcement (late December 2026)"
+    "target": "Testnet Feb 28, 2027; validator vote Mar 15; mainnet Mar 31, 2027 (subject to validator approval)"
    },
    "certs": {
     "status": "unknown",
@@ -15328,6 +15328,13 @@
    "steps": "Nothing to do yet. When your TON wallet adds post-quantum keys, create one and link it on-chain as the wallet guides you. Ignore unofficial instructions or links asking you to move funds.",
    "min_version": "",
    "sources": [
+    {
+     "title": "TON targets March 31 for post-quantum blockchain upgrade",
+     "url": "https://crypto.news/ton-post-quantum-upgrade-march-31/",
+     "publisher": "crypto.news",
+     "date": "2027-01-01",
+     "first_party": false
+    },
     {
      "title": "TON Core post on post-quantum keys",
      "url": "https://t.me/toncore/139",
@@ -15344,11 +15351,11 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Telegram post shows no date; Hokanews dates the announcement Dec 5. Wallets not named; algorithm not yet published.",
-   "verified": "2026-12-06",
+   "internal_notes": "Telegram post shows no date; Hokanews dates the announcement Dec 5. Wallets not named; algorithm not yet published. Jan 2: dated roadmap from crypto.news (TON Core Telegram post only linked inside the article, not opened).",
+   "verified": "2027-01-02",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added TON: TON Core says popular wallets get post-quantum keys within about two weeks (Dec 2026)."
+   "change_note": "Jan 2, 2027: TON Core's roadmap targets post-quantum validator signatures on testnet Feb 28 and mainnet Mar 31, 2027, after a Mar 15 validator vote; existing wallets keep working."
   },
   {
    "slug": "trezor-safe-7",
