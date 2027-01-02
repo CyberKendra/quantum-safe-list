@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02T09:33:32Z",
+  "type": "added",
+  "slug": "sonicwall",
+  "name": "SonicWall"
+ },
+ {
   "date": "2027-01-02T05:50:28Z",
   "type": "added",
   "slug": "quip-network",

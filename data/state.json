@@ -1,8 +1,8 @@
 {
- "hash": "58015bef383edc23c0ec1615b1eb619626be799e81f20258019957f8e5959aed",
- "built_at": "2027-01-02T05:50:41Z",
- "dataset_version": "2027-01-02.0550",
- "data_changed_at": "2027-01-02T05:50:41Z",
+ "hash": "01d47bb7a6d78d3a74cf4505e4151d78d541301077f013ce909cfafe4307fdc8",
+ "built_at": "2027-01-02T09:33:32Z",
+ "dataset_version": "2027-01-02.0933",
+ "data_changed_at": "2027-01-02T09:33:32Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -1572,6 +1572,13 @@
    "certs": "unknown",
    "verified": "2026-12-12"
   },
+  "sonicwall": {
+   "name": "SonicWall",
+   "transport": "announced",
+   "auth": "announced",
+   "certs": "announced",
+   "verified": "2027-01-02"
+  },
   "splendor": {
    "name": "Splendor Quantum Mainnet",
    "transport": "unknown",
@@ -1675,7 +1682,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-12"
+   "verified": "2027-01-02"
   },
   "thales": {
    "name": "Thales Luna HSMs",

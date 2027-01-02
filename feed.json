@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-02.0550",
- "generated_at": "2027-01-02T05:50:41Z",
+ "dataset_version": "2027-01-02.0933",
+ "generated_at": "2027-01-02T09:33:32Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -14152,6 +14152,59 @@
    "change_note": "Added Sonic: a Q1 2027 upgrade gives validators post-quantum keys, with a grace period before old signatures stop counting; user accounts upgrade later, keeping their address. No algorithm named yet."
   },
   {
+   "slug": "sonicwall",
+   "name": "SonicWall",
+   "vendor": "SonicWall",
+   "category": "network-security",
+   "website": "https://www.sonicwall.com/",
+   "lead": "transport",
+   "summary": "Announced: SonicWall's roadmap (as of December 2026) plans hybrid ML-KEM key exchange for SMA 1000 in Q1 2027, firewall IPsec (IKEv2) and management in Q3 2027, and its VPN clients in Q4 2027, with other products through 2028. Nothing ships yet, and release notes will confirm each product.",
+   "transport": {
+    "status": "announced",
+    "algorithm": "Hybrid ML-KEM with X25519 or P-384; target ML-KEM-1024 (CNSA 2.0)",
+    "since": "",
+    "scope": "SMA 1000, SonicOS firewalls (IKEv2 IPsec, TLS 1.3 management, SSL VPN, DPI-SSL, SSH), VPN clients, Cloud Secure Edge, NSM, email security, access points, switches, cloud services",
+    "notes": "SonicWall knowledge-base roadmap: dates 'reflect plans as of December 2026'. SMA 1000 Q1 2027 (TLS 1.3 with PQC-only and prefer-PQC modes); Cloud Secure Edge, NSM, endpoint consoles Q2 2027; SonicOS IPsec and management Q3 2027; GVC, NetExtender, Mobile Connect Q4 2027; enforcement from Q1 2028; classical-only client modes retired 2030. 'PQC for IPsec requires IKEv2, so IKEv1 policies do not gain PQC.'",
+    "announced": "2026-12",
+    "target": "SMA 1000 Q1 2027; SonicOS Q3 2027; VPN clients Q4 2027"
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "ML-DSA (certificates, code signing); LMS or XMSS (firmware)",
+    "since": "",
+    "scope": "SMA 1000 firmware signing and certificates; SonicOS device certificates and firmware",
+    "notes": "",
+    "announced": "",
+    "target": "SMA 1000 Q4 2027; SonicOS 2028+"
+   },
+   "certs": {
+    "status": "announced",
+    "algorithm": "ML-DSA",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": "SMA 1000 Q4 2027; SonicOS 2028+"
+   },
+   "action_needed": true,
+   "steps": "Nothing to turn on yet. Prepare now: move IPsec policies to IKEv2, standardize on TLS 1.3, enable IKEv2 fragmentation, and upgrade NSM before enforcing post-quantum on firewalls.",
+   "min_version": "",
+   "verified": "2027-01-02",
+   "logo_url": "",
+   "sources": [
+    {
+     "title": "Post-quantum cryptography roadmap",
+     "url": "https://www.sonicwall.com/support/knowledge-base/post-quantum-cryptography-roadmap/kA1VN000002sYtB0AU",
+     "publisher": "SonicWall",
+     "date": "2026-12-09",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Jan 2 on Vivek's 'Add both'. Own KB roadmap read.",
+   "change_note": "Jan 2, 2027: added. SonicWall's roadmap plans hybrid ML-KEM for SMA 1000 in Q1 2027, firewall IPsec and management in Q3 2027 and VPN clients in Q4 2027; nothing ships yet."
+  },
+  {
    "slug": "splendor",
    "name": "Splendor Quantum Mainnet",
    "vendor": "Splendor Labs",
@@ -15072,7 +15125,7 @@
    "vendor": "Tezos community",
    "category": "crypto",
    "website": "https://tezos.com/",
-   "summary": "Not yet: a Dec 7, 2026 draft proposal would let existing Tezos accounts add post-quantum keys (ML-DSA, FAEST or SLH-DSA) plus an emergency hash-based rescue key, and create new post-quantum 'tza' accounts. It comes with a future protocol amendment; nothing is live.",
+   "summary": "Not yet: the Vienna protocol proposal (Dec 18, 2026, from Nomadic Labs, Trilitech and Functori) adds ML-DSA-44 and SLH-DSA signatures, new post-quantum 'tza' accounts and same-address upgrades for existing accounts, each with a required SLH-DSA rescue key. If bakers vote it in, it would activate on mainnet around Feb 25, 2027. Upgrading is up to each account owner; current keys keep working.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -15084,12 +15137,12 @@
    },
    "auth": {
     "status": "announced",
-    "algorithm": "ML-DSA, FAEST or SLH-DSA account keys; LMS hash-based rescue key",
+    "algorithm": "ML-DSA-44 (tz5), SLH-DSA-SHA2-128s (tz6); BLS48-581 (tz7) consensus keys",
     "since": "",
-    "scope": "User accounts (stateful accounts / keyrings); later Tezos X, consensus and the DAL",
-    "notes": "Draft TZIP (MR 228) previewed on the Tezos Agora forum, Dec 7, 2026: existing accounts can upgrade to a keyring holding post-quantum keys; a seed-derived LMS rescue key lets owners move funds if a scheme is deprecated; new 'tza' accounts are post-quantum from creation (new addresses). L1 protocol proposal V brings it to mainnet; no date in the draft. Early draft, subject to change.",
-    "announced": "2026-12-07",
-    "target": "Protocol proposal V; no date given"
+    "scope": "User accounts (stateful accounts with new 'tza' addresses or same-address upgrades of tz1-tz4); optional tz7 consensus keys",
+    "notes": "Draft TZIP (MR 228) previewed on the Tezos Agora forum, Dec 7, 2026: existing accounts can upgrade to a keyring holding post-quantum keys; a seed-derived LMS rescue key lets owners move funds if a scheme is deprecated; new 'tza' accounts are post-quantum from creation (new addresses). L1 protocol proposal V brings it to mainnet; no date in the draft. Early draft, subject to change. Dec 18, 2026 Vienna announcement (Nomadic Labs, Trilitech, Functori): 'Every stateful account must register a rescue key, which must be a tz6 key'; 'If either Vienna proposal is adopted, it would activate on Mainnet around 25 February 2027.' Proposal period ended Dec 31; Vienna A runs about 10 weeks of voting, Vienna B about 6. FAEST from the Dec 7 draft isn't in Vienna. Users keep their current keys, wallets and hardware signers.",
+    "announced": "2026-12-18",
+    "target": "Mainnet around Feb 25, 2027 if Vienna A or B is adopted by on-chain vote"
    },
    "certs": {
     "status": "unknown",
@@ -15105,6 +15158,13 @@
    "min_version": "",
    "sources": [
     {
+     "title": "Vienna announcement",
+     "url": "https://research-development.nomadic-labs.com/vienna-announcement.html",
+     "publisher": "Nomadic Labs, Trilitech and Functori",
+     "date": "2026-12-18",
+     "first_party": true
+    },
+    {
      "title": "Stateful accounts and the post-quantum (PQAI) rollout",
      "url": "https://forum.tezosagora.org/t/stateful-accounts-andf-the-post-quantum-pqai-rollout/7287",
      "publisher": "Tezos Agora forum",
@@ -15112,12 +15172,12 @@
      "first_party": true
     }
    ],
-   "confidence": "medium",
-   "internal_notes": "Draft by murbard on Agora (read via WebFetch). Reported early-2027 target (crypto.news Dec 11) not independently read; not cited. Draft doesn't say if keyring upgrade keeps the address.",
-   "verified": "2026-12-12",
+   "confidence": "high",
+   "internal_notes": "Draft by murbard on Agora (read via WebFetch). Reported early-2027 target (crypto.news Dec 11) not independently read; not cited. Draft doesn't say if keyring upgrade keeps the address. Jan 2: updated from own Vienna announcement; raised to high.",
+   "verified": "2027-01-02",
    "logo_url": "",
    "lead": "auth",
-   "change_note": "Added Tezos: a Dec 7 draft proposal lets accounts add ML-DSA, FAEST or SLH-DSA keys plus an LMS rescue key, arriving with a future protocol amendment. Nothing live yet."
+   "change_note": "Jan 2, 2027: Tezos' Vienna proposal adds ML-DSA-44 and SLH-DSA accounts with same-address upgrades and a required rescue key; if voted in, it activates on mainnet around Feb 25, 2027."
   },
   {
    "slug": "thales",
