@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-01.1417",
- "generated_at": "2027-01-01T14:17:38Z",
+ "dataset_version": "2027-01-02.0545",
+ "generated_at": "2027-01-02T05:45:43Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -4998,7 +4998,7 @@
    "vendor": "Ethereum Foundation and client teams",
    "category": "crypto",
    "website": "https://ethereum.org/",
-   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Validator post-quantum key registration (EIP-8483) now ships in its own fork alongside Heze, and the frame transactions that let wallets move to post-quantum keys come in a later fork, Bogotá; neither has a mainnet date. Core developers picked PQ Orbit as the lead change for the Izar upgrade, also undated. Every validator must preregister a post-quantum key once registration opens or be exited at Izar. Most holders have nothing to do.",
+   "summary": "Not yet: Ethereum's account and validator signatures are still classical. Validator post-quantum key registration (EIP-8483) now ships in its own fork alongside Heze, and the frame transactions that let wallets move to post-quantum keys come in a later fork, Bogotá; neither has a mainnet date. Core developers picked PQ Orbit as the lead change for the Izar upgrade; a late January or early February 2027 window was outlined, but the date isn't fixed. Every validator must preregister a post-quantum key once registration opens or be exited at Izar. Most holders have nothing to do.",
    "transport": {
     "status": "unknown",
     "algorithm": "",
@@ -5013,14 +5013,21 @@
     "algorithm": "Hash-based signatures (leanSPHINCS, leanXMSS; XMSS for validators, aggregated with leanVM)",
     "since": "",
     "scope": "Account (ECDSA) and validator (BLS) signatures, plus KZG data commitments.",
-    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister. Dec 22-23, 2026 (pq.ethereum.org updates log): ACDC #194 scheduled PQ Orbit as the lead change for Izar, agreed to stage Izar in two upgrades starting with a fork that stops processing key registrations, and agreed to drop the EIP-8483 registration fee (the published draft still says 0.0005 ETH). consensus-specs v1.7.2 (Dec 23) added PQ Orbit to Izar. PQ Orbit's final parameters and the Izar date remain open. Dec 28-29, 2026 (pq.ethereum.org updates log): ACDE #252 moved post-quantum key registration (EIP-8483) into a separate execution fork accompanying Heze (name pending), and confirmed Bogotá as the later fork for frame transactions; Ansgar Dietrichs put Frame fork work 'end of Q1, early Q2' on track. Heze about Jan 27 and Izar late Jan or early Feb were floated, but 'Mainnet dates remain open'. The joint hegota-devnet-1 launched Dec 29. Reported (medium): Vitalik Buterin wrote on X that users move to leanSPHINCS keys with one upgrade transaction and keep their address (The Block, Dec 30).",
+    "notes": "Ethereum Foundation, Dec 8, 2026 (PQAI #2: Cryptographic War Mode): it favors a Hegotá mainnet release in Q1 2027 for full post-quantum security on the execution layer (user transactions, via EIP-8288 on EIP-8141 frame transactions). Consensus layer: a Dec 10, 2026 Ethereum Magicians proposal from Ethlabs researchers, 'pq-orbit', would move validators from BLS to hash-based leanXMSS, targeting Q1 2027, with a devnet in 1-2 weeks and a testnet in about 2 months. It caps attesters per epoch (largest validators attest every epoch, a sampled 'orbit' less often), raises the max effective balance to 8,192 ETH and accepts lower economic security until stake consolidates. Validators would preregister a post-quantum key onchain before the fork. Fuller designs (pq-gasper about Q2 2027, pq-dc about Q4 2027) follow once leanVM is ready. It is a proposal, not yet adopted. The EF post says users can already protect wallets with an optional 'Bunker mode'. Nothing is live on mainnet. Dec 14, 2026 update to pq.ethereum.org: target is H1 2027, no fork has a date; frame transactions (EIP-8141) and validator key registration (EIP-8483) are scheduled for Hegotá; an ML-DSA precompile (EIP-8355) was declined. Specialist quantum-safe setups available today carry lockout risks and aren't recommended for most users. Dec 17-18, 2026: core developers narrowed Hegotá to post-quantum work, including EIP-7851 and EIP-8151 so existing accounts can retire their ECDSA keys, with leanSPHINCS as the signature; a Berlin meeting agreed 'default accounts' that sign with leanSPHINCS without a smart-contract wallet (EIP-8141 change, per ETHLabs' Derek Chiang). Two other NIST schemes were still undecided (decision expected Dec 21-22), a new devnet targets Dec 21-23, and specs are tentatively finalized Dec 29. No mainnet date. pq.ethereum.org/plan (updated Dec 21, 2026, review draft): validator preregistration of leanXMSS keys (EIP-8483) is mandatory; at Izar BLS keys are deactivated and unregistered validators exited; the preregistration contract is aimed at about mid-January 2027, not fixed; 0x00 withdrawal credentials are disabled at Hegotá, so stakers must move to 0x01 or 0x02 to preregister. Dec 22-23, 2026 (pq.ethereum.org updates log): ACDC #194 scheduled PQ Orbit as the lead change for Izar, agreed to stage Izar in two upgrades starting with a fork that stops processing key registrations, and agreed to drop the EIP-8483 registration fee (the published draft still says 0.0005 ETH). consensus-specs v1.7.2 (Dec 23) added PQ Orbit to Izar. PQ Orbit's final parameters and the Izar date remain open. Dec 28-29, 2026 (pq.ethereum.org updates log): ACDE #252 moved post-quantum key registration (EIP-8483) into a separate execution fork accompanying Heze (name pending), and confirmed Bogotá as the later fork for frame transactions; Ansgar Dietrichs put Frame fork work 'end of Q1, early Q2' on track. Heze about Jan 27 and Izar late Jan or early Feb were floated, but 'Mainnet dates remain open'. The joint hegota-devnet-1 launched Dec 29. Reported (medium): Vitalik Buterin wrote on X that users move to leanSPHINCS keys with one upgrade transaction and keep their address (The Block, Dec 30). Jan 2, 2027: Ethereum's PQ Orbit brief (updated Dec 29) says Kevaundray Wedderburn outlined late January or early February for Izar on the Dec 29 execution call, while Lido's Dima Gusakov said mid-February was the earliest realistic timing for operators; 'The parameters and the activation date remain open.' orb-devnet-1 launched Dec 28 with PQ Orbit from genesis; izar-devnet-0 will test preregistration.",
     "announced": "2026-01",
-    "target": "Key registration fork with Heze and Bogotá (frame transactions): no mainnet dates; Izar with PQ Orbit, no date"
+    "target": "Izar (PQ Orbit): late Jan or early Feb 2027 outlined, not fixed"
    },
    "action_needed": false,
    "steps": "Most holders: nothing to do; your wallet should handle the later move to post-quantum keys. Validators and staking providers: move off 0x00 withdrawal credentials and preregister a post-quantum key once the registration fork opens, or the validator will be exited at Izar. Never share keys with anyone offering to 'migrate' a wallet.",
    "min_version": "",
    "sources": [
+    {
+     "title": "PQ Orbit brief",
+     "url": "https://pq.ethereum.org/briefs/pq-orbit/",
+     "publisher": "Ethereum (pq.ethereum.org)",
+     "date": "2026-12-29",
+     "first_party": true
+    },
     {
      "title": "Post-quantum Ethereum updates and decisions",
      "url": "https://pq.ethereum.org/updates/",
@@ -5079,8 +5086,8 @@
     }
    ],
    "confidence": "medium",
-   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added. Dec 24: Izar target set to PQ Orbit from pq.ethereum.org/updates; zero fee agreed but not yet in draft. Dec 31: fork split from pq.ethereum.org/updates (Dec 29); Hegotá Q1 2027 target replaced.",
-   "verified": "2026-12-31",
+   "internal_notes": "Dec 9: timeline moved from about 2029 to Q1 2027 per the EF's Dec 8 post (read via WebFetch, stored copy). Bunker mode is only linked to an X post in the EF article; not described. Dropped The Quantum Insider source (first-party only). Dec 11: added pq-orbit proposal from Ethereum Magicians (read via WebFetch); post doesn't tie it to Hegotá scheduling; The Block's Vitalik-backing report not cited (news outlet). Dec 21: ACDE Dec 17 + Berlin notes via The Block and crypto.news; Magicians summary not read. Dec 23: plan page read; draft wording; Institutional Alliance (CoinLaw) not found, not added. Dec 24: Izar target set to PQ Orbit from pq.ethereum.org/updates; zero fee agreed but not yet in draft. Dec 31: fork split from pq.ethereum.org/updates (Dec 29); Hegotá Q1 2027 target replaced. Jan 2: Izar window from own PQ Orbit brief; orb-devnet-2 200-node claim (X only) left out.",
+   "verified": "2027-01-02",
    "logo_url": "",
    "certs": {
     "status": "unknown",
@@ -5092,7 +5099,7 @@
     "target": ""
    },
    "lead": "auth",
-   "change_note": "Dec 31, 2026: Ethereum moved validator post-quantum key registration into its own fork with Heze and put frame transactions in the later Bogotá fork; no mainnet dates are set."
+   "change_note": "Jan 2, 2027: Ethereum's PQ Orbit brief says a late January or early February 2027 window was outlined for Izar on the Dec 29 call; the activation date isn't fixed, and Lido says mid-February is the earliest realistic date."
   },
   {
    "slug": "expressvpn",
@@ -10210,6 +10217,66 @@
    },
    "lead": "",
    "change_note": "Re-checked against Netlify's Dec 4, 2026 post: hybrid ML-KEM by default on the edge and api.netlify.com; certificates still classical."
+  },
+  {
+   "slug": "netsfere",
+   "name": "NetSfere",
+   "vendor": "Infinite Convergence Solutions",
+   "category": "messaging",
+   "website": "https://netsfere.com/",
+   "summary": "Partly: NetSfere, a business messaging app, says new conversations use ML-KEM-1024 post-quantum encryption from app version 6.7, released starting Mar 10, 2025. Users must update the app and upgrade their account, and older conversations stay readable on the earlier encryption. It doesn't say whether calls, files or signatures are covered, or whether the scheme is hybrid.",
+   "transport": {
+    "status": "partial",
+    "algorithm": "ML-KEM-1024",
+    "since": "2025-03-10",
+    "scope": "New conversations after the app (6.7+) and account are upgraded; SSO users didn't need to upgrade at the time",
+    "notes": "NetSfere's quantum upgrade FAQ: 'all users must upgrade their NetSfere accounts'; users re-authenticate on each device; older conversations remain accessible. Its Sep 26, 2024 release announced the ML-KEM-1024 integration. Hybrid mode, calls, files and signatures aren't mentioned.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "Signatures not mentioned.",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "steps": "Update NetSfere to version 6.7 or later and accept the account upgrade prompt; re-authenticate on each device.",
+   "min_version": "6.7",
+   "sources": [
+    {
+     "title": "Quantum-Proof Encryption Upgrade Information",
+     "url": "https://netsfere.com/Resources/quantum-upgrade-faqs",
+     "publisher": "NetSfere",
+     "date": "",
+     "first_party": true
+    },
+    {
+     "title": "NetSfere Unveils Breakthrough in Secure Communication with Post-Quantum Cryptography Integration",
+     "url": "https://www.globenewswire.com/news-release/2024/09/26/2953951/0/en/NetSfere-Unveils-Breakthrough-in-Secure-Communication-with-Post-Quantum-Cryptography-Integration.html",
+     "publisher": "NetSfere via GlobeNewswire",
+     "date": "2024-09-26",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Jan 2 on Vivek's 'Add both'. Own FAQ read (stored copy Nov 2026); release not opened, listed from search. Medium: scope of calls/files/plans unclear.",
+   "verified": "2027-01-02",
+   "logo_url": "",
+   "lead": "transport",
+   "change_note": "Jan 2, 2027: added. NetSfere says new conversations use ML-KEM-1024 encryption since app 6.7 (from Mar 2025); users update the app and upgrade their account, and older conversations stay on the old scheme."
   },
   {
    "slug": "netskope",

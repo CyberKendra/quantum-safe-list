@@ -1,8 +1,8 @@
 {
- "hash": "5d29f340ed3a3067bcd65dacb73c6d0a48fdac0a25f988b7e84f5af23791dac6",
- "built_at": "2027-01-01T14:17:38Z",
- "dataset_version": "2027-01-01.1417",
- "data_changed_at": "2027-01-01T14:17:38Z",
+ "hash": "6d28bce1662a66ccde72f8f0aa0bfe2702f39101ae540fcf2fba3cbcfa693700",
+ "built_at": "2027-01-02T05:45:43Z",
+ "dataset_version": "2027-01-02.0545",
+ "data_changed_at": "2027-01-02T05:45:43Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -562,7 +562,7 @@
    "transport": "unknown",
    "auth": "announced",
    "certs": "unknown",
-   "verified": "2026-12-31"
+   "verified": "2027-01-02"
   },
   "expressvpn": {
    "name": "ExpressVPN",
@@ -1123,6 +1123,13 @@
    "auth": "none",
    "certs": "none",
    "verified": "2026-12-06"
+  },
+  "netsfere": {
+   "name": "NetSfere",
+   "transport": "partial",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2027-01-02"
   },
   "netskope": {
    "name": "Netskope One (Next Gen SWG)",
