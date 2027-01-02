@@ -1,120 +1,129 @@
 {
- "fetched_at": "2026-12-22T08:56:11Z",
+ "fetched_at": "2027-01-02T14:12:03Z",
  "posts": [
   {
-   "title": "Windows 11 Supports Post-Quantum Encryption, but Microsoft Ships It Switched Off by Default",
-   "url": "https://www.cyberkendra.com/2026/12/windows-11-post-quantum-encryption-off-by-default.html",
-   "date": "2026-12-21",
+   "title": "7 Best Browserless Alternatives for AI Agents",
+   "url": "https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html",
+   "date": "2026-12-31",
    "categories": [
-    "Windows 11",
-    "Microsoft",
-    "Post Quantum"
-   ],
-   "pq": true
-  },
-  {
-   "title": "Coinbase Data Breach Exposes Customer ID Numbers and Links to ID Photos",
-   "url": "https://www.cyberkendra.com/2026/12/coinbase-data-breach-au10tix-id-photos.html",
-   "date": "2026-12-21",
-   "categories": [
-    "Data Breached",
-    "Security",
-    "Coinbase"
+    "AI",
+    "Tips"
    ],
    "pq": false
   },
   {
-   "title": "How to Make Money Online in 2027: Practical Digital Income Opportunities",
-   "url": "https://www.cyberkendra.com/2026/12/how-to-make-money-online-in-2027-practical-digital-income-opportunities.html",
-   "date": "2026-12-21",
+   "title": "What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing",
+   "url": "https://www.cyberkendra.com/2026/12/what-is-deter-on-vivint-how-smart-deter-responds-as-delivery-volume-keeps-growing.html",
+   "date": "2026-12-31",
    "categories": [
     "Tips"
    ],
    "pq": false
   },
   {
-   "title": "Artificial Intelligence in Cybersecurity: Tools That Automate Detection and Response",
-   "url": "https://www.cyberkendra.com/2026/12/artificial-intelligence-in-cybersecurity-tools-that-automate-detection-and-response.html",
-   "date": "2026-12-18",
+   "title": "US Agencies Name P-256, Ed25519 and Pairing Curves as Encryption to Replace First — NIST Pulls Cutoff Forward to 2027",
+   "url": "https://www.cyberkendra.com/2026/12/nsa-nist-p256-ed25519-post-quantum-statement.html",
+   "date": "2026-12-31",
    "categories": [
-    "Cybersecurity",
+    "Security",
+    "Encryption",
+    "BN254",
+    "CISA",
+    "Ed25519",
+    "Elliptic Curve Cryptography",
+    "Ethereum",
+    "NIST",
+    "NSA",
+    "OpenSSH",
+    "P-256",
+    "PKI",
+    "Post-Quantum Cryptography",
+    "Solana"
+   ],
+   "pq": true
+  },
+  {
+   "title": "Scaling Faceless Channels With Moving Typography Without Looking Templated",
+   "url": "https://www.cyberkendra.com/2026/12/scaling-faceless-channels-with-moving-typography-without-looking-templated.html",
+   "date": "2026-12-30",
+   "categories": [
     "Tips",
-    "AI Tools"
+    "Learn"
    ],
    "pq": false
   },
   {
-   "title": "Linux ‘Dirty Wrap’ Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
-   "url": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html",
-   "date": "2026-12-18",
+   "title": "Apache Software Foundation Breached Through Public Syncope Demo, Backups and Credentials Accessed",
+   "url": "https://www.cyberkendra.com/2026/12/apache-software-foundation-breach-syncope.html",
+   "date": "2026-12-30",
+   "categories": [
+    "Apache",
+    "Data Breached",
+    "Security",
+    "data breach"
+   ],
+   "pq": false
+  },
+  {
+   "title": "26-Year-Old glibc Flaw Gives Local Users Root on Ubuntu, Debian, RHEL and Other Linux Distros",
+   "url": "https://www.cyberkendra.com/2026/12/cve-2026-136270-glibc-linux-root-flaw.html",
+   "date": "2026-12-30",
    "categories": [
     "Linux",
     "Security",
-    "Vulnerability",
-    "Dirty Wrap",
+    "Debian",
     "RHEL",
-    "SUSe",
     "ubuntu"
    ],
    "pq": false
   },
   {
-   "title": "VMware Fixes Three Critical VM Escape Flaws, but vCenter 9.0 Still Has No Patch",
-   "url": "https://www.cyberkendra.com/2026/12/vmsa-2026-0012-vmware-vm-escape-vcenter.html",
-   "date": "2026-12-18",
+   "title": "Linux Kernel Flaw BunkerBuster Lets Internet Attackers Bypass IPv6 Firewall Rules",
+   "url": "https://www.cyberkendra.com/2026/12/bunkerbuster-linux-kernel-cve-2026-157642.html",
+   "date": "2026-12-29",
    "categories": [
+    "Linux",
     "Security",
     "Vulnerability",
-    "Vmware"
+    "Linux 0-day"
    ],
    "pq": false
   },
   {
-   "title": "Critical Node.js 26 Flaw Leads to Code Execution on Next.js, Express and NestJS Apps",
-   "url": "https://www.cyberkendra.com/2026/12/cve-2026-143945-nodejs-json-parse-flaw.html",
-   "date": "2026-12-18",
+   "title": "Claude Desktop Secretly Checked Some Users’ Computers, and Its Phone Apps Had Similar Code",
+   "url": "https://www.cyberkendra.com/2026/12/claude-desktop-hidden-device-check.html",
+   "date": "2026-12-29",
    "categories": [
-    "Security",
-    "Vulnerability",
-    "nodejs update",
-    "vulnerability"
-   ],
-   "pq": false
-  },
-  {
-   "title": "Candiru Built Zero-Click WeChat Exploit for Android, Then Left Its Console Exposed Online, Citizen Lab Says",
-   "url": "https://www.cyberkendra.com/2026/12/candiru-wechat-zero-click-exploit.html",
-   "date": "2026-12-17",
-   "categories": [
-    "Security",
+    "Anthropic",
+    "Claude",
     "Privacy",
-    "Research",
-    "BADFRIEND",
-    "Candiru WeChat exploit",
-    "WeChat zero-click"
+    "Security",
+    "AI Hacked"
    ],
    "pq": false
   },
   {
-   "title": "UserWay Accessibility Widget Hacked to Deliver Credit Card Skimmers to Online Stores",
-   "url": "https://www.cyberkendra.com/2026/12/userway-widget-compromised-card-skimmer.html",
-   "date": "2026-12-17",
+   "title": "Hacker Stole Gemini 4 Hydrogen and Carbon Code From Google Test Environment",
+   "url": "https://www.cyberkendra.com/2026/12/google-gemini-4-code-theft.html",
+   "date": "2026-12-29",
    "categories": [
+    "Google",
+    "Data Breached",
     "Security",
-    "Scam",
-    "Credit Card Skimmers"
+    "AI Hacked",
+    "gemini"
    ],
    "pq": false
   },
   {
-   "title": "Critical PHP Security Update Released on December 17 Fixes 15 Flaws in PHP 8.2 to 8.6",
-   "url": "https://www.cyberkendra.com/2026/12/php-security-update-december-2026.html",
-   "date": "2026-12-17",
+   "title": "Mailcow Patches SOGo Flaw That Exposes Every Mailbox, Exploitation Reported",
+   "url": "https://www.cyberkendra.com/2026/12/mailcow-sogo-flaw-2026-12b-update.html",
+   "date": "2026-12-28",
    "categories": [
     "Security",
-    "Vulnerability",
-    "CVE-2026-151113",
-    "PHP security update"
+    "Open Source",
+    "email security",
+    "Hacking open source"
    ],
    "pq": false
   }

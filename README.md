@@ -10,10 +10,10 @@ Which apps, services and vendors already protect you with **post-quantum cryptog
 
 ## 📰 From Cyber Kendra
 
-- **[Windows 11 Supports Post-Quantum Encryption, but Microsoft Ships It Switched Off by Default](https://www.cyberkendra.com/2026/12/windows-11-post-quantum-encryption-off-by-default.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 21, 2026
-- **[Coinbase Data Breach Exposes Customer ID Numbers and Links to ID Photos](https://www.cyberkendra.com/2026/12/coinbase-data-breach-au10tix-id-photos.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 21, 2026
-- **[How to Make Money Online in 2027: Practical Digital Income Opportunities](https://www.cyberkendra.com/2026/12/how-to-make-money-online-in-2027-practical-digital-income-opportunities.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 21, 2026
-- **[Artificial Intelligence in Cybersecurity: Tools That Automate Detection and Response](https://www.cyberkendra.com/2026/12/artificial-intelligence-in-cybersecurity-tools-that-automate-detection-and-response.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 18, 2026
+- **[US Agencies Name P-256, Ed25519 and Pairing Curves as Encryption to Replace First — NIST Pulls Cutoff Forward to 2027](https://www.cyberkendra.com/2026/12/nsa-nist-p256-ed25519-post-quantum-statement.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 31, 2026
+- **[7 Best Browserless Alternatives for AI Agents](https://www.cyberkendra.com/2026/12/7-best-browserless-alternatives-for-ai-agents.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 31, 2026
+- **[What Is Deter on Vivint? How Smart Deter Responds as Delivery Volume Keeps Growing](https://www.cyberkendra.com/2026/12/what-is-deter-on-vivint-how-smart-deter-responds-as-delivery-volume-keeps-growing.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 31, 2026
+- **[Scaling Faceless Channels With Moving Typography Without Looking Templated](https://www.cyberkendra.com/2026/12/scaling-faceless-channels-with-moving-typography-without-looking-templated.html?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top)** · Dec 30, 2026
 
 [More post-quantum coverage on Cyber Kendra →](https://www.cyberkendra.com/quantum-safe/?utm_source=github&utm_medium=quantum-safe-list&utm_content=readme-top-all)
 
