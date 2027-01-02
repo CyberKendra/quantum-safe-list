@@ -1,8 +1,8 @@
 {
- "hash": "6d28bce1662a66ccde72f8f0aa0bfe2702f39101ae540fcf2fba3cbcfa693700",
- "built_at": "2027-01-02T05:45:43Z",
- "dataset_version": "2027-01-02.0545",
- "data_changed_at": "2027-01-02T05:45:43Z",
+ "hash": "58015bef383edc23c0ec1615b1eb619626be799e81f20258019957f8e5959aed",
+ "built_at": "2027-01-02T05:50:41Z",
+ "dataset_version": "2027-01-02.0550",
+ "data_changed_at": "2027-01-02T05:50:41Z",
  "apps": {
   "dotnet": {
    "name": ".NET",
@@ -17,6 +17,13 @@
    "auth": "partial",
    "certs": "announced",
    "verified": "2026-12-07"
+  },
+  "adguard-vpn": {
+   "name": "AdGuard VPN",
+   "transport": "optin",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2027-01-02"
   },
   "age": {
    "name": "age (file encryption)",
@@ -1404,6 +1411,13 @@
    "certs": "unknown",
    "verified": "2026-12-04"
   },
+  "purevpn": {
+   "name": "PureVPN",
+   "transport": "announced",
+   "auth": "unknown",
+   "certs": "unknown",
+   "verified": "2027-01-02"
+  },
   "pushin-eu": {
    "name": "Pushin.eu",
    "transport": "partial",
@@ -1431,6 +1445,13 @@
    "auth": "on",
    "certs": "unknown",
    "verified": "2027-01-01"
+  },
+  "quip-network": {
+   "name": "Quip Network",
+   "transport": "unknown",
+   "auth": "announced",
+   "certs": "unknown",
+   "verified": "2027-01-02"
   },
   "rhel": {
    "name": "Red Hat Enterprise Linux (RHEL)",
@@ -1766,7 +1787,7 @@
    "transport": "optin",
    "auth": "partial",
    "certs": "announced",
-   "verified": "2026-12-21"
+   "verified": "2027-01-02"
   },
   "windscribe": {
    "name": "Windscribe",

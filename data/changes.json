@@ -1,5 +1,23 @@
 [
  {
+  "date": "2027-01-02T05:50:28Z",
+  "type": "added",
+  "slug": "quip-network",
+  "name": "Quip Network"
+ },
+ {
+  "date": "2027-01-02T05:50:28Z",
+  "type": "added",
+  "slug": "purevpn",
+  "name": "PureVPN"
+ },
+ {
+  "date": "2027-01-02T05:50:28Z",
+  "type": "added",
+  "slug": "adguard-vpn",
+  "name": "AdGuard VPN"
+ },
+ {
   "date": "2027-01-02T05:45:43Z",
   "type": "added",
   "slug": "netsfere",

@@ -2,8 +2,8 @@
  "$schema": "./feed.schema.json",
  "format": "ck-quantum-safe-feed",
  "schema_version": 1,
- "dataset_version": "2027-01-02.0545",
- "generated_at": "2027-01-02T05:45:43Z",
+ "dataset_version": "2027-01-02.0550",
+ "generated_at": "2027-01-02T05:50:41Z",
  "source": "https://github.com/CyberKendra/quantum-safe-list",
  "apps": [
   {
@@ -159,6 +159,59 @@
    },
    "lead": "",
    "change_note": "1Password, Dec 4, 2026: post-quantum migration to finish in 2027; hybrid ML-DSA/Ed25519 SSH signatures due Q1 2027."
+  },
+  {
+   "transport": {
+    "status": "optin",
+    "algorithm": "X25519MLKEM768",
+    "since": "2025-03-20",
+    "scope": "AdGuard VPN protocol in all apps (Windows, Mac, Android, iOS)",
+    "notes": "AdGuard's Mar 20, 2025 blog: 'All AdGuard VPN apps now support post-quantum cryptography', 'turned off by default'. Handshake grows to about 1.2 KB each way; connections may take up to 0.1 s longer on slow devices.",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": true,
+   "min_version": "",
+   "verified": "2027-01-02",
+   "logo_url": "",
+   "website": "https://adguard-vpn.com/",
+   "slug": "adguard-vpn",
+   "name": "AdGuard VPN",
+   "vendor": "AdGuard",
+   "category": "vpn",
+   "lead": "transport",
+   "summary": "Opt-in: all AdGuard VPN apps support hybrid X25519MLKEM768 post-quantum key exchange since March 2025, but it's off by default. Users turn on Post-quantum cryptography under Advanced settings on Windows, Mac, Android and iOS.",
+   "steps": "Windows/Mac: Settings > App settings > Advanced settings > Post-quantum cryptography. Android/iOS: Settings > General > Advanced > Post-quantum cryptography.",
+   "sources": [
+    {
+     "title": "AdGuard VPN now supports post-quantum cryptography. Here's what that means",
+     "url": "https://adguard-vpn.com/en/blog/post-quantum-cryptography-in-apps.html",
+     "publisher": "AdGuard VPN",
+     "date": "2025-03-20",
+     "first_party": true
+    }
+   ],
+   "confidence": "high",
+   "internal_notes": "Added Jan 2 on Vivek's 'Add all four'. Own blog read.",
+   "change_note": "Jan 2, 2027: added. AdGuard VPN apps have offered hybrid X25519MLKEM768 key exchange since March 2025, off by default; users turn it on under Advanced settings."
   },
   {
    "slug": "age",
@@ -12665,6 +12718,59 @@
    "change_note": "Proton VPN told TechRadar on Dec 4, 2026 that post-quantum key exchange rolls out from December and authentication follows in 2027."
   },
   {
+   "transport": {
+    "status": "announced",
+    "algorithm": "Quantum-generated keys (no NIST post-quantum algorithm named)",
+    "since": "",
+    "scope": "OpenVPN in six locations: US, UK, Australia, Germany, Canada, Netherlands",
+    "notes": "PureVPN feature page (modified Sep 19, 2024): 'the first part of our quantum-resistant capability'; it is working on 'quantum-resistant algorithms, which are currently going through an approval process by NIST' as 'the next step'. Quantum-random keys don't protect against harvest-now-decrypt-later on their own.",
+    "announced": "",
+    "target": "NIST algorithms planned, no date"
+   },
+   "auth": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2027-01-02",
+   "logo_url": "",
+   "website": "https://www.purevpn.com/",
+   "slug": "purevpn",
+   "name": "PureVPN",
+   "vendor": "PureVPN",
+   "category": "vpn",
+   "lead": "transport",
+   "summary": "Announced only: PureVPN's quantum-resistant feature uses encryption keys generated from a quantum source, in partnership with Quantinuum, on OpenVPN in six locations. That isn't a NIST post-quantum algorithm such as ML-KEM, and PureVPN says the move to NIST's algorithms is still to come, with no date.",
+   "steps": "Nothing gives NIST post-quantum protection yet. The optional feature: pick OpenVPN and one of the six supported locations.",
+   "sources": [
+    {
+     "title": "Quantum-resistant encryption",
+     "url": "https://www.purevpn.com/features/quantum-resistant-encryption",
+     "publisher": "PureVPN",
+     "date": "2024-09-19",
+     "first_party": true
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Jan 2 on Vivek's 'Add all four'. Own feature page read; dated 2024, no newer post found.",
+   "change_note": "Jan 2, 2027: added. PureVPN offers quantum-generated keys on OpenVPN in six locations, but no NIST post-quantum algorithm yet; its move to NIST's algorithms has no date."
+  },
+  {
    "slug": "pushin-eu",
    "name": "Pushin.eu",
    "vendor": "Pushin.eu",
@@ -12875,6 +12981,59 @@
    "confidence": "medium",
    "internal_notes": "Added Jan 1 on Vivek's 'Add all six'. Own post read; medium because the signature scheme isn't named.",
    "change_note": "Jan 1, 2027: added. Quantus says all its signatures have been lattice-based post-quantum since its Sep 9, 2026 mainnet launch; a second signature type is planned for Q1 2027."
+  },
+  {
+   "transport": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "auth": {
+    "status": "announced",
+    "algorithm": "Hybrid sr25519 + FN-DSA-512 (transactions, blocks); ed25519 + FN-DSA-512 (finality)",
+    "since": "",
+    "scope": "Accounts and validators on the public testnet (chain ID 20033); no mainnet",
+    "notes": "Hacken audit page (Dec 3, 2026; final report Dec 15): 32 findings, 18 resolved, 3 accepted, 11 mitigated; 'Not every action on the chain is protected by a post-quantum signature.' The audited relaunch runtime (spec 120) 'has not shipped'. A Dec 31 project post on X about open-sourced libraries wasn't checked.",
+    "announced": "",
+    "target": "Mainnet not dated"
+   },
+   "certs": {
+    "status": "unknown",
+    "algorithm": "",
+    "since": "",
+    "scope": "",
+    "notes": "",
+    "announced": "",
+    "target": ""
+   },
+   "action_needed": false,
+   "min_version": "",
+   "verified": "2027-01-02",
+   "logo_url": "",
+   "website": "",
+   "slug": "quip-network",
+   "name": "Quip Network",
+   "vendor": "Quip Network",
+   "category": "crypto",
+   "lead": "auth",
+   "summary": "Testnet only: Quip Network, a Substrate-based EVM-compatible blockchain, signs transactions, blocks and finality votes with hybrid signatures that pair a classical key (sr25519 or ed25519) with FN-DSA-512, and both must verify. It runs on a public testnet; leader selection and Ethereum-format transactions still rely on classical cryptography. Hacken audited it in Nov to Dec 2026.",
+   "steps": "Nothing to do for now; testnet only.",
+   "sources": [
+    {
+     "title": "Quip Network WP2 hybrid signature integration audit",
+     "url": "https://hacken.io/audits/postquant/l1-quip-wp2-hybrid-signature-integration-nov2026/",
+     "publisher": "Hacken",
+     "date": "2026-12-03",
+     "first_party": false
+    }
+   ],
+   "confidence": "medium",
+   "internal_notes": "Added Jan 2 on Vivek's 'Add all four'. Auditor's page read (Hacken is a security audit firm, not a news outlet). No Quip own page found. Status announced/testnet per schema.",
+   "change_note": "Jan 2, 2027: added. Quip Network's public testnet uses hybrid classical + FN-DSA-512 signatures for transactions, blocks and finality, audited by Hacken in Dec 2026; no mainnet yet."
   },
   {
    "slug": "rhel",
@@ -15906,23 +16065,37 @@
      "publisher": "Eleven Forum",
      "date": "2026-11-30",
      "first_party": false
+    },
+    {
+     "title": "Post-quantum certificate changes coming to Microsoft Edge",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+     "publisher": "Microsoft Edge Blog",
+     "date": "2026-12-04",
+     "first_party": true
+    },
+    {
+     "title": "Microsoft speeds quantum-safe deadline; Windows certificate cutoff lands February",
+     "url": "https://www.techtimes.com/articles/332806/20261221/microsoft-speeds-quantum-safe-deadline-windows-certificate-cutoff-lands-february.htm",
+     "publisher": "Tech Times",
+     "date": "2026-12-21",
+     "first_party": false
     }
    ],
    "confidence": "high",
-   "internal_notes": "KB numbers from Tech Times; its FAQ cites KB5101650, which does not match. Microsoft's own blog not read directly yet. Secure Boot: Microsoft Learn page not reachable from search Dec 13; used Eleven Forum's copy. Dec 21: read Microsoft's Dec 18 post; raised to high.",
-   "verified": "2026-12-21",
+   "internal_notes": "KB numbers from Tech Times; its FAQ cites KB5101650, which does not match. Microsoft's own blog not read directly yet. Secure Boot: Microsoft Learn page not reachable from search Dec 13; used Eleven Forum's copy. Dec 21: read Microsoft's Dec 18 post; raised to high. Jan 2: P-256 root cutoff Feb 23, 2027 from Tech Times; Trusted Root Program Announcements.md fetch returned a Nov 21 stored copy without it.",
+   "verified": "2027-01-02",
    "logo_url": "",
    "certs": {
     "status": "announced",
     "algorithm": "Composite MLDSA87-ECDSA-P384-SHA512 (UEFI Secure Boot)",
     "since": "",
     "scope": "UEFI Secure Boot signing on new Windows devices",
-    "notes": "Microsoft Learn's 'PQC UEFI Secure Boot Requirements for Windows Devices' (as reproduced on Eleven Forum): in Windows 27H2 PQC Secure Boot is an optional OEM configuration and stays off by default; Microsoft targets the Windows 2028 release cycle to make it the default trust path for all new systems. Standalone ML-DSA isn't accepted as a substitute.",
+    "notes": "Microsoft Learn's 'PQC UEFI Secure Boot Requirements for Windows Devices' (as reproduced on Eleven Forum): in Windows 27H2 PQC Secure Boot is an optional OEM configuration and stays off by default; Microsoft targets the Windows 2028 release cycle to make it the default trust path for all new systems. Standalone ML-DSA isn't accepted as a substitute. Jan 2, 2027: Tech Times (Dec 21, 2026), linking Microsoft's Trusted Root Program announcements on GitHub, reports that Windows will remove trust in root certificates that use ECDSA P-256 on Feb 23, 2027; Edge and WebView2 stop trusting any P-256 CA key, root or intermediate, by Mar 15, 2027 (Microsoft Edge blog, Dec 4). Microsoft's announcement itself couldn't be read here; medium confidence for the Windows date.",
     "announced": "2026-11-30",
     "target": "Default on new systems in the Windows 2028 release cycle"
    },
    "lead": "",
-   "change_note": "Dec 21, 2026: Windows supports hybrid and pure post-quantum TLS 1.3 and ML-DSA certificate sign-in (admins switch TLS on); Edge 147 turns hybrid on by default."
+   "change_note": "Jan 2, 2027: Windows is reported to stop trusting ECDSA P-256 root certificates on Feb 23, 2027, per Microsoft's Trusted Root Program (medium confidence); Edge drops P-256 CA keys by Mar 15."
   },
   {
    "slug": "windscribe",
